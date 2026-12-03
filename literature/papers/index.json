@@ -967,6 +967,82 @@
       ],
       "screened_on": "2026-12-04",
       "independently_reproduced": false
+    },
+    {
+      "id": "P054",
+      "title": "Macaroons: Cookies with Contextual Caveats for Decentralized Authorization in the Cloud",
+      "year": 2014,
+      "authors_as_recorded": "Arnar Birgisson, Joe Gibbs Politz, Úlfar Erlingsson, Ankur Taly, Michael Vrable, Mark Lentczner",
+      "doi": "10.14722/ndss.2014.23212",
+      "doi_verification": "institutional_full_text_and_conference_metadata",
+      "note_path": "literature/papers/p054-macaroons-2014.md",
+      "evidence_path": "literature/evidence/2026-12-04-delegation-and-escrow.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.14722/ndss.2014.23212",
+        "https://research.google/pubs/macaroons-cookies-with-contextual-caveats-for-decentralized-authorization-in-the-cloud/",
+        "https://research.chalmers.se/publication/539211/file/539211_Fulltext.pdf"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P055",
+      "title": "WAVE: A Decentralized Authorization Framework with Transitive Delegation",
+      "year": 2019,
+      "authors_as_recorded": "Michael P Andersen, Sam Kumar, Moustafa AbdelBaky, Gabe Fierro, John Kolb, Hyung-Sin Kim, David E. Culler, Raluca Ada Popa",
+      "doi": null,
+      "doi_verification": "not_identified_in_official_bibliography",
+      "note_path": "literature/papers/p055-wave-2019.md",
+      "evidence_path": "literature/evidence/2026-12-04-delegation-and-escrow.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/usenixsecurity19/presentation/andersen",
+        "https://www.usenix.org/system/files/sec19-andersen.pdf"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P056",
+      "title": "Extending Eventually Consistent Cloud Databases for Enforcing Numeric Invariants",
+      "year": 2015,
+      "authors_as_recorded": "Valter Balegas, Diogo Serra, Sérgio Duarte, Carla Ferreira, Marc Shapiro, Rodrigo Rodrigues, Nuno M. Preguiça",
+      "doi": "10.1109/SRDS.2015.32",
+      "doi_verification": "institutional_publication_metadata",
+      "note_path": "literature/papers/p056-bounded-counter-2015.md",
+      "evidence_path": "literature/evidence/2026-12-04-delegation-and-escrow.md",
+      "evidence_entry": 3,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1109/SRDS.2015.32",
+        "https://novaresearch.unl.pt/en/publications/extending-eventually-consistent-cloud-databases-for-enforcing-num/",
+        "https://arxiv.org/abs/1503.09052",
+        "https://asc.di.fct.unl.pt/~nmp/pubs/tr-corr-1-2015.pdf"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P057",
+      "title": "Exo-Leasing: Escrow Synchronization for Mobile Clients of Commodity Storage Servers",
+      "year": 2008,
+      "authors_as_recorded": "Liuba Shrira, Hong Tian, Doug Terry",
+      "doi": "10.1007/978-3-540-89856-6_3",
+      "doi_verification": "institutional_publication_metadata",
+      "note_path": "literature/papers/p057-exo-leasing-2008.md",
+      "evidence_path": "literature/evidence/2026-12-04-delegation-and-escrow.md",
+      "evidence_entry": 4,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1007/978-3-540-89856-6_3",
+        "https://scholarworks.brandeis.edu/esploro/outputs/conferencePaper/Exo-Leasing-Escrow-Synchronization-for-Mobile-Clients/9924140717501921",
+        "https://opendl.ifip-tc6.org/db/conf/middleware/middleware2008/ShriraTT08.pdf"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
     }
   ]
 }

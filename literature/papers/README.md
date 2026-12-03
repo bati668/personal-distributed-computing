@@ -2,16 +2,16 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **53 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **57 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
 - 4 initial records: review depth was not explicitly recorded; retain `preliminary_screening_depth_unspecified`.
 - 4 records: abstract/metadata or publisher-abstract screening.
 - 1 record: official design description (Plan 9), without a comparative evaluation extracted here.
-- 37 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 40 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
 
-- 7 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
+- 8 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
 Metadata absent from the original records remains absent. Coda's journal DOI retains its unverified-publisher annotation. Bayou's two DOI aliases and alternate conference/technical-report versions do not create additional paper records.
 
@@ -81,6 +81,11 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 | [P051](p051-supercloud-follow-sun-2016.md) | 2016 | Follow the Sun through the Clouds: Application Migration for Geographically Shifting Workloads | `full_text_relevant_sections` |
 | [P052](p052-flux-android-migration-2015.md) | 2015 | Flux: Multi-Surface Computing in Android | `full_text_relevant_sections` |
 | [P053](p053-offline-capability-authority-2026.md) | 2026 | Authorization That Survives Disconnection: Capability-Based Security and Portable Evidence for the Cloud-Fog-Edge Continuum | `full_text_relevant_sections` |
+
+| [P054](p054-macaroons-2014.md) | 2014 | Macaroons: Cookies with Contextual Caveats for Decentralized Authorization in the Cloud | `full_text_relevant_sections` |
+| [P055](p055-wave-2019.md) | 2019 | WAVE: A Decentralized Authorization Framework with Transitive Delegation | `full_text_relevant_sections` |
+| [P056](p056-bounded-counter-2015.md) | 2015 | Extending Eventually Consistent Cloud Databases for Enforcing Numeric Invariants | `preprint_full_text_relevant_sections_published_metadata` |
+| [P057](p057-exo-leasing-2008.md) | 2008 | Exo-Leasing: Escrow Synchronization for Mobile Clients of Commodity Storage Servers | `full_text_relevant_sections` |
 
 ## Adding evidence
 
