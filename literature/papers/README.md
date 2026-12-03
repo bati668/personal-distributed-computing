@@ -2,14 +2,14 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **65 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **67 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
 - 4 initial records: review depth was not explicitly recorded; retain `preliminary_screening_depth_unspecified`.
 - 4 records: abstract/metadata or publisher-abstract screening.
 - 1 record: official design description (Plan 9), without a comparative evaluation extracted here.
-- 46 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 48 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
 
 - 10 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
@@ -97,6 +97,9 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 
 | [P064](p064-programming-resumption-2011.md) | 2011 | Resumption strategies for interrupted programming tasks | `full_text_relevant_sections` |
 | [P065](p065-conversational-surrogates-2025.md) | 2025 | Conversational Agents on Your Behalf: Opportunities and Challenges of Shared Autonomy in Voice Communication for Multitasking | `full_text_relevant_sections` |
+
+| [P066](p066-ar-cue-reliability-2025.md) | 2025 | AR Cue Reliability for Interrupted Task Resumption Affects Users' Resumption Strategies and Performance | `full_text_relevant_sections` |
+| [P067](p067-human-llm-latency-2026.md) | 2026 | The Impact of Response Latency and Task Type on Human-LLM Interaction and Perception | `full_text_relevant_sections` |
 
 ## Adding evidence
 

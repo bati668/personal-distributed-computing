@@ -1191,6 +1191,41 @@
       ],
       "screened_on": "2026-12-04",
       "independently_reproduced": false
+    },
+    {
+      "id": "P066",
+      "title": "AR Cue Reliability for Interrupted Task Resumption Affects Users' Resumption Strategies and Performance",
+      "year": 2025,
+      "authors_as_recorded": "Kilian L. Bahnsen, Emma Dischinger, Tobias Grundgeiger",
+      "doi": "10.1145/3706598.3713685",
+      "note_path": "literature/papers/p066-ar-cue-reliability-2025.md",
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/3706598.3713685"
+      ],
+      "doi_verification": "bibliographic_metadata",
+      "evidence_path": "literature/evidence/2026-12-04-cue-reliability-and-llm-latency.md",
+      "evidence_entry": 1,
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P067",
+      "title": "The Impact of Response Latency and Task Type on Human-LLM Interaction and Perception",
+      "year": 2026,
+      "authors_as_recorded": "Felicia Fang-Yi Tan, Moritz Alexander Messerschmidt, Wen Yin, Oded Nov",
+      "doi": "10.1145/3772318.3790716",
+      "note_path": "literature/papers/p067-human-llm-latency-2026.md",
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/3772318.3790716",
+        "https://arxiv.org/html/2604.06183v1"
+      ],
+      "doi_verification": "bibliographic_metadata",
+      "evidence_path": "literature/evidence/2026-12-04-cue-reliability-and-llm-latency.md",
+      "evidence_entry": 2,
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
     }
   ]
 }
