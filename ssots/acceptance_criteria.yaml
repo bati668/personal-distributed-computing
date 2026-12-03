@@ -1,0 +1,30 @@
+version: 1
+status: provisional
+additional_budget_jpy: 0
+gates:
+  - id: 0
+    criterion: falsifiable hypothesis and documented prior work
+  - id: 1
+    criterion: formal proof where applicable
+  - id: 2
+    criterion: specification invariants where applicable
+  - id: 3
+    criterion: implementation correctness tests
+  - id: 4
+    criterion: practically meaningful improvement against relevant baselines
+  - id: 5
+    criterion: preregistered effect sizes and uncertainty analysis
+  - id: 6
+    criterion: held-out workload evaluation
+  - id: 7
+    criterion: independent reproduction
+  - id: 8
+    criterion: evidence-backed novelty assessment
+  - id: 9
+    criterion: traceable claims and human publication approval
+policy:
+  agent_may_modify_criteria: false
+  agent_may_access_holdout: false
+  numerical_thresholds: require_human_approval_before_confirmatory_experiments
+  formal_methods: use_when_applicable
+  enforcement_status: not_implemented
