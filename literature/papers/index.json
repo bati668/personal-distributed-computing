@@ -8,17 +8,22 @@
       "title": "Experiences with the Amoeba Distributed Operating System",
       "year": 1990,
       "authors_as_recorded": "Tanenbaum et al.",
-      "doi": null,
-      "doi_verification": "not_recorded",
+      "doi": "10.1145/96267.96281",
+      "doi_verification": "institutional_publication_metadata_confirmed",
       "note_path": "literature/papers/p001-amoeba-experiences-1990.md",
-      "evidence_path": "literature/evidence/2026-12-03-foundations.md",
+      "evidence_path": "literature/evidence/2026-12-04-amoeba-sprite-method-review.md",
       "evidence_entry": 1,
-      "evidence_depth": "preliminary_screening_depth_unspecified",
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
       "source_urls": [
-        "https://www.scs.stanford.edu/nyu/03sp/sched/amoeba.pdf"
+        "https://www.scs.stanford.edu/nyu/03sp/sched/amoeba.pdf",
+        "https://research.vu.nl/en/publications/experiences-with-the-amoeba-distributed-operating-system-3/",
+        "https://doi.org/10.1145/96267.96281"
       ],
       "screened_on": "2026-12-03",
-      "independently_reproduced": false
+      "independently_reproduced": false,
+      "prior_evidence_path": "literature/evidence/2026-12-03-foundations.md",
+      "prior_evidence_entry": 1,
+      "last_reviewed_on": "2026-12-04"
     },
     {
       "id": "P002",
@@ -26,16 +31,21 @@
       "year": 1989,
       "authors_as_recorded": "van Renesse et al.",
       "doi": "10.1002/spe.4380190303",
-      "doi_verification": "as_recorded",
+      "doi_verification": "publisher_and_institutional_metadata_confirmed",
       "note_path": "literature/papers/p002-amoeba-performance-1989.md",
-      "evidence_path": "literature/evidence/2026-12-03-foundations.md",
+      "evidence_path": "literature/evidence/2026-12-04-amoeba-sprite-method-review.md",
       "evidence_entry": 2,
-      "evidence_depth": "preliminary_screening_depth_unspecified",
+      "evidence_depth": "full_text_relevant_sections",
       "source_urls": [
-        "https://doi.org/10.1002/spe.4380190303"
+        "https://doi.org/10.1002/spe.4380190303",
+        "https://research.vu.nl/en/publications/performance-of-the-amoeba-distributed-operating-system-2/",
+        "https://research.vu.nl/ws/files/74115316/11008"
       ],
       "screened_on": "2026-12-03",
-      "independently_reproduced": false
+      "independently_reproduced": false,
+      "prior_evidence_path": "literature/evidence/2026-12-03-foundations.md",
+      "prior_evidence_entry": 2,
+      "last_reviewed_on": "2026-12-04"
     },
     {
       "id": "P003",
@@ -87,17 +97,22 @@
       "year": 1988,
       "authors_as_recorded": "Ousterhout et al.",
       "doi": "10.1109/2.16",
-      "doi_verification": "as_recorded",
+      "doi_verification": "dblp_and_publication_metadata_confirmed",
       "note_path": "literature/papers/p005-sprite-os-1988.md",
-      "evidence_path": "literature/evidence/2026-12-03-state-and-interactivity.md",
-      "evidence_entry": 1,
-      "evidence_depth": "abstract_metadata",
+      "evidence_path": "literature/evidence/2026-12-04-amoeba-sprite-method-review.md",
+      "evidence_entry": 3,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
       "source_urls": [
         "https://doi.org/10.1109/2.16",
-        "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1987/6229.html"
+        "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1987/6229.html",
+        "https://dblp.org/rec/journals/computer/OusterhoutCDNW88.html",
+        "https://cseweb.ucsd.edu/~voelker/cse221/papers/sprite-ieee-computer88.pdf"
       ],
       "screened_on": "2026-12-03",
-      "independently_reproduced": false
+      "independently_reproduced": false,
+      "prior_evidence_path": "literature/evidence/2026-12-03-state-and-interactivity.md",
+      "prior_evidence_entry": 1,
+      "last_reviewed_on": "2026-12-04"
     },
     {
       "id": "P006",
@@ -105,16 +120,20 @@
       "year": 1991,
       "authors_as_recorded": "Douglis and Ousterhout",
       "doi": "10.1002/spe.4380210802",
-      "doi_verification": "as_recorded",
+      "doi_verification": "publisher_metadata_confirmed",
       "note_path": "literature/papers/p006-sprite-migration-1991.md",
-      "evidence_path": "literature/evidence/2026-12-03-state-and-interactivity.md",
-      "evidence_entry": 2,
-      "evidence_depth": "publisher_abstract",
+      "evidence_path": "literature/evidence/2026-12-04-amoeba-sprite-method-review.md",
+      "evidence_entry": 4,
+      "evidence_depth": "full_text_relevant_sections",
       "source_urls": [
-        "https://doi.org/10.1002/spe.4380210802"
+        "https://doi.org/10.1002/spe.4380210802",
+        "https://web.stanford.edu/~ouster/cgi-bin/papers/migration-spe.pdf"
       ],
       "screened_on": "2026-12-03",
-      "independently_reproduced": false
+      "independently_reproduced": false,
+      "prior_evidence_path": "literature/evidence/2026-12-03-state-and-interactivity.md",
+      "prior_evidence_entry": 2,
+      "last_reviewed_on": "2026-12-04"
     },
     {
       "id": "P007",

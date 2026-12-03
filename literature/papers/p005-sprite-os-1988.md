@@ -18,3 +18,11 @@
 Abstract and metadata only; quantitative evaluation was not extracted. The technical-report version and journal paper are one work for counting purposes.
 
 This card reorganizes the existing evidence; it does not report a new source review, experiment, or proof check. Detailed observations, search queries, and qualifiers remain in the linked evidence record. DOI status `as_recorded` means the value was transcribed from that record, not freshly revalidated during this migration.
+
+## Follow-up method review — 2026-12-04
+
+DOI: [10.1109/2.16](https://doi.org/10.1109/2.16). Updated evidence depth: `preprint_full_text_relevant_sections_published_metadata` (prior screening retained above).
+
+The November 19, 1987 author-format version (sections 2.3 and 5, Fig. 8) describes migration to idle workstations and a shared file namespace. The Andrew composite workload uses concurrent diskless Sun-3/75 clients and compares against a single disk-equipped cached client; client caches may grow to 4 MB. The reported server-load comparison with NFS is workload-specific. Location-dependent kernel calls still go to a home machine. Not a test of disconnected work or source-host loss.
+
+See [follow-up evidence](../evidence/2026-12-04-amoeba-sprite-method-review.md), entry 3. No PDC experiment or independent reproduction.

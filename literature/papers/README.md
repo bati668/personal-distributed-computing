@@ -6,12 +6,9 @@ The [machine-readable index](index.json) contains **67 screened distinct works**
 
 ## Evidence depth
 
-- 2 initial records: review depth was not explicitly recorded; retain `preliminary_screening_depth_unspecified`.
-- 2 records: abstract/metadata or publisher-abstract screening.
 - 1 record: official design description (Plan 9), without a comparative evaluation extracted here.
-- 52 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
-
-- 10 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
+- 54 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 12 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
 Metadata absent from the original records remains absent. Coda's journal DOI retains its unverified-publisher annotation. Bayou's two DOI aliases and alternate conference/technical-report versions do not create additional paper records.
 
@@ -19,12 +16,12 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 
 | ID | Year | Title | Evidence depth |
 |---|---:|---|---|
-| [P001](p001-amoeba-experiences-1990.md) | 1990 | Experiences with the Amoeba Distributed Operating System | `preliminary_screening_depth_unspecified` |
-| [P002](p002-amoeba-performance-1989.md) | 1989 | Performance of the Amoeba Distributed Operating System | `preliminary_screening_depth_unspecified` |
+| [P001](p001-amoeba-experiences-1990.md) | 1990 | Experiences with the Amoeba Distributed Operating System | `preprint_full_text_relevant_sections_published_metadata` |
+| [P002](p002-amoeba-performance-1989.md) | 1989 | Performance of the Amoeba Distributed Operating System | `full_text_relevant_sections` |
 | [P003](p003-vm-cloudlets-2009.md) | 2009 | The Case for VM-Based Cloudlets in Mobile Computing | `full_text_relevant_sections` |
 | [P004](p004-maui-2010.md) | 2010 | MAUI: Making Smartphones Last Longer with Code Offload | `full_text_relevant_sections` |
-| [P005](p005-sprite-os-1988.md) | 1988 | The Sprite Network Operating System | `abstract_metadata` |
-| [P006](p006-sprite-migration-1991.md) | 1991 | Transparent Process Migration: Design Alternatives and the Sprite Implementation | `publisher_abstract` |
+| [P005](p005-sprite-os-1988.md) | 1988 | The Sprite Network Operating System | `preprint_full_text_relevant_sections_published_metadata` |
+| [P006](p006-sprite-migration-1991.md) | 1991 | Transparent Process Migration: Design Alternatives and the Sprite Implementation | `full_text_relevant_sections` |
 | [P007](p007-plan9-1995.md) | 1995 | Plan 9 from Bell Labs | `official_design_description` |
 | [P008](p008-internet-suspend-resume-2002.md) | 2002 | Internet Suspend/Resume | `full_text_relevant_sections` |
 | [P009](p009-thin-client-experience-2006.md) | 2006 | Quantifying Interactive User Experience on Thin Clients | `full_text_relevant_sections` |
