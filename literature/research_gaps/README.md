@@ -28,6 +28,8 @@ A gap candidate identifies something not established by the currently reviewed e
 
 - [Quality-adjusted latency sensitivity](2026-12-04-ai-workflow-quality-gaps.md)
 
+- [Attention recovery in deferred workflows](2026-12-04-delegation-and-resumption-gaps.md)
+
 Hypotheses belong in [hypotheses](../../hypotheses/README.md); verified project findings belong in `findings/` only after the project's validation and approval requirements are met. Literature inferences must not be silently promoted there.
 
 [Back to literature](../README.md)

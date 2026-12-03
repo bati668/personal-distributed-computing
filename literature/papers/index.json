@@ -1155,6 +1155,42 @@
       ],
       "screened_on": "2026-12-04",
       "independently_reproduced": false
+    },
+    {
+      "id": "P064",
+      "title": "Resumption strategies for interrupted programming tasks",
+      "year": 2011,
+      "authors_as_recorded": "Chris Parnin, Spencer Rugaber",
+      "doi": "10.1007/s11219-010-9104-9",
+      "doi_verification": "bibliographic_metadata",
+      "note_path": "literature/papers/p064-programming-resumption-2011.md",
+      "evidence_path": "literature/evidence/2026-12-04-delegation-and-resumption.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1007/s11219-010-9104-9",
+        "https://chrisparnin.me/pdf/parnin-sqj11.pdf"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P065",
+      "title": "Conversational Agents on Your Behalf: Opportunities and Challenges of Shared Autonomy in Voice Communication for Multitasking",
+      "year": 2025,
+      "authors_as_recorded": "Yi Fei Cheng, Hirokazu Shirado, Shunichi Kasahara",
+      "doi": "10.1145/3706598.3714017",
+      "doi_verification": "bibliographic_metadata",
+      "note_path": "literature/papers/p065-conversational-surrogates-2025.md",
+      "evidence_path": "literature/evidence/2026-12-04-delegation-and-resumption.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/3706598.3714017",
+        "https://ycheng14799.github.io/files/publications/cheng2025surrogates.pdf"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
     }
   ]
 }
