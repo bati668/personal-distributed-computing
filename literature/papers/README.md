@@ -2,14 +2,14 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **50 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **53 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
 - 4 initial records: review depth was not explicitly recorded; retain `preliminary_screening_depth_unspecified`.
 - 4 records: abstract/metadata or publisher-abstract screening.
 - 1 record: official design description (Plan 9), without a comparative evaluation extracted here.
-- 34 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 37 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
 
 - 7 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
@@ -77,6 +77,10 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 | [P048](p048-skypilot-2023.md) | 2023 | SkyPilot: An Intercloud Broker for Sky Computing | `full_text_relevant_sections` |
 | [P049](p049-spotcheck-2015.md) | 2015 | SpotCheck: Designing a Derivative IaaS Cloud on the Spot Market | `full_text_relevant_sections` |
 | [P050](p050-skyserve-2025.md) | 2025 | SkyServe: Serving AI Models across Regions and Clouds with Spot Instances | `preprint_full_text_relevant_sections_published_metadata` |
+
+| [P051](p051-supercloud-follow-sun-2016.md) | 2016 | Follow the Sun through the Clouds: Application Migration for Geographically Shifting Workloads | `full_text_relevant_sections` |
+| [P052](p052-flux-android-migration-2015.md) | 2015 | Flux: Multi-Surface Computing in Android | `full_text_relevant_sections` |
+| [P053](p053-offline-capability-authority-2026.md) | 2026 | Authorization That Survives Disconnection: Capability-Based Security and Portable Evidence for the Cloud-Fog-Edge Continuum | `full_text_relevant_sections` |
 
 ## Adding evidence
 

@@ -912,6 +912,61 @@
       "evidence_entry": 3,
       "screened_on": "2026-12-03",
       "independently_reproduced": false
+    },
+    {
+      "id": "P051",
+      "title": "Follow the Sun through the Clouds: Application Migration for Geographically Shifting Workloads",
+      "year": 2016,
+      "authors_as_recorded": "Zhiming Shen, Qin Jia, Gur-Eyal Sela, Ben Rainero, Weijia Song, Robbert van Renesse, Hakim Weatherspoon",
+      "doi": "10.1145/2987550.2987561",
+      "doi_verification": "published_full_text",
+      "note_path": "literature/papers/p051-supercloud-follow-sun-2016.md",
+      "evidence_path": "literature/evidence/2026-12-04-mobility-and-offline-authority.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/2987550.2987561",
+        "https://www.cs.cornell.edu/~weijia/papers/p141-shen.pdf"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P052",
+      "title": "Flux: Multi-Surface Computing in Android",
+      "year": 2015,
+      "authors_as_recorded": "Alexander Van't Hof, Hani Jamjoom, Jason Nieh, Dan Williams",
+      "doi": "10.1145/2741948.2741955",
+      "doi_verification": "published_full_text",
+      "note_path": "literature/papers/p052-flux-android-migration-2015.md",
+      "evidence_path": "literature/evidence/2026-12-04-mobility-and-offline-authority.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/2741948.2741955",
+        "https://people.cs.vt.edu/djwillia/papers/eurosys15-flux.pdf",
+        "https://research.ibm.com/publications/flux-multi-surface-computing-in-android"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P053",
+      "title": "Authorization That Survives Disconnection: Capability-Based Security and Portable Evidence for the Cloud-Fog-Edge Continuum",
+      "year": 2026,
+      "authors_as_recorded": "Vladimir Stantchev",
+      "doi": "10.3390/fi18110598",
+      "doi_verification": "published_full_text",
+      "note_path": "literature/papers/p053-offline-capability-authority-2026.md",
+      "evidence_path": "literature/evidence/2026-12-04-mobility-and-offline-authority.md",
+      "evidence_entry": 3,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.3390/fi18110598",
+        "https://www.mdpi.com/1999-5903/18/11/598"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
     }
   ]
 }

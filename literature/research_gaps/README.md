@@ -20,6 +20,8 @@ A gap candidate identifies something not established by the currently reviewed e
 
 - [Intercloud recovery and authority continuity](2026-12-03-intercloud-recovery-gaps.md)
 
+- [Mobility, offline authorization and revocation](2026-12-04-mobility-and-offline-authority-gaps.md)
+
 Hypotheses belong in [hypotheses](../../hypotheses/README.md); verified project findings belong in `findings/` only after the project's validation and approval requirements are met. Literature inferences must not be silently promoted there.
 
 [Back to literature](../README.md)
