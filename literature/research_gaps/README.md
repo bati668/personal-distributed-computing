@@ -10,6 +10,8 @@ A gap candidate identifies something not established by the currently reviewed e
 
 - [Authority continuity versus task portability](2026-12-03-retry-and-edgevdi-gaps.md)
 
+- [Endpoint semantics and interface sufficiency](2026-12-03-endpoints-and-xr-gaps.md)
+
 Hypotheses belong in [hypotheses](../../hypotheses/README.md); verified project findings belong in `findings/` only after the project's validation and approval requirements are met. Literature inferences must not be silently promoted there.
 
 [Back to literature](../README.md)

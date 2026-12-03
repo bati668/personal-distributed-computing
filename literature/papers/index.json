@@ -571,6 +571,78 @@
       ],
       "screened_on": "2026-12-03",
       "independently_reproduced": false
+    },
+    {
+      "id": "P032",
+      "title": "End-to-End Arguments in System Design",
+      "year": 1984,
+      "authors_as_recorded": "J. H. Saltzer, D. P. Reed, D. D. Clark",
+      "doi": "10.1145/357401.357402",
+      "doi_verification": "bibliographic_catalogue_metadata",
+      "note_path": "literature/papers/p032-end-to-end-1984.md",
+      "evidence_path": "literature/evidence/2026-12-03-endpoints-and-xr.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://web.mit.edu/saltzer/www/publications/endtoend/endtoend.pdf",
+        "https://cir.nii.ac.jp/crid/1362825894072220800"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P033",
+      "title": "Life beyond Distributed Transactions: an Apostate’s Opinion",
+      "year": 2007,
+      "authors_as_recorded": "Pat Helland",
+      "doi": null,
+      "doi_verification": "not_identified_in_proceedings_pdf",
+      "note_path": "literature/papers/p033-life-beyond-transactions-2007.md",
+      "evidence_path": "literature/evidence/2026-12-03-endpoints-and-xr.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.cidrdb.org/cidr2007/papers/cidr07p15.pdf"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P034",
+      "title": "Quantifying the Effects of Working in VR for One Week",
+      "year": 2022,
+      "authors_as_recorded": "Verena Biener et al.",
+      "doi": "10.1109/TVCG.2022.3203103",
+      "doi_verification": "published_pdf_first_page",
+      "note_path": "literature/papers/p034-vr-one-week-2022.md",
+      "evidence_path": "literature/evidence/2026-12-03-endpoints-and-xr.md",
+      "evidence_entry": 3,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://pokristensson.com/pubs/BienerEtAlTVCGISMAR2022.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/36044497/"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P035",
+      "title": "Augmented Reality Productivity In-the-Wild: A Diary Study of Usage Patterns and Experiences of Working With AR Laptops in Real-World Settings",
+      "year": 2025,
+      "authors_as_recorded": "Yi Fei Cheng, Ari Carden, Hyunsung Cho, Catarina G. Fidalgo, Jonathan Wieland, David Lindlbauer",
+      "doi": "10.1109/TVCG.2025.3592962",
+      "doi_verification": "bibliographic_pubmed_published_metadata",
+      "note_path": "literature/papers/p035-ar-productivity-diary-2025.md",
+      "evidence_path": "literature/evidence/2026-12-03-endpoints-and-xr.md",
+      "evidence_entry": 4,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://arxiv.org/html/2502.14241v1",
+        "https://pubmed.ncbi.nlm.nih.gov/40711904/",
+        "https://augmented-perception.org/publications/2025-ar_in_the_wild.html"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
     }
   ]
 }
