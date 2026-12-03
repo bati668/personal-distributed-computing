@@ -1,0 +1,7 @@
+# Lifecycle and shared-energy iteration — 2026-12-03
+
+Milestone ID: 1. Starting commit: `c2a5bb2fa2856d0923125c7e5293e64ccb2d1ec0`. GitHub access confirmed. Read governing SSOTs, research loop, roles/access/promotion policies, index, recent memory and H1–H3, implementation status and foundation record. No holdout content accessed.
+
+Added [evidence](../literature/evidence/2026-12-03-lifecycle-and-shared-energy.md), [provisional gap](../literature/research_gaps/2026-12-03-lifecycle-and-shared-energy-gaps.md), P040–P043 and navigation. Four new screened works, 43 cumulative; three published-text relevant-section inspections and one author manuscript with published metadata. No reproduction or new experiment. No H1–H3 status change. Selected energy and lifecycle accounting as the bounded next task; economic TCO, spatial window management and the historical energy-proportionality lead remain open.
+
+Local git ls-remote failed with DNS resolution error (exit 128). Complete local checkout unavailable; full Python repository checker not run. Connector-side checks of normalized identity, index paths, and allowed write scope used instead. No infrastructure code changes. Prior candidate sandbox preflight failure, absent independent credentials and private holdout not retested or resolved. No paid APIs or cloud provisioning; additional spending JPY 0. No changes to SSOT, baselines, evaluation or harness. No human decision needed for routine screening. Output revision is the commit containing this record.

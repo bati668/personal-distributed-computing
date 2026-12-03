@@ -2,16 +2,16 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **39 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **43 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
 - 4 initial records: review depth was not explicitly recorded; retain `preliminary_screening_depth_unspecified`.
 - 4 records: abstract/metadata or publisher-abstract screening.
 - 1 record: official design description (Plan 9), without a comparative evaluation extracted here.
-- 25 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 28 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
 
-- 5 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
+- 6 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
 Metadata absent from the original records remains absent. Coda's journal DOI retains its unverified-publisher annotation. Bayou's two DOI aliases and alternate conference/technical-report versions do not create additional paper records.
 
@@ -63,6 +63,11 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 | [P037](p037-virtual-monitor-comparison-2023.md) | 2023 | Virtual monitors vs. physical monitors: an empirical comparison for productivity work | `full_text_relevant_sections` |
 | [P038](p038-mobile-mr-workspaces-2022.md) | 2022 | Designing Mobile MR Workspaces: Effects of Reality Degree and Spatial Configuration During Passenger Productivity in HMDs | `full_text_relevant_sections` |
 | [P039](p039-thin-client-power-2010.md) | 2010 | Power efficiency of thin clients | `preprint_full_text_relevant_sections_published_metadata` |
+
+| [P040](p040-chasing-carbon-2021.md) | 2021 | Chasing Carbon: The Elusive Environmental Footprint of Computing | `full_text_relevant_sections` |
+| [P041](p041-act-2022.md) | 2022 | ACT: Designing Sustainable Computer Systems With An Architectural Carbon Modeling Tool | `full_text_relevant_sections` |
+| [P042](p042-ecofaas-2024.md) | 2024 | EcoFaaS: Rethinking the Design of Serverless Environments for Energy Efficiency | `preprint_full_text_relevant_sections_published_metadata` |
+| [P043](p043-faasmeter-2024.md) | 2024 | Accountable Carbon Footprints and Energy Profiling For Serverless Functions | `full_text_relevant_sections` |
 
 ## Adding evidence
 

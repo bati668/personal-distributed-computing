@@ -715,6 +715,78 @@
       ],
       "screened_on": "2026-12-03",
       "independently_reproduced": false
+    },
+    {
+      "id": "P040",
+      "title": "Chasing Carbon: The Elusive Environmental Footprint of Computing",
+      "year": 2021,
+      "authors_as_recorded": "Udit Gupta, Young Geun Kim, Sylvia Lee, Jordan Tse, Hsien-Hsin S. Lee, Gu-Yeon Wei, David Brooks, Carole-Jean Wu",
+      "doi": "10.1109/HPCA51647.2021.00076",
+      "doi_verification": "publisher_metadata_and_published_pdf",
+      "note_path": "literature/papers/p040-chasing-carbon-2021.md",
+      "evidence_path": "literature/evidence/2026-12-03-lifecycle-and-shared-energy.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://ieeexplore.ieee.org/abstract/document/9407142",
+        "https://www.cs.cmu.edu/~18742/papers/Gupta2021.pdf"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P041",
+      "title": "ACT: Designing Sustainable Computer Systems With An Architectural Carbon Modeling Tool",
+      "year": 2022,
+      "authors_as_recorded": "Udit Gupta, Mariam Elgamal, Gage Hills, Gu-Yeon Wei, Hsien-Hsin S. Lee, David Brooks, Carole-Jean Wu",
+      "doi": "10.1145/3470496.3527408",
+      "doi_verification": "publisher_metadata_and_published_pdf",
+      "note_path": "literature/papers/p041-act-2022.md",
+      "evidence_path": "literature/evidence/2026-12-03-lifecycle-and-shared-energy.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/3470496.3527408",
+        "https://www.cs.cmu.edu/~18742/papers/Gupta2022.pdf"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P042",
+      "title": "EcoFaaS: Rethinking the Design of Serverless Environments for Energy Efficiency",
+      "year": 2024,
+      "authors_as_recorded": "Jovan Stojkovic, Nikoleta Iliakopoulou, Tianyin Xu, Hubertus Franke, Josep Torrellas",
+      "doi": "10.1109/ISCA59077.2024.00042",
+      "doi_verification": "institutional_bibliographic_published_metadata",
+      "note_path": "literature/papers/p042-ecofaas-2024.md",
+      "evidence_path": "literature/evidence/2026-12-03-lifecycle-and-shared-energy.md",
+      "evidence_entry": 3,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://experts.illinois.edu/en/publications/ecofaas-rethinking-the-design-of-serverless-environments-for-ener/",
+        "https://jovans2.github.io/files/EcoFaaS_ISCA2024_Final.pdf"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P043",
+      "title": "Accountable Carbon Footprints and Energy Profiling For Serverless Functions",
+      "year": 2024,
+      "authors_as_recorded": "Prateek Sharma, Alexander Fuerst",
+      "doi": "10.1145/3698038.3698531",
+      "doi_verification": "publisher_metadata_and_published_pdf",
+      "note_path": "literature/papers/p043-faasmeter-2024.md",
+      "evidence_path": "literature/evidence/2026-12-03-lifecycle-and-shared-energy.md",
+      "evidence_entry": 4,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/3698038.3698531",
+        "https://homes.luddy.indiana.edu/prateeks/papers/faasmeter-socc24.pdf"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
     }
   ]
 }
