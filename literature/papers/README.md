@@ -2,14 +2,16 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **21 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **24 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
 - 4 initial records: review depth was not explicitly recorded; retain `preliminary_screening_depth_unspecified`.
 - 4 records: abstract/metadata or publisher-abstract screening.
 - 1 record: official design description (Plan 9), without a comparative evaluation extracted here.
-- 12 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 13 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+
+- 2 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
 Metadata absent from the original records remains absent. Coda's journal DOI retains its unverified-publisher annotation. Bayou's two DOI aliases and alternate conference/technical-report versions do not create additional paper records.
 
@@ -38,6 +40,10 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 | [P019](p019-kimberley-2008.md) | 2008 | Transient Customization of Mobile Computing Infrastructure | `full_text_relevant_sections` |
 | [P020](p020-slingshot-2005.md) | 2005 | Slingshot: Deploying Stateful Services in Wireless Hotspots | `full_text_relevant_sections` |
 | [P021](p021-femtoclouds-2015.md) | 2015 | FemtoClouds: Leveraging Mobile Devices to Provide Cloud Service at the Edge | `full_text_relevant_sections` |
+
+| [P022](p022-correctable-operation-2026.md) | 2026 | Real-Time Fusion of Device, Cloudlet & Cloud AI | `full_text_relevant_sections` |
+| [P023](p023-edgeshard-2025.md) | 2025 | EdgeShard: Efficient LLM Inference via Collaborative Edge Computing | `preprint_full_text_relevant_sections_published_metadata` |
+| [P024](p024-ce-collm-2025.md) | 2025 | CE-CoLLM: Efficient and Adaptive Large Language Models Through Cloud-Edge Collaboration | `preprint_full_text_relevant_sections_published_metadata` |
 
 ## Adding evidence
 

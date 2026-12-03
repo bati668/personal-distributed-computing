@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "count_semantics": "screened_distinct_works",
-  "metadata_note": "Reorganized from three existing research records; no new papers or verification claims were added. Missing metadata remains missing.",
+  "metadata_note": "Screened distinct works; evidence depth varies. Alternate versions counted once. No independent reproduction asserted.",
   "papers": [
     {
       "id": "P001",
@@ -381,6 +381,66 @@
       ],
       "screened_on": "2026-12-03",
       "independently_reproduced": false
+    },
+    {
+      "id": "P022",
+      "title": "Real-Time Fusion of Device, Cloudlet & Cloud AI",
+      "year": 2026,
+      "authors_as_recorded": "Qifei Dong, Jingao Xu, Padmanabhan Pillai, Roberta Klatzky, Mahadev Satyanarayanan",
+      "doi": "10.1145/3812836.3814780",
+      "doi_verification": "publisher_or_proceedings_metadata",
+      "note_path": "literature/papers/p022-correctable-operation-2026.md",
+      "evidence_path": "literature/evidence/2026-12-03-multitier-ai.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.cs.cmu.edu/~satya/docdir/edgesys26-final62.pdf",
+        "https://doi.org/10.1145/3812836.3814780"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P023",
+      "title": "EdgeShard: Efficient LLM Inference via Collaborative Edge Computing",
+      "year": 2025,
+      "authors_as_recorded": "Mingjin Zhang, Xiaoming Shen, Jiannong Cao, Zeyang Cui, Shan Jiang",
+      "doi": "10.1109/JIOT.2024.3524255",
+      "doi_verification": "publisher_or_proceedings_metadata",
+      "note_path": "literature/papers/p023-edgeshard-2025.md",
+      "evidence_path": "literature/evidence/2026-12-03-multitier-ai.md",
+      "evidence_entry": 2,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1109/JIOT.2024.3524255",
+        "https://arxiv.org/html/2405.14371v1"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false,
+      "doi_aliases": [
+        "10.48550/arXiv.2405.14371"
+      ]
+    },
+    {
+      "id": "P024",
+      "title": "CE-CoLLM: Efficient and Adaptive Large Language Models Through Cloud-Edge Collaboration",
+      "year": 2025,
+      "authors_as_recorded": "Hongpeng Jin, Yanzhao Wu",
+      "doi": "10.1109/ICWS67624.2025.00046",
+      "doi_verification": "publisher_or_proceedings_metadata",
+      "note_path": "literature/papers/p024-ce-collm-2025.md",
+      "evidence_path": "literature/evidence/2026-12-03-multitier-ai.md",
+      "evidence_entry": 3,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://ieeexplore.ieee.org/abstract/document/11169709",
+        "https://arxiv.org/html/2411.02829v1"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false,
+      "doi_aliases": [
+        "10.48550/arXiv.2411.02829"
+      ]
     }
   ]
 }

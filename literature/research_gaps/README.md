@@ -4,6 +4,8 @@ A gap candidate identifies something not established by the currently reviewed e
 
 - [Current gap candidates and competing explanations](2026-12-03-candidate-gaps.md)
 
+- [Multi-tier AI placement and correction](2026-12-03-multitier-ai-gaps.md)
+
 Hypotheses belong in [hypotheses](../../hypotheses/README.md); verified project findings belong in `findings/` only after the project's validation and approval requirements are met. Literature inferences must not be silently promoted there.
 
 [Back to literature](../README.md)
