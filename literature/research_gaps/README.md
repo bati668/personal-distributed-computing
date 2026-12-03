@@ -12,6 +12,8 @@ A gap candidate identifies something not established by the currently reviewed e
 
 - [Endpoint semantics and interface sufficiency](2026-12-03-endpoints-and-xr-gaps.md)
 
+- [Display substitution and full-system resource accounting](2026-12-03-spatial-performance-and-energy-gaps.md)
+
 Hypotheses belong in [hypotheses](../../hypotheses/README.md); verified project findings belong in `findings/` only after the project's validation and approval requirements are met. Literature inferences must not be silently promoted there.
 
 [Back to literature](../README.md)

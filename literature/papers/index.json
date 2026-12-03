@@ -643,6 +643,78 @@
       ],
       "screened_on": "2026-12-03",
       "independently_reproduced": false
+    },
+    {
+      "id": "P036",
+      "title": "Do we still need physical monitors? An evaluation of the usability of AR virtual monitors for productivity work",
+      "year": 2021,
+      "authors_as_recorded": "Leonardo Pavanatto, Chris North, Doug A. Bowman, Carmen Badea, Richard Stoakley",
+      "doi": "10.1109/VR50410.2021.00103",
+      "doi_verification": "author_lab_and_dblp_published_metadata",
+      "note_path": "literature/papers/p036-ar-virtual-monitors-2021.md",
+      "evidence_path": "literature/evidence/2026-12-03-spatial-performance-and-energy.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://leonardopavanatto.com/wp-content/uploads/2023/06/VR21__Do_we_still_need_physical_monitors__An_evaluation_of_the_usability_of_AR_virtual_monitors_for_productivity_work___Paper.pdf",
+        "https://dblp.org/rec/conf/vr/Soares0BBS21.html",
+        "https://wordpress.cs.vt.edu/3digroup/2020/12/02/ar-virtual-monitors/"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P037",
+      "title": "Virtual monitors vs. physical monitors: an empirical comparison for productivity work",
+      "year": 2023,
+      "authors_as_recorded": "Leonardo Pavanatto, Shakiba Davari, Carmen Badea, Richard Stoakley, Doug A. Bowman",
+      "doi": "10.3389/frvir.2023.1215820",
+      "doi_verification": "publisher_full_text",
+      "note_path": "literature/papers/p037-virtual-monitor-comparison-2023.md",
+      "evidence_path": "literature/evidence/2026-12-03-spatial-performance-and-energy.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2023.1215820/full"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P038",
+      "title": "Designing Mobile MR Workspaces: Effects of Reality Degree and Spatial Configuration During Passenger Productivity in HMDs",
+      "year": 2022,
+      "authors_as_recorded": "Jingyi Li, Luca Woik, Andreas Butz",
+      "doi": "10.1145/3546716",
+      "doi_verification": "acm_article_in_author_repository",
+      "note_path": "literature/papers/p038-mobile-mr-workspaces-2022.md",
+      "evidence_path": "literature/evidence/2026-12-03-spatial-performance-and-energy.md",
+      "evidence_entry": 3,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.medien.ifi.lmu.de/pubdb/publications/pub/li2022mobilehci/li2022mobilehci.pdf",
+        "https://www.medien.ifi.lmu.de/forschung/publikationen/detail?pub=li2022mobilehci"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P039",
+      "title": "Power efficiency of thin clients",
+      "year": 2010,
+      "authors_as_recorded": "Willem Vereecken, Lien Deboosere, Pieter Simoens, Brecht Vermeulen, Didier Colle, Chris Develder, Mario Pickavet, Bart Dhoedt, Piet Demeester",
+      "doi": "10.1002/ett.1431",
+      "doi_verification": "institutional_bibliographic_published_metadata",
+      "note_path": "literature/papers/p039-thin-client-power-2010.md",
+      "evidence_path": "literature/evidence/2026-12-03-spatial-performance-and-energy.md",
+      "evidence_entry": 4,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://biblio.ugent.be/publication/1140934",
+        "https://backoffice.biblio.ugent.be/download/1140934/1140947"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
     }
   ]
 }

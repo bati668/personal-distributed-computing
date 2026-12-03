@@ -2,16 +2,16 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **35 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **39 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
 - 4 initial records: review depth was not explicitly recorded; retain `preliminary_screening_depth_unspecified`.
 - 4 records: abstract/metadata or publisher-abstract screening.
 - 1 record: official design description (Plan 9), without a comparative evaluation extracted here.
-- 23 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 25 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
 
-- 3 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
+- 5 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
 Metadata absent from the original records remains absent. Coda's journal DOI retains its unverified-publisher annotation. Bayou's two DOI aliases and alternate conference/technical-report versions do not create additional paper records.
 
@@ -58,6 +58,11 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 | [P033](p033-life-beyond-transactions-2007.md) | 2007 | Life beyond Distributed Transactions: an Apostate’s Opinion | `full_text_relevant_sections` |
 | [P034](p034-vr-one-week-2022.md) | 2022 | Quantifying the Effects of Working in VR for One Week | `full_text_relevant_sections` |
 | [P035](p035-ar-productivity-diary-2025.md) | 2025 | Augmented Reality Productivity In-the-Wild: A Diary Study of Usage Patterns and Experiences of Working With AR Laptops in Real-World Settings | `preprint_full_text_relevant_sections_published_metadata` |
+
+| [P036](p036-ar-virtual-monitors-2021.md) | 2021 | Do we still need physical monitors? An evaluation of the usability of AR virtual monitors for productivity work | `preprint_full_text_relevant_sections_published_metadata` |
+| [P037](p037-virtual-monitor-comparison-2023.md) | 2023 | Virtual monitors vs. physical monitors: an empirical comparison for productivity work | `full_text_relevant_sections` |
+| [P038](p038-mobile-mr-workspaces-2022.md) | 2022 | Designing Mobile MR Workspaces: Effects of Reality Degree and Spatial Configuration During Passenger Productivity in HMDs | `full_text_relevant_sections` |
+| [P039](p039-thin-client-power-2010.md) | 2010 | Power efficiency of thin clients | `preprint_full_text_relevant_sections_published_metadata` |
 
 ## Adding evidence
 
