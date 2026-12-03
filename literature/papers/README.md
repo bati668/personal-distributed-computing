@@ -2,16 +2,16 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **47 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **50 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
 - 4 initial records: review depth was not explicitly recorded; retain `preliminary_screening_depth_unspecified`.
 - 4 records: abstract/metadata or publisher-abstract screening.
 - 1 record: official design description (Plan 9), without a comparative evaluation extracted here.
-- 32 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 34 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
 
-- 6 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
+- 7 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
 Metadata absent from the original records remains absent. Coda's journal DOI retains its unverified-publisher annotation. Bayou's two DOI aliases and alternate conference/technical-report versions do not create additional paper records.
 
@@ -73,6 +73,10 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 | [P045](p045-autopilot-2020.md) | 2020 | Autopilot: workload autoscaling at Google | `full_text_relevant_sections` |
 | [P046](p046-harvest-vms-2020.md) | 2020 | Providing SLOs for Resource-Harvesting VMs in Cloud Platforms | `full_text_relevant_sections` |
 | [P047](p047-online-instance-acquisition-2013.md) | 2013 | To Reserve or Not to Reserve: Optimal Online Multi-Instance Acquisition in IaaS Clouds | `full_text_relevant_sections` |
+
+| [P048](p048-skypilot-2023.md) | 2023 | SkyPilot: An Intercloud Broker for Sky Computing | `full_text_relevant_sections` |
+| [P049](p049-spotcheck-2015.md) | 2015 | SpotCheck: Designing a Derivative IaaS Cloud on the Spot Market | `full_text_relevant_sections` |
+| [P050](p050-skyserve-2025.md) | 2025 | SkyServe: Serving AI Models across Regions and Clouds with Spot Instances | `preprint_full_text_relevant_sections_published_metadata` |
 
 ## Adding evidence
 

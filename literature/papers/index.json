@@ -859,6 +859,59 @@
       ],
       "screened_on": "2026-12-03",
       "independently_reproduced": false
+    },
+    {
+      "id": "P048",
+      "title": "SkyPilot: An Intercloud Broker for Sky Computing",
+      "year": 2023,
+      "authors_as_recorded": "Zongheng Yang, Zhanghao Wu, Michael Luo, Wei-Lin Chiang, Romil Bhardwaj, Woosuk Kwon, Siyuan Zhuang, Frank Sifei Luan, Gautam Mittal, Scott Shenker, Ion Stoica",
+      "doi": null,
+      "doi_verification": "not_found_in_publisher_record",
+      "note_path": "literature/papers/p048-skypilot-2023.md",
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/nsdi23/presentation/yang-zongheng",
+        "https://www.usenix.org/system/files/nsdi23-yang-zongheng.pdf"
+      ],
+      "evidence_path": "literature/evidence/2026-12-03-intercloud-recovery.md",
+      "evidence_entry": 1,
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P049",
+      "title": "SpotCheck: Designing a Derivative IaaS Cloud on the Spot Market",
+      "year": 2015,
+      "authors_as_recorded": "Prateek Sharma, Stephen Lee, Tian Guo, David Irwin, Prashant Shenoy",
+      "doi": "10.1145/2741948.2741953",
+      "note_path": "literature/papers/p049-spotcheck-2015.md",
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/2741948.2741953",
+        "https://people.cs.pitt.edu/~stl86/papers/eurosys15.pdf"
+      ],
+      "evidence_path": "literature/evidence/2026-12-03-intercloud-recovery.md",
+      "evidence_entry": 2,
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P050",
+      "title": "SkyServe: Serving AI Models across Regions and Clouds with Spot Instances",
+      "year": 2025,
+      "authors_as_recorded": "Ziming Mao, Tian Xia, Zhanghao Wu, Wei-Lin Chiang, Tyler Griggs, Romil Bhardwaj, Zongheng Yang, Scott Shenker, Ion Stoica",
+      "doi": "10.1145/3689031.3717459",
+      "note_path": "literature/papers/p050-skyserve-2025.md",
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1145/3689031.3717459",
+        "https://arxiv.org/html/2411.01438v2",
+        "https://arxiv.org/abs/2411.01438"
+      ],
+      "evidence_path": "literature/evidence/2026-12-03-intercloud-recovery.md",
+      "evidence_entry": 3,
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
     }
   ]
 }

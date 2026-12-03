@@ -1,0 +1,7 @@
+# Candidate gap: user task continuity beyond intercloud recovery
+
+Milestone ID: 1. Status: provisional, not validated. [Evidence](../evidence/2026-12-03-intercloud-recovery.md).
+
+SkyPilot (P048) already jointly accounts for compute placement, transfer, and recovery using persistent checkpoints. SpotCheck (P049) protects nested VM state on revocable capacity; SkyServe (P050) hedges correlated scarcity and retries inference. These are direct counterevidence to claiming that dynamic resource allocation plus state migration is novel by itself. Distinguish provider resource loss from simultaneous loss of access to the checkpoint/identity/control plane or the external-effect authority.
+
+Candidate question for RQ2/RQ3: under disclosed intermittent connectivity and access-loss conditions, can a carried device retain enough authorized state to resume a semantically equivalent personal task with less total recovery overhead than an appropriate existing remote checkpoint mechanism? Report time to useful continuation, bytes including preparation, local capacity and energy, unfinished/authoritative operations, and duplicate/lost effects separately. If remote checkpoint and authority remain reachable, a broker alone may suffice; if critical credentials or data are unavailable, portable state cannot manufacture authority. If replication/staging costs dominate, the phone strategy may be worse. Also seek Supercloud and distributed/mobile checkpoint prior art before narrowing. No formal protocol, numerical threshold, or new baseline adopted.

@@ -18,6 +18,8 @@ A gap candidate identifies something not established by the currently reviewed e
 
 - [Task continuity under variable resource supply](2026-12-03-dynamic-resource-acquisition-gaps.md)
 
+- [Intercloud recovery and authority continuity](2026-12-03-intercloud-recovery-gaps.md)
+
 Hypotheses belong in [hypotheses](../../hypotheses/README.md); verified project findings belong in `findings/` only after the project's validation and approval requirements are met. Literature inferences must not be silently promoted there.
 
 [Back to literature](../README.md)
