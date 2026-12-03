@@ -2,16 +2,16 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **60 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **63 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
 - 4 initial records: review depth was not explicitly recorded; retain `preliminary_screening_depth_unspecified`.
 - 4 records: abstract/metadata or publisher-abstract screening.
 - 1 record: official design description (Plan 9), without a comparative evaluation extracted here.
-- 42 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 44 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
 
-- 9 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
+- 10 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
 Metadata absent from the original records remains absent. Coda's journal DOI retains its unverified-publisher annotation. Bayou's two DOI aliases and alternate conference/technical-report versions do not create additional paper records.
 
@@ -90,6 +90,10 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 | [P058](p058-mobisnap-transactions-2000.md) | 2000 | Mobile Transaction Management in Mobisnap | `preprint_full_text_relevant_sections_published_metadata` |
 | [P059](p059-mobisnap-reservations-2003.md) | 2003 | Reservations for Conflict Avoidance in a Mobile Database System | `full_text_relevant_sections` |
 | [P060](p060-invariant-confluence-2014.md) | 2014 | Coordination Avoidance in Database Systems | `full_text_relevant_sections` |
+
+| [P061](p061-noy-zhang-writing-2023.md) | 2023 | Experimental evidence on the productivity effects of generative artificial intelligence | `preprint_full_text_relevant_sections_published_metadata` |
+| [P062](p062-generative-ai-at-work-2025.md) | 2025 | Generative AI at Work | `full_text_relevant_sections` |
+| [P063](p063-jagged-frontier-2026.md) | 2026 | Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality | `full_text_relevant_sections` |
 
 ## Adding evidence
 

@@ -1101,6 +1101,60 @@
       ],
       "screened_on": "2026-12-04",
       "independently_reproduced": false
+    },
+    {
+      "id": "P061",
+      "title": "Experimental evidence on the productivity effects of generative artificial intelligence",
+      "year": 2023,
+      "authors_as_recorded": "Shakked Noy, Whitney Zhang",
+      "doi": "10.1126/science.adh2586",
+      "doi_verification": "bibliographic_metadata",
+      "note_path": "literature/papers/p061-noy-zhang-writing-2023.md",
+      "evidence_path": "literature/evidence/2026-12-04-ai-workflow-quality.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1126/science.adh2586",
+        "https://shakkednoy.com/Noy%20Zhang%20NBER%20SI.pdf"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P062",
+      "title": "Generative AI at Work",
+      "year": 2025,
+      "authors_as_recorded": "Erik Brynjolfsson, Danielle Li, Lindsey Raymond",
+      "doi": "10.1093/qje/qjae044",
+      "doi_verification": "bibliographic_metadata",
+      "note_path": "literature/papers/p062-generative-ai-at-work-2025.md",
+      "evidence_path": "literature/evidence/2026-12-04-ai-workflow-quality.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1093/qje/qjae044",
+        "https://academic.oup.com/qje/article/140/2/889/7990658"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P063",
+      "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality",
+      "year": 2026,
+      "authors_as_recorded": "Fabrizio Dell’Acqua et al.",
+      "doi": "10.1287/orsc.2025.21838",
+      "doi_verification": "bibliographic_metadata",
+      "note_path": "literature/papers/p063-jagged-frontier-2026.md",
+      "evidence_path": "literature/evidence/2026-12-04-ai-workflow-quality.md",
+      "evidence_entry": 3,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1287/orsc.2025.21838",
+        "https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
     }
   ]
 }

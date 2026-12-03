@@ -30,6 +30,8 @@ The first three records preserve the previously published research notes **byte 
 
 | [Mobile transactions and invariant confluence](2026-12-04-invariant-confluence-and-mobisnap.md) | 3 | 60 |
 
+| [AI-assisted work and quality](2026-12-04-ai-workflow-quality.md) | 3 | 63 |
+
 Original paths one directory above remain as short link pages so previously shared URLs continue to work. New evidence belongs here. Preserve negative results and access limits; corrections should be traceable rather than silently upgrading past evidence.
 
 See the [paper index](../papers/README.md) for individual records and [candidate gaps](../research_gaps/README.md) for interpretations that remain unvalidated.
