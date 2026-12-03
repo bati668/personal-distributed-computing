@@ -787,6 +787,78 @@
       ],
       "screened_on": "2026-12-03",
       "independently_reproduced": false
+    },
+    {
+      "id": "P044",
+      "title": "Resource Central: Understanding and Predicting Workloads for Improved Resource Management in Large Cloud Platforms",
+      "year": 2017,
+      "authors_as_recorded": "Eli Cortez, Anand Bonde, Alexandre Muzio, Mark Russinovich, Marcus Fontoura, Ricardo Bianchini",
+      "doi": "10.1145/3132747.3132772",
+      "doi_verification": "published_metadata_and_published_pdf",
+      "note_path": "literature/papers/p044-resource-central-2017.md",
+      "evidence_path": "literature/evidence/2026-12-03-dynamic-resource-acquisition.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/3132747.3132772",
+        "https://www.microsoft.com/en-us/research/wp-content/uploads/2017/10/Resource-Central-SOSP17.pdf"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P045",
+      "title": "Autopilot: workload autoscaling at Google",
+      "year": 2020,
+      "authors_as_recorded": "Krzysztof Rzadca, Pawel Findeisen, Jacek Swiderski, Przemyslaw Zych, Przemyslaw Broniek, Jarek Kusmierek, Pawel Nowak, Beata Strack, Piotr Witusowski, Steven Hand, John Wilkes",
+      "doi": "10.1145/3342195.3387524",
+      "doi_verification": "published_metadata_and_published_pdf",
+      "note_path": "literature/papers/p045-autopilot-2020.md",
+      "evidence_path": "literature/evidence/2026-12-03-dynamic-resource-acquisition.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://research.google/pubs/autopilot-workload-autoscaling-at-google-scale/",
+        "https://john.e-wilkes.com/papers/2020-EuroSys-Autopilot.pdf"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P046",
+      "title": "Providing SLOs for Resource-Harvesting VMs in Cloud Platforms",
+      "year": 2020,
+      "authors_as_recorded": "Pradeep Ambati, Inigo Goiri, Felipe Frujeri, Alper Gun, Ke Wang, Brian Dolan, Brian Corell, Sekhar Pasupuleti, Thomas Moscibroda, Sameh Elnikety, Marcus Fontoura, Ricardo Bianchini",
+      "doi": null,
+      "doi_verification": "not_found_in_publisher_record",
+      "note_path": "literature/papers/p046-harvest-vms-2020.md",
+      "evidence_path": "literature/evidence/2026-12-03-dynamic-resource-acquisition.md",
+      "evidence_entry": 3,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/osdi20/presentation/ambati",
+        "https://files.usenix.org/s3fs-public/cdn/osdi20-paper-ambati.pdf"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P047",
+      "title": "To Reserve or Not to Reserve: Optimal Online Multi-Instance Acquisition in IaaS Clouds",
+      "year": 2013,
+      "authors_as_recorded": "Wei Wang, Baochun Li, Ben Liang",
+      "doi": null,
+      "doi_verification": "not_found_in_publisher_record",
+      "note_path": "literature/papers/p047-online-instance-acquisition-2013.md",
+      "evidence_path": "literature/evidence/2026-12-03-dynamic-resource-acquisition.md",
+      "evidence_entry": 4,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/icac13/technical-sessions/presentation/wang_wei",
+        "https://files.usenix.org/s3fs-public/cdn/icac13_wang.pdf"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
     }
   ]
 }

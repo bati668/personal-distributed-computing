@@ -2,14 +2,14 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **43 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **47 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
 - 4 initial records: review depth was not explicitly recorded; retain `preliminary_screening_depth_unspecified`.
 - 4 records: abstract/metadata or publisher-abstract screening.
 - 1 record: official design description (Plan 9), without a comparative evaluation extracted here.
-- 28 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 32 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
 
 - 6 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
@@ -68,6 +68,11 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 | [P041](p041-act-2022.md) | 2022 | ACT: Designing Sustainable Computer Systems With An Architectural Carbon Modeling Tool | `full_text_relevant_sections` |
 | [P042](p042-ecofaas-2024.md) | 2024 | EcoFaaS: Rethinking the Design of Serverless Environments for Energy Efficiency | `preprint_full_text_relevant_sections_published_metadata` |
 | [P043](p043-faasmeter-2024.md) | 2024 | Accountable Carbon Footprints and Energy Profiling For Serverless Functions | `full_text_relevant_sections` |
+
+| [P044](p044-resource-central-2017.md) | 2017 | Resource Central: Understanding and Predicting Workloads for Improved Resource Management in Large Cloud Platforms | `full_text_relevant_sections` |
+| [P045](p045-autopilot-2020.md) | 2020 | Autopilot: workload autoscaling at Google | `full_text_relevant_sections` |
+| [P046](p046-harvest-vms-2020.md) | 2020 | Providing SLOs for Resource-Harvesting VMs in Cloud Platforms | `full_text_relevant_sections` |
+| [P047](p047-online-instance-acquisition-2013.md) | 2013 | To Reserve or Not to Reserve: Optimal Online Multi-Instance Acquisition in IaaS Clouds | `full_text_relevant_sections` |
 
 ## Adding evidence
 

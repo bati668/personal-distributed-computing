@@ -20,6 +20,8 @@ The first three records preserve the previously published research notes **byte 
 
 | [Lifecycle and shared-compute energy](2026-12-03-lifecycle-and-shared-energy.md) | 4 | 43 |
 
+| [Dynamic resource acquisition and capacity prediction](2026-12-03-dynamic-resource-acquisition.md) | 4 | 47 |
+
 Original paths one directory above remain as short link pages so previously shared URLs continue to work. New evidence belongs here. Preserve negative results and access limits; corrections should be traceable rather than silently upgrading past evidence.
 
 See the [paper index](../papers/README.md) for individual records and [candidate gaps](../research_gaps/README.md) for interpretations that remain unvalidated.
