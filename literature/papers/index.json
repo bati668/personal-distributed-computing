@@ -497,6 +497,80 @@
       ],
       "screened_on": "2026-12-03",
       "independently_reproduced": false
+    },
+    {
+      "id": "P028",
+      "title": "Implementing Linearizability at Large Scale and Low Latency",
+      "year": 2015,
+      "authors_as_recorded": "Collin Lee, Seo Jin Park, Ankita Kejriwal, Satoshi Matsushita, John Ousterhout",
+      "doi": "10.1145/2815400.2815416",
+      "doi_verification": "publisher_or_proceedings_metadata",
+      "note_path": "literature/papers/p028-rifl-2015.md",
+      "evidence_path": "literature/evidence/2026-12-03-retry-and-edgevdi.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf",
+        "https://doi.org/10.1145/2815400.2815416"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P029",
+      "title": "Realizing the Fault-Tolerance Promise of Cloud Storage Using Locks with Intent",
+      "year": 2016,
+      "authors_as_recorded": "Srinath Setty, Chunzhi Su, Jacob R. Lorch, Lidong Zhou, Hao Chen, Parveen Patel, Jinglei Ren",
+      "doi": null,
+      "doi_verification": "not_listed_in_proceedings_bibtex",
+      "note_path": "literature/papers/p029-olive-2016.md",
+      "evidence_path": "literature/evidence/2026-12-03-retry-and-edgevdi.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/osdi16/technical-sessions/presentation/setty",
+        "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/10/olive.pdf"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P030",
+      "title": "Boki: Stateful Serverless Computing with Shared Logs",
+      "year": 2021,
+      "authors_as_recorded": "Zhipeng Jia, Emmett Witchel",
+      "doi": "10.1145/3477132.3483541",
+      "doi_verification": "publisher_or_proceedings_metadata",
+      "note_path": "literature/papers/p030-boki-2021.md",
+      "evidence_path": "literature/evidence/2026-12-03-retry-and-edgevdi.md",
+      "evidence_entry": 3,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.cs.utexas.edu/~witchel/pubs/jia21sosp-boki.pdf",
+        "https://doi.org/10.1145/3477132.3483541",
+        "https://github.com/ut-osa/boki"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P031",
+      "title": "Edge Computing for Legacy Applications",
+      "year": 2020,
+      "authors_as_recorded": "Mahadev Satyanarayanan, Thomas Eiszler, Jan Harkes, Haithem Turki, Ziqiang Feng",
+      "doi": "10.1109/MPRV.2020.3026229",
+      "doi_verification": "bibliographic_catalogue_metadata_not_publisher_verified",
+      "note_path": "literature/papers/p031-edgevdi-2020.md",
+      "evidence_path": "literature/evidence/2026-12-03-retry-and-edgevdi.md",
+      "evidence_entry": 4,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://elijah.cs.cmu.edu/DOCS/satya2020-edgevdi.pdf",
+        "https://openedgecomputing.org/edge-computing-for-legacy-applications/index.html",
+        "https://doi.org/10.1109/MPRV.2020.3026229"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
     }
   ]
 }

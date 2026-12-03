@@ -1,0 +1,9 @@
+# Retry boundaries and EdgeVDI iteration — 2026-12-03
+
+Milestone ID: 1. Starting commit: `44733c6c83a5eee31831641572d9eb0bcc03a7f7`. Follow-up to durable execution review. Read governance, loop, roles/access rules, hypotheses, index, prior review and implementation status; checked existing public run state. No holdout contents accessed.
+
+Added [evidence](../literature/evidence/2026-12-03-retry-and-edgevdi.md), [gap refinement](../literature/research_gaps/2026-12-03-retry-and-edgevdi-gaps.md), P028–P031 and index/navigation. Four newly screened works, cumulative 31; full-text relevant sections, with accepted final-content manuscript for EdgeVDI and catalogue-only DOI confirmation for that work. Earlier VM Handoff results not treated as new independent replications. RIFL section 9 is direct counterevidence to novelty based on unknown effects after client-state loss. No scientific experiment, hypothesis validation/rejection, independent reproduction, formal proof or candidate execution this iteration.
+
+Local git ls-remote failed with DNS resolution failure for github.com; complete local checkout unavailable, Python check_repository.py not executed. Connector-based identity/path/scope checks only. No infrastructure code changed. Existing sandbox preflight failure and absent independent evaluator/holdout infrastructure remain unresolved (not retested). SSOT, baseline, evaluation and harness files unchanged. No cloud provisioning or paid APIs; additional spending JPY 0. Root README is a historical foundation summary with an old count; the machine-readable index and literature navigation are current.
+
+Next: screen end-to-end arguments, transactional messaging/outbox and cross-authority recovery, then broaden to spatial interaction and cost evidence. Carry/Find and SEC 2025 remain deferred. No human decision required now. Output revision is the commit containing this record.

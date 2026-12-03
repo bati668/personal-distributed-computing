@@ -1,0 +1,11 @@
+# Candidate gap refinement — authority continuity versus task portability
+
+2026-12-03. Milestone ID: 1. [Evidence](../evidence/2026-12-03-retry-and-edgevdi.md). Provisional interpretation only.
+
+RIFL section 9 already treats the ultimate client, lost client state, and ambiguity about externally visible effects. Thus recognizing uncertainty or retaining operation identifiers is not sufficient novelty. Olive and Boki provide strong recovery under durable shared storage assumptions. EdgeVDI makes optimized live VM migration a relevant comparator, not merely a stationary remote desktop.
+
+A candidate comparison should distinguish (a) loss of a compute host while a log remains reachable, (b) log/lease authority inaccessible but an effect endpoint reachable, (c) neither reachable, and (d) recovery after authority returns. Also vary client state survival and receipt retention; no numeric thresholds selected. Cases (b) and (c) do not imply that a new authority can safely declare an old unknown effect complete.
+
+Analytical thought experiment (not a proof checked by a tool or an experiment): two executions differ only in whether a non-idempotent endpoint accepted an operation before a lost response. If every accessible observation is identical, automatic retry risks duplication in one world and not retrying risks omission in the other. The claim is conditional on the absence of query/deduplication/receipts or another distinguishing signal, not a universal impossibility of recovery. The central candidate question is which useful work can be continued while preserving unresolved effects and what is the measured cost of retaining the necessary client state. No novelty or H2/H3 promotion.
+
+Future public workload proposal: a document transformation plus a mock external endpoint, with equivalent visible outputs, state transfer and preparation included. Test optimized VM/state recovery where feasible, and shared-log recovery as a competing explanation. No baseline adopted. Future screening: end-to-end arguments, transactional messaging/outbox, workflow recovery across administrative domains, and evidence for spatial interaction and total cost; retain the deferred 2025/2026 source leads.

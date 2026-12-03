@@ -2,14 +2,14 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **27 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **31 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
 - 4 initial records: review depth was not explicitly recorded; retain `preliminary_screening_depth_unspecified`.
 - 4 records: abstract/metadata or publisher-abstract screening.
 - 1 record: official design description (Plan 9), without a comparative evaluation extracted here.
-- 16 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 20 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
 
 - 2 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
@@ -48,6 +48,11 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 | [P025](p025-beldi-2020.md) | 2020 | Fault-tolerant and Transactional Stateful Serverless Workflows | `full_text_relevant_sections` |
 | [P026](p026-flux-2023.md) | 2023 | Automated Verification of Idempotence for Stateful Serverless Applications | `full_text_relevant_sections` |
 | [P027](p027-netherite-2022.md) | 2022 | Netherite: Efficient Execution of Serverless Workflows | `full_text_relevant_sections` |
+
+| [P028](p028-rifl-2015.md) | 2015 | Implementing Linearizability at Large Scale and Low Latency | `full_text_relevant_sections` |
+| [P029](p029-olive-2016.md) | 2016 | Realizing the Fault-Tolerance Promise of Cloud Storage Using Locks with Intent | `full_text_relevant_sections` |
+| [P030](p030-boki-2021.md) | 2021 | Boki: Stateful Serverless Computing with Shared Logs | `full_text_relevant_sections` |
+| [P031](p031-edgevdi-2020.md) | 2020 | Edge Computing for Legacy Applications | `full_text_relevant_sections` |
 
 ## Adding evidence
 
