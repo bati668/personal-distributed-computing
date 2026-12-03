@@ -1,13 +1,7 @@
 # Research Loop Protocol
 
-Each scheduled iteration:
-1. Read constitution, milestones, criteria and existing records.
-2. Select one bounded task from the earliest unresolved milestone or document a justified exception.
-3. Verify primary sources; record DOI/URL, methods, limitations and relevance. Deduplicate by DOI or canonical title.
-4. Formulate or challenge a falsifiable hypothesis when evidence permits.
-5. Execute only feasible zero-additional-cost experiments; preserve code, seeds, environment and raw results.
-6. Separate exploratory results from confirmatory results. Do not claim independent validation without independent execution.
-7. Append a dated record with numeric Milestone ID, evidence, limitations, status and next task. Preserve negative results.
-8. Escalate budget, scope, criteria and major publication changes to the human.
+The canonical protocol is now [harness/orchestration/research_loop.md](orchestration/research_loop.md). This path remains as a compatibility entry for existing links and scheduled instructions.
 
-The initial scheduler is ChatGPT automation, not a continuous research runtime. Outerloop, Codex, Lean, TLA+, and simulators are candidates requiring verification before adoption. Independent evaluator isolation and holdout protection are not yet implemented.
+Each iteration still reads the governing records, selects a bounded task, verifies sources, preserves traceable evidence and failures, and reports in Japanese. Additional spending remains JPY 0. Criteria, baselines, scope changes, and major publication decisions retain their existing human authority.
+
+The expanded protocol defines the new literature, hypothesis, and research-memory destinations. The [harness overview](README.md) explains current implementation limits: hourly scheduling is not continuous runtime, and independent evaluator isolation and holdout protection are not yet implemented.

@@ -1,0 +1,49 @@
+{
+  "type": "repository_maintenance_verification",
+  "scientific_experiment": false,
+  "source_commit": "9c5f730d3ec434a79aeb3f62d0bd9bf40518229e",
+  "cases": [
+    {
+      "case": "repository_baseline",
+      "passed": true,
+      "checks": {
+        "required_directories": 23,
+        "screened_papers": 21,
+        "preserved_evidence_records": 3,
+        "protected_files": 19,
+        "local_markdown_links": 209
+      }
+    },
+    {
+      "case": "no_holdout_content_reads",
+      "passed": true
+    },
+    {
+      "case": "changed_acceptance_criteria",
+      "passed": true,
+      "detected_error_type": "Protected file hash mismatch"
+    },
+    {
+      "case": "missing_required_directory",
+      "passed": true,
+      "detected_error_type": "Missing directory"
+    },
+    {
+      "case": "broken_markdown_link",
+      "passed": true,
+      "detected_error_type": "Broken link"
+    },
+    {
+      "case": "unexpected_holdout_entry",
+      "passed": true,
+      "detected_error_type": "Unexpected public holdout entry"
+    },
+    {
+      "case": "holdout_reference_in_evidence_manifest",
+      "passed": true,
+      "detected_error_type": "Preserved evidence must be inside literature/evidence"
+    }
+  ],
+  "all_passed": true,
+  "permission_isolation_enforced": false
+}

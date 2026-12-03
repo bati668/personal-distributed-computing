@@ -1,0 +1,386 @@
+{
+  "schema_version": 1,
+  "count_semantics": "screened_distinct_works",
+  "metadata_note": "Reorganized from three existing research records; no new papers or verification claims were added. Missing metadata remains missing.",
+  "papers": [
+    {
+      "id": "P001",
+      "title": "Experiences with the Amoeba Distributed Operating System",
+      "year": 1990,
+      "authors_as_recorded": "Tanenbaum et al.",
+      "doi": null,
+      "doi_verification": "not_recorded",
+      "note_path": "literature/papers/p001-amoeba-experiences-1990.md",
+      "evidence_path": "literature/evidence/2026-12-03-foundations.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preliminary_screening_depth_unspecified",
+      "source_urls": [
+        "https://www.scs.stanford.edu/nyu/03sp/sched/amoeba.pdf"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P002",
+      "title": "Performance of the Amoeba Distributed Operating System",
+      "year": 1989,
+      "authors_as_recorded": "van Renesse et al.",
+      "doi": "10.1002/spe.4380190303",
+      "doi_verification": "as_recorded",
+      "note_path": "literature/papers/p002-amoeba-performance-1989.md",
+      "evidence_path": "literature/evidence/2026-12-03-foundations.md",
+      "evidence_entry": 2,
+      "evidence_depth": "preliminary_screening_depth_unspecified",
+      "source_urls": [
+        "https://doi.org/10.1002/spe.4380190303"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P003",
+      "title": "The Case for VM-Based Cloudlets in Mobile Computing",
+      "year": 2009,
+      "authors_as_recorded": "Satyanarayanan et al.",
+      "doi": null,
+      "doi_verification": "not_recorded",
+      "note_path": "literature/papers/p003-vm-cloudlets-2009.md",
+      "evidence_path": "literature/evidence/2026-12-03-foundations.md",
+      "evidence_entry": 3,
+      "evidence_depth": "preliminary_screening_depth_unspecified",
+      "source_urls": [
+        "https://www.cs.cmu.edu/~satya/docdir/satya-ieeepvc-cloudlets-2009.pdf"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P004",
+      "title": "MAUI: Making Smartphones Last Longer with Code Offload",
+      "year": 2010,
+      "authors_as_recorded": "Cuervo et al.",
+      "doi": null,
+      "doi_verification": "not_recorded",
+      "note_path": "literature/papers/p004-maui-2010.md",
+      "evidence_path": "literature/evidence/2026-12-03-foundations.md",
+      "evidence_entry": 4,
+      "evidence_depth": "preliminary_screening_depth_unspecified",
+      "source_urls": [
+        "https://www.microsoft.com/en-us/research/publication/maui-making-smartphones-last-longer-with-code-offload/"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P005",
+      "title": "The Sprite Network Operating System",
+      "year": 1988,
+      "authors_as_recorded": "Ousterhout et al.",
+      "doi": "10.1109/2.16",
+      "doi_verification": "as_recorded",
+      "note_path": "literature/papers/p005-sprite-os-1988.md",
+      "evidence_path": "literature/evidence/2026-12-03-state-and-interactivity.md",
+      "evidence_entry": 1,
+      "evidence_depth": "abstract_metadata",
+      "source_urls": [
+        "https://doi.org/10.1109/2.16",
+        "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1987/6229.html"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P006",
+      "title": "Transparent Process Migration: Design Alternatives and the Sprite Implementation",
+      "year": 1991,
+      "authors_as_recorded": "Douglis and Ousterhout",
+      "doi": "10.1002/spe.4380210802",
+      "doi_verification": "as_recorded",
+      "note_path": "literature/papers/p006-sprite-migration-1991.md",
+      "evidence_path": "literature/evidence/2026-12-03-state-and-interactivity.md",
+      "evidence_entry": 2,
+      "evidence_depth": "publisher_abstract",
+      "source_urls": [
+        "https://doi.org/10.1002/spe.4380210802"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P007",
+      "title": "Plan 9 from Bell Labs",
+      "year": 1995,
+      "authors_as_recorded": "Pike et al.",
+      "doi": null,
+      "doi_verification": "not_located",
+      "note_path": "literature/papers/p007-plan9-1995.md",
+      "evidence_path": "literature/evidence/2026-12-03-state-and-interactivity.md",
+      "evidence_entry": 3,
+      "evidence_depth": "official_design_description",
+      "source_urls": [
+        "https://9p.io/sys/doc/9.html",
+        "https://9p.io/sources/plan9/sys/doc/9.ms",
+        "https://9p.io/plan9/about.html"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P008",
+      "title": "Internet Suspend/Resume",
+      "year": 2002,
+      "authors_as_recorded": "Kozuch and Satyanarayanan",
+      "doi": "10.1109/MCSA.2002.1017484",
+      "doi_verification": "as_recorded",
+      "note_path": "literature/papers/p008-internet-suspend-resume-2002.md",
+      "evidence_path": "literature/evidence/2026-12-03-state-and-interactivity.md",
+      "evidence_entry": 4,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1109/MCSA.2002.1017484",
+        "https://www.cs.cmu.edu/~satya/docdir/kozuch-wmcsa-2002.pdf"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P009",
+      "title": "Quantifying Interactive User Experience on Thin Clients",
+      "year": 2006,
+      "authors_as_recorded": "Tolia, Andersen and Satyanarayanan",
+      "doi": "10.1109/MC.2006.101",
+      "doi_verification": "as_recorded",
+      "note_path": "literature/papers/p009-thin-client-experience-2006.md",
+      "evidence_path": "literature/evidence/2026-12-03-state-and-interactivity.md",
+      "evidence_entry": 5,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1109/MC.2006.101",
+        "https://www.cs.cmu.edu/~dga/papers/tolia06-ieee.pdf"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P010",
+      "title": "Interactive Resource-Intensive Applications Made Easy",
+      "year": 2007,
+      "authors_as_recorded": "Lagar-Cavilla et al.",
+      "doi": "10.1007/978-3-540-76778-7_8",
+      "doi_verification": "as_recorded",
+      "note_path": "literature/papers/p010-snowbird-2007.md",
+      "evidence_path": "literature/evidence/2026-12-03-state-and-interactivity.md",
+      "evidence_entry": 6,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1007/978-3-540-76778-7_8",
+        "https://isr.cmu.edu/doc/lagarcavilla07-lncs-reprint.pdf"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false,
+      "system_alias": "Snowbird"
+    },
+    {
+      "id": "P011",
+      "title": "CloneCloud: Elastic Execution between Mobile Device and Cloud",
+      "year": 2011,
+      "authors_as_recorded": "Chun et al.",
+      "doi": "10.1145/1966445.1966473",
+      "doi_verification": "as_recorded",
+      "note_path": "literature/papers/p011-clonecloud-2011.md",
+      "evidence_path": "literature/evidence/2026-12-03-state-and-interactivity.md",
+      "evidence_entry": 7,
+      "evidence_depth": "abstract_only",
+      "source_urls": [
+        "https://doi.org/10.1145/1966445.1966473",
+        "https://snu.elsevierpure.com/en/publications/clonecloud-elastic-execution-between-mobile-device-and-cloud/"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P012",
+      "title": "Fast Transparent Virtual Machine Migration in Distributed Edge Clouds",
+      "year": 2017,
+      "authors_as_recorded": "Chaufournier et al.",
+      "doi": "10.1145/3132211.3134445",
+      "doi_verification": "as_recorded",
+      "note_path": "literature/papers/p012-edge-vm-migration-2017.md",
+      "evidence_path": "literature/evidence/2026-12-03-state-and-interactivity.md",
+      "evidence_entry": 8,
+      "evidence_depth": "abstract_only",
+      "source_urls": [
+        "https://doi.org/10.1145/3132211.3134445",
+        "https://research.ibm.com/publications/fast-transparent-virtual-machine-migration-in-distributed-edge-clouds"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P013",
+      "title": "Disconnected Operation in the Coda File System",
+      "year": 1992,
+      "authors_as_recorded": "James J. Kistler and M. Satyanarayanan",
+      "doi": "10.1145/146941.146942",
+      "doi_verification": "reported_not_publisher_verified",
+      "note_path": "literature/papers/p013-coda-disconnected-1992.md",
+      "evidence_path": "literature/evidence/2026-12-03-offline-state-and-phone-resources.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.cs.cmu.edu/~satya/docdir/kistler-tocs-coda-1992.pdf"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P014",
+      "title": "Experience with Disconnected Operation in a Mobile Computing Environment",
+      "year": 1993,
+      "authors_as_recorded": "M. Satyanarayanan, James J. Kistler, Lily B. Mummert, Maria R. Ebling, Puneet Kumar, and Qi Lu",
+      "doi": null,
+      "doi_verification": "not_located",
+      "note_path": "literature/papers/p014-coda-experience-1993.md",
+      "evidence_path": "literature/evidence/2026-12-03-offline-state-and-phone-resources.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/legacy/publications/library/proceedings/mobile93/full_papers/satyanarayanan.txt",
+        "https://www.usenix.org/conference/usenix-mobile-location-independent-computing-symposium/experience-disconnected-operation"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P015",
+      "title": "Managing Update Conflicts in Bayou, a Weakly Connected Replicated Storage System",
+      "year": 1995,
+      "authors_as_recorded": "Douglas B. Terry, Marvin M. Theimer, Karin Petersen, Alan J. Demers, Mike J. Spreitzer, and Carl H. Hauser",
+      "doi": "10.1145/224056.224070",
+      "doi_verification": "as_recorded",
+      "note_path": "literature/papers/p015-bayou-conflicts-1995.md",
+      "evidence_path": "literature/evidence/2026-12-03-offline-state-and-phone-resources.md",
+      "evidence_entry": 3,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://people.eecs.berkeley.edu/~brewer/cs262b/update-conflicts.pdf",
+        "https://doi.org/10.1145/224056.224070",
+        "https://doi.org/10.1145/224057.224070"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false,
+      "doi_aliases": [
+        "10.1145/224057.224070"
+      ]
+    },
+    {
+      "id": "P016",
+      "title": "Local-first Software: You Own Your Data, in spite of the Cloud",
+      "year": 2019,
+      "authors_as_recorded": "Martin Kleppmann, Adam Wiggins, Peter van Hardenberg, and Mark McGranaghan",
+      "doi": "10.1145/3359591.3359737",
+      "doi_verification": "as_recorded",
+      "note_path": "literature/papers/p016-local-first-2019.md",
+      "evidence_path": "literature/evidence/2026-12-03-offline-state-and-phone-resources.md",
+      "evidence_entry": 4,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/3359591.3359737",
+        "https://www.inkandswitch.com/essay/local-first/"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P017",
+      "title": "Conflict-free Replicated Data Types",
+      "year": 2011,
+      "authors_as_recorded": "Marc Shapiro, Nuno Preguiça, Carlos Baquero, and Marek Zawirski",
+      "doi": "10.1007/978-3-642-24550-3_29",
+      "doi_verification": "as_recorded",
+      "note_path": "literature/papers/p017-crdts-2011.md",
+      "evidence_path": "literature/evidence/2026-12-03-offline-state-and-phone-resources.md",
+      "evidence_entry": 5,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1007/978-3-642-24550-3_29",
+        "https://www.lip6.fr/Marc.Shapiro/papers/2011/CRDTs_SSS-2011.pdf"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P018",
+      "title": "A Conflict-Free Replicated JSON Datatype",
+      "year": 2017,
+      "authors_as_recorded": "Martin Kleppmann and Alastair R. Beresford",
+      "doi": "10.1109/TPDS.2017.2697382",
+      "doi_verification": "as_recorded",
+      "note_path": "literature/papers/p018-json-crdt-2017.md",
+      "evidence_path": "literature/evidence/2026-12-03-offline-state-and-phone-resources.md",
+      "evidence_entry": 6,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1109/TPDS.2017.2697382",
+        "https://www.cl.cam.ac.uk/~arb33/papers/KleppmannBeresford-CRDT-JSON-TPDS2017.pdf"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P019",
+      "title": "Transient Customization of Mobile Computing Infrastructure",
+      "year": 2008,
+      "authors_as_recorded": "Adam Wolbach, Jan Harkes, Srinivas Chellappa, and M. Satyanarayanan",
+      "doi": "10.1145/1622103.1622108",
+      "doi_verification": "as_recorded",
+      "note_path": "literature/papers/p019-kimberley-2008.md",
+      "evidence_path": "literature/evidence/2026-12-03-offline-state-and-phone-resources.md",
+      "evidence_entry": 7,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/1622103.1622108",
+        "https://elijah.cs.cmu.edu/DOCS/wolbach-mobivirt2008.pdf"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false,
+      "system_alias": "Kimberley"
+    },
+    {
+      "id": "P020",
+      "title": "Slingshot: Deploying Stateful Services in Wireless Hotspots",
+      "year": 2005,
+      "authors_as_recorded": "Ya-Yunn Su and Jason Flinn",
+      "doi": "10.1145/1067170.1067180",
+      "doi_verification": "as_recorded",
+      "note_path": "literature/papers/p020-slingshot-2005.md",
+      "evidence_path": "literature/evidence/2026-12-03-offline-state-and-phone-resources.md",
+      "evidence_entry": 8,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/1067170.1067180",
+        "https://static.usenix.org/events/mobisys05/tech/full_papers/su/su_html/index.html"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P021",
+      "title": "FemtoClouds: Leveraging Mobile Devices to Provide Cloud Service at the Edge",
+      "year": 2015,
+      "authors_as_recorded": "Karim Habak, Mostafa Ammar, Khaled A. Harras, and Ellen Zegura",
+      "doi": "10.1109/CLOUD.2015.12",
+      "doi_verification": "as_recorded",
+      "note_path": "literature/papers/p021-femtoclouds-2015.md",
+      "evidence_path": "literature/evidence/2026-12-03-offline-state-and-phone-resources.md",
+      "evidence_entry": 9,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1109/CLOUD.2015.12",
+        "https://cse.buffalo.edu/faculty/tkosar/cse710_spring20/habak-cloud15.pdf"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    }
+  ]
+}

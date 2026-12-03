@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "status": "declarative_not_enforced",
+  "path_semantics": "Repository-relative directory prefixes. Explicit deny takes precedence over read-only and candidate-write permissions.",
+  "ordinary_research": {
+    "read_only_roots": ["ssots", "baselines", "evaluation"],
+    "deny_read_and_write_roots": ["evaluation/holdout"],
+    "candidate_work_roots": [
+      "literature",
+      "hypotheses/proposed",
+      "hypotheses/rejected",
+      "formal",
+      "simulator",
+      "algorithms",
+      "experiments",
+      "research_memory"
+    ],
+    "write_semantics": "Append traceable evidence and candidate work. Preserve prior results and correction history; do not overwrite unfavorable evidence.",
+    "independent_promotion_required_roots": ["hypotheses/validated", "findings"],
+    "human_controlled_roots": ["ssots", "baselines", "evaluation", "harness"],
+    "major_publication_root": "papers"
+  },
+  "holdout": {
+    "commit_hidden_material_to_public_repository": false,
+    "private_storage_status": "not_provisioned",
+    "researcher_access": "forbidden",
+    "runtime_isolation_status": "not_implemented"
+  },
+  "enforcement": {
+    "local_checks": "detection_only",
+    "credential_separation": "not_implemented",
+    "independent_evaluator_environment": "not_implemented",
+    "ordinary_research_may_modify_policy": false
+  },
+  "additional_budget_jpy": 0,
+  "record_language": "English",
+  "user_report_language": "Japanese"
+}

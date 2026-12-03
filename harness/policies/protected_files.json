@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "hash_algorithm": "sha256",
+  "status": "detection_only_not_access_control",
+  "source_commit": "9c5f730d3ec434a79aeb3f62d0bd9bf40518229e",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "ec548d200ef200554e6f4efdcb03f183aea136546841e534b72fa08828bc10f5"
+    },
+    {
+      "path": "baselines/README.md",
+      "sha256": "df1327cdb1a4ff81700a9e1ed6b170fac98519638853433eb7c07f2d66bd72c7"
+    },
+    {
+      "path": "evaluation/README.md",
+      "sha256": "b9f7ad98f824ca4235f57e07bdfb26af849756df286a96486c7de9b345fd3f56"
+    },
+    {
+      "path": "evaluation/correctness/README.md",
+      "sha256": "9c6fb6a056f4e51c1f7a7f32798dc187c2b7440212e5dca421abaf6b774d27f4"
+    },
+    {
+      "path": "evaluation/performance/README.md",
+      "sha256": "65610c07f858e5c3eaada6721496a34f267f0af6cdc219694603b47f519b3411"
+    },
+    {
+      "path": "evaluation/statistics/README.md",
+      "sha256": "4bd1b41fac7e7cba178fdfffeb04b66338ffe575a6887ded798d0623bebdafd9"
+    },
+    {
+      "path": "harness/agents/README.md",
+      "sha256": "09f436c73215d01e59403b011d329195e7fc1668dba7a301a4dcd12ba037e257"
+    },
+    {
+      "path": "harness/agents/roles.md",
+      "sha256": "4bf699324935b7aa648f543114710390474102739a4f64706e067df0131874ba"
+    },
+    {
+      "path": "harness/orchestration/check_repository.py",
+      "sha256": "1c35b7628428dcc8ebb78e2a172bde993cf2645b1e2640007a2aa387b417f9af"
+    },
+    {
+      "path": "harness/orchestration/research_loop.md",
+      "sha256": "016746c05333c47f849952dbc927fa6bfe4b2a1b0622abf694c99290c5766709"
+    },
+    {
+      "path": "harness/policies/README.md",
+      "sha256": "191d1afef89f61ff87dbd36072c9fcb922d9d0869575032ae5606c1da3f4f966"
+    },
+    {
+      "path": "harness/policies/access_policy.json",
+      "sha256": "12fe3b92ea2028f85e97fc47e233af7cc010328aac1efddfbcb2595455434764"
+    },
+    {
+      "path": "harness/policies/promotion.md",
+      "sha256": "03b0468b2ba918ebb53016a168a3eac396e9631f936a403ffd71504de6bec092"
+    },
+    {
+      "path": "ssots/acceptance_criteria.yaml",
+      "sha256": "755838492b71721a90bb93d8e79529fd96fc6391a54cc25c38494cbe23a79b0d"
+    },
+    {
+      "path": "ssots/milestones.md",
+      "sha256": "7d33312d73dd7013ea6228e849f69d4706ce9d4204469a8ecc6cd7ae4070c84f"
+    },
+    {
+      "path": "ssots/research_constitution.md",
+      "sha256": "92ef978f2c676a6f1c382a5c1efd94eeed2afe059de8777c7799e97ccc728a77"
+    },
+    {
+      "path": "ssots/research_questions.md",
+      "sha256": "bb222d071ead2f7294f6b69fc11a935ab48525aeacf0a0c31a2de89315c6509a"
+    },
+    {
+      "path": "ssots/research_strategy.md",
+      "sha256": "2c66bb798cadc240e0c5b8145d3974b8b0b759d492bb726b3c946acf00cfff08"
+    },
+    {
+      "path": "ssots/research_vision.md",
+      "sha256": "72b4b120c22434b749196dc7ad1d4ae8ca91d64a8bf0847a266d0fe92ba2b47c"
+    }
+  ],
+  "preserved_evidence": [
+    {
+      "original_path": "literature/2026-12-03-foundations.md",
+      "canonical_path": "literature/evidence/2026-12-03-foundations.md",
+      "sha256": "862c0a5e1be0a2e9d07c918c5767a0a5406cf5ed3d7b9dff14667e1c9767e74c",
+      "source_git_blob_sha": "c67ba2196780174ffc836ac2f4f2ff2fc2808543"
+    },
+    {
+      "original_path": "literature/2026-12-03-offline-state-and-phone-resources.md",
+      "canonical_path": "literature/evidence/2026-12-03-offline-state-and-phone-resources.md",
+      "sha256": "ef2a83835e3ddcf204e3fe6a5372571d6d71efd37613ccbcddf05fc24f92969d",
+      "source_git_blob_sha": "712d65e0461d8e11ad9d04c0351dc7d2a7ecc06e"
+    },
+    {
+      "original_path": "literature/2026-12-03-state-and-interactivity.md",
+      "canonical_path": "literature/evidence/2026-12-03-state-and-interactivity.md",
+      "sha256": "bc0de03f1d7878c097368e54dc5f055f526d87d28e4660829355522082eaa3c6",
+      "source_git_blob_sha": "55c4429410576c09b910988f1ae656cf49c695c0"
+    }
+  ]
+}

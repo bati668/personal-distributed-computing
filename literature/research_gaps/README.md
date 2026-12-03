@@ -1,0 +1,9 @@
+# Candidate research gaps
+
+A gap candidate identifies something not established by the currently reviewed evidence. It is not a novelty finding, a validated hypothesis, or a completed research result. Competing work and counterexamples must be sought before any candidate is promoted.
+
+- [Current gap candidates and competing explanations](2026-12-03-candidate-gaps.md)
+
+Hypotheses belong in [hypotheses](../../hypotheses/README.md); verified project findings belong in `findings/` only after the project's validation and approval requirements are met. Literature inferences must not be silently promoted there.
+
+[Back to literature](../README.md)
