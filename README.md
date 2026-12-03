@@ -17,10 +17,10 @@ Additional spending is **JPY 0**. Scheduled research/reporting is hourly, with d
 | [literature/evidence/](literature/evidence/README.md) | Source-inspection evidence and original screening records |
 | [literature/research_gaps/](literature/research_gaps/README.md) | Provisional gaps, competing explanations, and novelty checks |
 | [hypotheses/](hypotheses/README.md) | Proposed, rejected, and independently validated hypothesis records |
-| [formal/lean/](formal/lean/README.md), [formal/tla/](formal/tla/README.md) | Formal reasoning artifacts when applicable; not yet implemented |
-| [simulator/](simulator/README.md) | Simulation models and configuration; not yet implemented |
-| [baselines/](baselines/README.md) | Protected comparison implementations; none frozen yet |
-| [algorithms/](algorithms/README.md) | Candidate implementations; not yet implemented |
+| [formal/](formal/README.md) | Executable finite-state safety model and TLA+ source; Lean/TLC execution pending |
+| [simulator/](simulator/README.md) | Deterministic public task-custody model and paired scenario runner |
+| [baselines/](baselines/README.md) | Remote-only infrastructure fixture; scientific comparator selection pending |
+| [algorithms/](algorithms/README.md) | Exploratory local-fallback policy |
 | [evaluation/](evaluation/README.md) | Correctness, performance, statistics, and external holdout boundary |
 | [experiments/](experiments/README.md) | Plans, executed runs, raw results, failures, and reproducibility evidence |
 | [research_memory/](research_memory/README.md) | Iteration and maintenance records |
@@ -32,14 +32,28 @@ Additional spending is **JPY 0**. Scheduled research/reporting is hourly, with d
 
 The design label `pdc-research/` denotes this repository root. The GitHub repository remains `bati668/personal-distributed-computing`.
 
-## Research state at the 2026-12-03 structure alignment
+## Research state after the 2026-12-03 foundation implementation
 
-- Milestone ID 1 remains open: [21 screened distinct works](literature/papers/index.json), with mixed evidence depth.
-- H1–H3 remain proposed and unvalidated. No PDC experiment, mechanical proof, or independent reproduction has been completed.
-- The repository structure, records, and maintenance checks are available. Simulation, evaluators, protected execution environments, and external holdout provisioning are not implemented.
+- Milestone ID 1 remains open: [24 screened distinct works](literature/papers/index.json), with mixed evidence depth.
+- H1–H3 remain proposed and unvalidated. Public synthetic exploration and finite-state checks exercise infrastructure; they do not establish application correctness, deployment performance, novelty, or independent reproduction.
+- The simulator, trace checker, descriptive paired analysis, local diagnostic measurements, and bounded safety explorer are executable. The candidate sandbox is implemented with mandatory preflight and fail-closed behavior; this host rejects the required isolation setup.
+- Independent evaluator credentials/environment and private holdout storage remain unprovisioned. Milestones 4–7 are not complete. See the [implementation status](harness/implementation_status.json) and [execution record](experiments/2026-12-03-foundation.md).
 - Acceptance criteria, constitution, and milestone definitions were preserved. Original dated screening records are retained under `literature/evidence/`; old paths remain navigation links.
 
-See the [alignment record](research_memory/2026-12-03-repository-alignment.md) for provenance and the distinction between maintenance and research progress.
+See the [alignment record](research_memory/2026-12-03-repository-alignment.md) for historical provenance and the [implementation record](research_memory/2026-12-03-foundation-implementation.md) for the subsequent authorized work.
+
+## Execute the foundation
+
+The recorded runs use Python 3.12 on Linux with its standard library for the public model and checks. The optional candidate backend additionally requires a compatible Linux x86-64 host, system Python, bubblewrap, and usable kernel isolation facilities. It refuses to run if preflight fails.
+
+```sh
+python3 harness/orchestration/run_checks.py
+python3 formal/check_custody.py --tasks 3 --capacity 2
+python3 -m simulator.run_suite --output experiments/runs/my-new-run --source-revision YOUR_COMMIT
+python3 harness/orchestration/sandbox.py probe
+```
+
+The suite refuses to overwrite an existing output directory. Its manifest binds source and result hashes; raw event traces, failures, analysis, and scope travel with the run. Commands and observed outcomes for the first execution are in the [experiment record](experiments/2026-12-03-foundation.md).
 
 ## Check repository consistency
 

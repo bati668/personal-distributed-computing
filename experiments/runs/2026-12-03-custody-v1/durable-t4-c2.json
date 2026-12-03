@@ -1,0 +1,61 @@
+{
+  "command": [
+    "python3",
+    "formal/check_custody.py",
+    "--tasks",
+    "4",
+    "--capacity",
+    "2",
+    "--variant",
+    "durable"
+  ],
+  "exit_code": 0,
+  "result": {
+    "action_coverage": {
+      "CompleteLocal": 256,
+      "CompleteRemote": 352,
+      "Confirm": 128,
+      "Submit": 256,
+      "ToggleWAN": 352
+    },
+    "counterexample": null,
+    "evidence_class": "bounded_synthetic_model_check",
+    "exploration_complete": true,
+    "implementation_refinement_checked": false,
+    "independent_reproduction": false,
+    "invariants": [
+      "TypeOK",
+      "AcknowledgedRecoverable",
+      "SingleAuthoritativeCommit",
+      "CapacityRespected"
+    ],
+    "model": "task_custody_v1",
+    "parameters": {
+      "capacity": 2,
+      "max_states": 250000,
+      "tasks": 4,
+      "variant": "durable"
+    },
+    "python_version": "3.12.16",
+    "reachability_witnesses": {
+      "offline_local_completion": true,
+      "reclaimed_local_capacity": true,
+      "retry_after_acceptance": true
+    },
+    "result": "satisfied_within_bound",
+    "schema_version": 1,
+    "source_sha256": {
+      "check_custody.py": "54d7023dbeaf20b4cecdb754faccc353ccb4502159e9c6c683cb3b43f9a6ae08",
+      "tla/TaskCustody.cfg": "44ed1f66d2bb9cdc6498db6573db7a6f4d9cb7a84ccee77754ac5a4632f15121",
+      "tla/TaskCustody.tla": "c5da6ac181e3eaa7ffe2a68aa0c1c289e62d14118ed9f4d7831aea8e84bec378"
+    },
+    "states_discovered": 352,
+    "states_expanded": 352,
+    "states_expansion_started": 352,
+    "tlc_executed": false,
+    "transitions_examined": 1344,
+    "unbounded_proof": false,
+    "unexpanded_frontier_at_stop": 0
+  },
+  "stderr": ""
+}

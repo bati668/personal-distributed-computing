@@ -1,0 +1,10 @@
+{
+  "checks_count": 96,
+  "completed_count": 96,
+  "diagnostics_count": 96,
+  "policy": null,
+  "stage": "finished",
+  "starting_revision": "8a1553dfb6c68afc3a523bd7e0c70e55e7586c23 + authorized foundation working tree; source_sha256 identifies executed code",
+  "status": "completed",
+  "workload_id": null
+}

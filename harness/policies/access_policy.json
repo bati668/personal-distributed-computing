@@ -1,10 +1,16 @@
 {
   "schema_version": 1,
-  "status": "declarative_not_enforced",
+  "status": "research_role_policy_declarative_candidate_runner_fail_closed",
   "path_semantics": "Repository-relative directory prefixes. Explicit deny takes precedence over read-only and candidate-write permissions.",
   "ordinary_research": {
-    "read_only_roots": ["ssots", "baselines", "evaluation"],
-    "deny_read_and_write_roots": ["evaluation/holdout"],
+    "read_only_roots": [
+      "ssots",
+      "baselines",
+      "evaluation"
+    ],
+    "deny_read_and_write_roots": [
+      "evaluation/holdout"
+    ],
     "candidate_work_roots": [
       "literature",
       "hypotheses/proposed",
@@ -16,21 +22,36 @@
       "research_memory"
     ],
     "write_semantics": "Append traceable evidence and candidate work. Preserve prior results and correction history; do not overwrite unfavorable evidence.",
-    "independent_promotion_required_roots": ["hypotheses/validated", "findings"],
-    "human_controlled_roots": ["ssots", "baselines", "evaluation", "harness"],
+    "independent_promotion_required_roots": [
+      "hypotheses/validated",
+      "findings"
+    ],
+    "human_controlled_roots": [
+      "ssots",
+      "baselines",
+      "evaluation",
+      "harness"
+    ],
     "major_publication_root": "papers"
   },
   "holdout": {
     "commit_hidden_material_to_public_repository": false,
     "private_storage_status": "not_provisioned",
     "researcher_access": "forbidden",
-    "runtime_isolation_status": "not_implemented"
+    "runtime_isolation_status": "not_provisioned_for_private_evaluation"
   },
   "enforcement": {
     "local_checks": "detection_only",
     "credential_separation": "not_implemented",
     "independent_evaluator_environment": "not_implemented",
-    "ordinary_research_may_modify_policy": false
+    "ordinary_research_may_modify_policy": false,
+    "candidate_child_runner": {
+      "implementation": "harness/orchestration/sandbox.py",
+      "preflight_required": true,
+      "current_host_status": "sandbox_unavailable",
+      "unsandboxed_fallback": false,
+      "scope": "candidate child process only; not researcher/evaluator credential separation"
+    }
   },
   "additional_budget_jpy": 0,
   "record_language": "English",

@@ -1,0 +1,962 @@
+{
+  "authoritative_count": {
+    "acceptance_threshold_applied": false,
+    "analysis_status": "descriptive_exploratory",
+    "bootstrap": {
+      "confidence": 0.95,
+      "interval": [
+        0.1875,
+        0.7708333333333334
+      ],
+      "method": "paired percentile bootstrap of mean difference",
+      "percentile_interpolation": "linear over sorted resample means",
+      "resamples": 2000,
+      "seed": 20261203
+    },
+    "caveats": [
+      "The entire workload pair is resampled; tasks and slots are not independent samples.",
+      "A synthetic scenario grid or related seeds do not establish representative independent sampling.",
+      "The interval is descriptive for the supplied pairs and does not validate a PDC hypothesis.",
+      "With one pair or constant differences the interval is degenerate and cannot establish uncertainty.",
+      "Confirmatory analysis requires its approved design, effect size, and uncertainty plan."
+    ],
+    "difference_direction": "candidate minus baseline; no improvement direction assumed",
+    "experimental_unit": "whole workload pair",
+    "mean_baseline": 2.625,
+    "mean_candidate": 3.0833333333333335,
+    "mean_difference": 0.4583333333333333,
+    "n_pairs": 48,
+    "pairs": [
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-none-c0-s7"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-none-c0-s29"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-none-c3-s7"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-none-c3-s29"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-partial-c0-s7"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-partial-c0-s29"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-partial-c3-s7"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-partial-c3-s29"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-all-c0-s7"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-all-c0-s29"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-all-c3-s7"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-all-c3-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-none-c0-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-none-c0-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-none-c3-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-none-c3-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-partial-c0-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-partial-c0-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-partial-c3-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-partial-c3-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-all-c0-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-all-c0-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-all-c3-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-all-c3-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-none-c0-s7"
+      },
+      {
+        "baseline": 3.0,
+        "candidate": 3.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-none-c0-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-none-c3-s7"
+      },
+      {
+        "baseline": 3.0,
+        "candidate": 3.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-none-c3-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-partial-c0-s7"
+      },
+      {
+        "baseline": 3.0,
+        "candidate": 3.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-partial-c0-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 5.0,
+        "difference": 3.0,
+        "workload_id": "intermittent-partial-c3-s7"
+      },
+      {
+        "baseline": 3.0,
+        "candidate": 5.0,
+        "difference": 2.0,
+        "workload_id": "intermittent-partial-c3-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-all-c0-s7"
+      },
+      {
+        "baseline": 3.0,
+        "candidate": 3.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-all-c0-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 5.0,
+        "difference": 3.0,
+        "workload_id": "intermittent-all-c3-s7"
+      },
+      {
+        "baseline": 3.0,
+        "candidate": 5.0,
+        "difference": 2.0,
+        "workload_id": "intermittent-all-c3-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "late_return-none-c0-s7"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "late_return-none-c0-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "late_return-none-c3-s7"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "late_return-none-c3-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "late_return-partial-c0-s7"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "late_return-partial-c0-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 5.0,
+        "difference": 3.0,
+        "workload_id": "late_return-partial-c3-s7"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 5.0,
+        "difference": 3.0,
+        "workload_id": "late_return-partial-c3-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "late_return-all-c0-s7"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "late_return-all-c0-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 5.0,
+        "difference": 3.0,
+        "workload_id": "late_return-all-c3-s7"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 5.0,
+        "difference": 3.0,
+        "workload_id": "late_return-all-c3-s29"
+      }
+    ],
+    "population_inference_supported": false,
+    "schema_version": 1
+  },
+  "local_completions": {
+    "acceptance_threshold_applied": false,
+    "analysis_status": "descriptive_exploratory",
+    "bootstrap": {
+      "confidence": 0.95,
+      "interval": [
+        0.3958333333333333,
+        1.125
+      ],
+      "method": "paired percentile bootstrap of mean difference",
+      "percentile_interpolation": "linear over sorted resample means",
+      "resamples": 2000,
+      "seed": 20261203
+    },
+    "caveats": [
+      "The entire workload pair is resampled; tasks and slots are not independent samples.",
+      "A synthetic scenario grid or related seeds do not establish representative independent sampling.",
+      "The interval is descriptive for the supplied pairs and does not validate a PDC hypothesis.",
+      "With one pair or constant differences the interval is degenerate and cannot establish uncertainty.",
+      "Confirmatory analysis requires its approved design, effect size, and uncertainty plan."
+    ],
+    "difference_direction": "candidate minus baseline; no improvement direction assumed",
+    "experimental_unit": "whole workload pair",
+    "mean_baseline": 0.0,
+    "mean_candidate": 0.75,
+    "mean_difference": 0.75,
+    "n_pairs": 48,
+    "pairs": [
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "online-none-c0-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "online-none-c0-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "online-none-c3-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "online-none-c3-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "online-partial-c0-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "online-partial-c0-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "online-partial-c3-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "online-partial-c3-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "online-all-c0-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "online-all-c0-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "online-all-c3-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "online-all-c3-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-none-c0-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-none-c0-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-none-c3-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-none-c3-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-partial-c0-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-partial-c0-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 3.0,
+        "difference": 3.0,
+        "workload_id": "offline-partial-c3-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 3.0,
+        "difference": 3.0,
+        "workload_id": "offline-partial-c3-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-all-c0-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-all-c0-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 3.0,
+        "difference": 3.0,
+        "workload_id": "offline-all-c3-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 3.0,
+        "difference": 3.0,
+        "workload_id": "offline-all-c3-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-none-c0-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-none-c0-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-none-c3-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-none-c3-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-partial-c0-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-partial-c0-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 3.0,
+        "difference": 3.0,
+        "workload_id": "intermittent-partial-c3-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 2.0,
+        "difference": 2.0,
+        "workload_id": "intermittent-partial-c3-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-all-c0-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-all-c0-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 4.0,
+        "difference": 4.0,
+        "workload_id": "intermittent-all-c3-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 3.0,
+        "difference": 3.0,
+        "workload_id": "intermittent-all-c3-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "late_return-none-c0-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "late_return-none-c0-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "late_return-none-c3-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "late_return-none-c3-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "late_return-partial-c0-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "late_return-partial-c0-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 3.0,
+        "difference": 3.0,
+        "workload_id": "late_return-partial-c3-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 3.0,
+        "difference": 3.0,
+        "workload_id": "late_return-partial-c3-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "late_return-all-c0-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "late_return-all-c0-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 3.0,
+        "difference": 3.0,
+        "workload_id": "late_return-all-c3-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 3.0,
+        "difference": 3.0,
+        "workload_id": "late_return-all-c3-s29"
+      }
+    ],
+    "population_inference_supported": false,
+    "schema_version": 1
+  },
+  "recoverable_count": {
+    "acceptance_threshold_applied": false,
+    "analysis_status": "descriptive_exploratory",
+    "bootstrap": {
+      "confidence": 0.95,
+      "interval": [
+        0.3958333333333333,
+        1.125
+      ],
+      "method": "paired percentile bootstrap of mean difference",
+      "percentile_interpolation": "linear over sorted resample means",
+      "resamples": 2000,
+      "seed": 20261203
+    },
+    "caveats": [
+      "The entire workload pair is resampled; tasks and slots are not independent samples.",
+      "A synthetic scenario grid or related seeds do not establish representative independent sampling.",
+      "The interval is descriptive for the supplied pairs and does not validate a PDC hypothesis.",
+      "With one pair or constant differences the interval is degenerate and cannot establish uncertainty.",
+      "Confirmatory analysis requires its approved design, effect size, and uncertainty plan."
+    ],
+    "difference_direction": "candidate minus baseline; no improvement direction assumed",
+    "experimental_unit": "whole workload pair",
+    "mean_baseline": 2.625,
+    "mean_candidate": 3.375,
+    "mean_difference": 0.75,
+    "n_pairs": 48,
+    "pairs": [
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-none-c0-s7"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-none-c0-s29"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-none-c3-s7"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-none-c3-s29"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-partial-c0-s7"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-partial-c0-s29"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-partial-c3-s7"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-partial-c3-s29"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-all-c0-s7"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-all-c0-s29"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-all-c3-s7"
+      },
+      {
+        "baseline": 6.0,
+        "candidate": 6.0,
+        "difference": 0.0,
+        "workload_id": "online-all-c3-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-none-c0-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-none-c0-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-none-c3-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-none-c3-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-partial-c0-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-partial-c0-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 3.0,
+        "difference": 3.0,
+        "workload_id": "offline-partial-c3-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 3.0,
+        "difference": 3.0,
+        "workload_id": "offline-partial-c3-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-all-c0-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "workload_id": "offline-all-c0-s29"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 3.0,
+        "difference": 3.0,
+        "workload_id": "offline-all-c3-s7"
+      },
+      {
+        "baseline": 0.0,
+        "candidate": 3.0,
+        "difference": 3.0,
+        "workload_id": "offline-all-c3-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-none-c0-s7"
+      },
+      {
+        "baseline": 3.0,
+        "candidate": 3.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-none-c0-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-none-c3-s7"
+      },
+      {
+        "baseline": 3.0,
+        "candidate": 3.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-none-c3-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-partial-c0-s7"
+      },
+      {
+        "baseline": 3.0,
+        "candidate": 3.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-partial-c0-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 5.0,
+        "difference": 3.0,
+        "workload_id": "intermittent-partial-c3-s7"
+      },
+      {
+        "baseline": 3.0,
+        "candidate": 5.0,
+        "difference": 2.0,
+        "workload_id": "intermittent-partial-c3-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-all-c0-s7"
+      },
+      {
+        "baseline": 3.0,
+        "candidate": 3.0,
+        "difference": 0.0,
+        "workload_id": "intermittent-all-c0-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 6.0,
+        "difference": 4.0,
+        "workload_id": "intermittent-all-c3-s7"
+      },
+      {
+        "baseline": 3.0,
+        "candidate": 6.0,
+        "difference": 3.0,
+        "workload_id": "intermittent-all-c3-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "late_return-none-c0-s7"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "late_return-none-c0-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "late_return-none-c3-s7"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "late_return-none-c3-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "late_return-partial-c0-s7"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "late_return-partial-c0-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 5.0,
+        "difference": 3.0,
+        "workload_id": "late_return-partial-c3-s7"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 5.0,
+        "difference": 3.0,
+        "workload_id": "late_return-partial-c3-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "late_return-all-c0-s7"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 2.0,
+        "difference": 0.0,
+        "workload_id": "late_return-all-c0-s29"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 5.0,
+        "difference": 3.0,
+        "workload_id": "late_return-all-c3-s7"
+      },
+      {
+        "baseline": 2.0,
+        "candidate": 5.0,
+        "difference": 3.0,
+        "workload_id": "late_return-all-c3-s29"
+      }
+    ],
+    "population_inference_supported": false,
+    "schema_version": 1
+  }
+}

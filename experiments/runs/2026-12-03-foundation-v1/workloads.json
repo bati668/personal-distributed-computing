@@ -1,0 +1,2642 @@
+[
+  {
+    "id": "online-none-c0-s7",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "none",
+      "network": "online"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": false
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "online-none-c0-s29",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "none",
+      "network": "online"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": false
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "online-none-c3-s7",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "none",
+      "network": "online"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": false
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "online-none-c3-s29",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "none",
+      "network": "online"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": false
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "online-partial-c0-s7",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "partial",
+      "network": "online"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "online-partial-c0-s29",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "partial",
+      "network": "online"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "online-partial-c3-s7",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "partial",
+      "network": "online"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "online-partial-c3-s29",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "partial",
+      "network": "online"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "online-all-c0-s7",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "all",
+      "network": "online"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": true
+      }
+    ]
+  },
+  {
+    "id": "online-all-c0-s29",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "all",
+      "network": "online"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": true
+      }
+    ]
+  },
+  {
+    "id": "online-all-c3-s7",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "all",
+      "network": "online"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": true
+      }
+    ]
+  },
+  {
+    "id": "online-all-c3-s29",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "all",
+      "network": "online"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": true
+      }
+    ]
+  },
+  {
+    "id": "offline-none-c0-s7",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "none",
+      "network": "offline"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": false
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "offline-none-c0-s29",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "none",
+      "network": "offline"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": false
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "offline-none-c3-s7",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "none",
+      "network": "offline"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": false
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "offline-none-c3-s29",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "none",
+      "network": "offline"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": false
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "offline-partial-c0-s7",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "partial",
+      "network": "offline"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "offline-partial-c0-s29",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "partial",
+      "network": "offline"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "offline-partial-c3-s7",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "partial",
+      "network": "offline"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "offline-partial-c3-s29",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "partial",
+      "network": "offline"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "offline-all-c0-s7",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "all",
+      "network": "offline"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": true
+      }
+    ]
+  },
+  {
+    "id": "offline-all-c0-s29",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "all",
+      "network": "offline"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": true
+      }
+    ]
+  },
+  {
+    "id": "offline-all-c3-s7",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "all",
+      "network": "offline"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": true
+      }
+    ]
+  },
+  {
+    "id": "offline-all-c3-s29",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "all",
+      "network": "offline"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": true
+      }
+    ]
+  },
+  {
+    "id": "intermittent-none-c0-s7",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "none",
+      "network": "intermittent"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": false
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "intermittent-none-c0-s29",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "none",
+      "network": "intermittent"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": true
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": false
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "intermittent-none-c3-s7",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "none",
+      "network": "intermittent"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": false
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "intermittent-none-c3-s29",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "none",
+      "network": "intermittent"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": true
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": false
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "intermittent-partial-c0-s7",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "partial",
+      "network": "intermittent"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "intermittent-partial-c0-s29",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "partial",
+      "network": "intermittent"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": true
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "intermittent-partial-c3-s7",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "partial",
+      "network": "intermittent"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "intermittent-partial-c3-s29",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "partial",
+      "network": "intermittent"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": true
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "intermittent-all-c0-s7",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "all",
+      "network": "intermittent"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": true
+      }
+    ]
+  },
+  {
+    "id": "intermittent-all-c0-s29",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "all",
+      "network": "intermittent"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": true
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": true
+      }
+    ]
+  },
+  {
+    "id": "intermittent-all-c3-s7",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "all",
+      "network": "intermittent"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": true
+      }
+    ]
+  },
+  {
+    "id": "intermittent-all-c3-s29",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "all",
+      "network": "intermittent"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": true
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": false
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": true
+      }
+    ]
+  },
+  {
+    "id": "late_return-none-c0-s7",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "none",
+      "network": "late_return"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": false
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "late_return-none-c0-s29",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "none",
+      "network": "late_return"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": false
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "late_return-none-c3-s7",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "none",
+      "network": "late_return"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": false
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "late_return-none-c3-s29",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "none",
+      "network": "late_return"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": false
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "late_return-partial-c0-s7",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "partial",
+      "network": "late_return"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "late_return-partial-c0-s29",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "partial",
+      "network": "late_return"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "late_return-partial-c3-s7",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "partial",
+      "network": "late_return"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": false
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": false
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "late_return-partial-c3-s29",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "partial",
+      "network": "late_return"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": false
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": false
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": false
+      }
+    ]
+  },
+  {
+    "id": "late_return-all-c0-s7",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "all",
+      "network": "late_return"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": true
+      }
+    ]
+  },
+  {
+    "id": "late_return-all-c0-s29",
+    "local_capacity": 0,
+    "scenario": {
+      "cache": "all",
+      "network": "late_return"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": true
+      }
+    ]
+  },
+  {
+    "id": "late_return-all-c3-s7",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "all",
+      "network": "late_return"
+    },
+    "seed": 7,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": true
+      }
+    ]
+  },
+  {
+    "id": "late_return-all-c3-s29",
+    "local_capacity": 3,
+    "scenario": {
+      "cache": "all",
+      "network": "late_return"
+    },
+    "seed": 29,
+    "slots": [
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": false
+      },
+      {
+        "online": true
+      },
+      {
+        "online": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-0",
+        "input_cached": true
+      },
+      {
+        "id": "task-1",
+        "input_cached": true
+      },
+      {
+        "id": "task-2",
+        "input_cached": true
+      },
+      {
+        "id": "task-3",
+        "input_cached": true
+      },
+      {
+        "id": "task-4",
+        "input_cached": true
+      },
+      {
+        "id": "task-5",
+        "input_cached": true
+      }
+    ]
+  }
+]

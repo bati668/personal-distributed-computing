@@ -1,0 +1,1442 @@
+[
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 6376,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.0002179879998038814,
+    "workload_id": "online-none-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 6320,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00012844399998357403,
+    "workload_id": "online-none-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 6200,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00012115300023651798,
+    "workload_id": "online-none-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 6320,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00013595500013252604,
+    "workload_id": "online-none-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 6200,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011276000032012234,
+    "workload_id": "online-none-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 6320,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011333100019328413,
+    "workload_id": "online-none-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 6200,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011726699995051604,
+    "workload_id": "online-none-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 6320,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011296000002403161,
+    "workload_id": "online-none-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 6200,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011460299992904766,
+    "workload_id": "online-partial-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 6320,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011218899999221321,
+    "workload_id": "online-partial-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 6200,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.0001349230001324031,
+    "workload_id": "online-partial-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 6320,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00012942400007887045,
+    "workload_id": "online-partial-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 6200,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.0001125899998442037,
+    "workload_id": "online-partial-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 6320,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011223900037293788,
+    "workload_id": "online-partial-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 6200,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00013694700010091765,
+    "workload_id": "online-partial-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 6320,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011049600016121985,
+    "workload_id": "online-partial-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 6200,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011332099984429078,
+    "workload_id": "online-all-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 6320,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011575400003493996,
+    "workload_id": "online-all-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 6200,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00012852400004703668,
+    "workload_id": "online-all-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 6320,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011633600024651969,
+    "workload_id": "online-all-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 6200,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00013744699981543818,
+    "workload_id": "online-all-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 6320,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.0001153840003098594,
+    "workload_id": "online-all-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 6200,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00010953499986499082,
+    "workload_id": "online-all-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 6320,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011164799980178941,
+    "workload_id": "online-all-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4312,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 8.53779997669335e-05,
+    "workload_id": "offline-none-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00012429799971869215,
+    "workload_id": "offline-none-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4312,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 8.807300037005916e-05,
+    "workload_id": "offline-none-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00010630999986460665,
+    "workload_id": "offline-none-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4312,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 8.797200007393258e-05,
+    "workload_id": "offline-none-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.0001061500001924287,
+    "workload_id": "offline-none-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4312,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 8.614000034867786e-05,
+    "workload_id": "offline-none-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.0001056189998962509,
+    "workload_id": "offline-none-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4312,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 8.434700021098251e-05,
+    "workload_id": "offline-partial-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00012916500008941512,
+    "workload_id": "offline-partial-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4312,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.0007832500000404252,
+    "workload_id": "offline-partial-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011324100023557548,
+    "workload_id": "offline-partial-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4312,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 8.745100012674811e-05,
+    "workload_id": "offline-partial-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00013221899962445605,
+    "workload_id": "offline-partial-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4312,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.000381264000225201,
+    "workload_id": "offline-partial-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.0001237559999935911,
+    "workload_id": "offline-partial-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4312,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 9.208800020132912e-05,
+    "workload_id": "offline-all-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011859899996125023,
+    "workload_id": "offline-all-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4312,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00012576900007843506,
+    "workload_id": "offline-all-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.0001144620000559371,
+    "workload_id": "offline-all-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4312,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00019907000023522414,
+    "workload_id": "offline-all-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.0001470320003136294,
+    "workload_id": "offline-all-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4312,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 9.49830000536167e-05,
+    "workload_id": "offline-all-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011403200005588587,
+    "workload_id": "offline-all-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4592,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.0001480930000070657,
+    "workload_id": "intermittent-none-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00015715699964857777,
+    "workload_id": "intermittent-none-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4776,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00010310500010746182,
+    "workload_id": "intermittent-none-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.0001091049998649396,
+    "workload_id": "intermittent-none-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4592,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 9.727699989525718e-05,
+    "workload_id": "intermittent-none-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00010811299989654799,
+    "workload_id": "intermittent-none-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4776,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00010153299990633968,
+    "workload_id": "intermittent-none-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00010889399982261239,
+    "workload_id": "intermittent-none-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4592,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00014765199966859655,
+    "workload_id": "intermittent-partial-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011427199979152647,
+    "workload_id": "intermittent-partial-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4776,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011649599991869763,
+    "workload_id": "intermittent-partial-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00017962099991564173,
+    "workload_id": "intermittent-partial-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4592,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.0001001910000013595,
+    "workload_id": "intermittent-partial-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 6928,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.0001242970001840149,
+    "workload_id": "intermittent-partial-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4776,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00010036200001195539,
+    "workload_id": "intermittent-partial-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 6744,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00015377199997601565,
+    "workload_id": "intermittent-partial-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4592,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00016381699970224872,
+    "workload_id": "intermittent-all-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011920899987671874,
+    "workload_id": "intermittent-all-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4776,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 9.958000009646639e-05,
+    "workload_id": "intermittent-all-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.0002393700001448451,
+    "workload_id": "intermittent-all-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4592,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 9.706599985292996e-05,
+    "workload_id": "intermittent-all-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 6928,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00016079300030469312,
+    "workload_id": "intermittent-all-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4776,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00010456700010763598,
+    "workload_id": "intermittent-all-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 6744,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00012111200021536206,
+    "workload_id": "intermittent-all-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4496,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00014534899992213468,
+    "workload_id": "late_return-none-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011318099996060482,
+    "workload_id": "late_return-none-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4496,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.0001001810001071135,
+    "workload_id": "late_return-none-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00010913400001300033,
+    "workload_id": "late_return-none-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4496,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 9.57649999691057e-05,
+    "workload_id": "late_return-none-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00012782200019501033,
+    "workload_id": "late_return-none-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4496,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 9.401199986314168e-05,
+    "workload_id": "late_return-none-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011160900021423004,
+    "workload_id": "late_return-none-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4496,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 9.448199989492423e-05,
+    "workload_id": "late_return-partial-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00042003299995485577,
+    "workload_id": "late_return-partial-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4496,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.0001187289999506902,
+    "workload_id": "late_return-partial-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00012020099984511035,
+    "workload_id": "late_return-partial-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4496,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00010284500012858189,
+    "workload_id": "late_return-partial-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 6584,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00012615000014193356,
+    "workload_id": "late_return-partial-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4496,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 9.967100004359963e-05,
+    "workload_id": "late_return-partial-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 6584,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00012239399984537158,
+    "workload_id": "late_return-partial-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4496,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00018288499995833263,
+    "workload_id": "late_return-all-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011658600033115363,
+    "workload_id": "late_return-all-c0-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4496,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 9.92589998531912e-05,
+    "workload_id": "late_return-all-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 5440,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00011576399992918596,
+    "workload_id": "late_return-all-c0-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4496,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.0009997359998124011,
+    "workload_id": "late_return-all-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 6584,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00035408400026426534,
+    "workload_id": "late_return-all-c3-s7"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "remote_only",
+    "python_peak_traced_bytes": 4496,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00012156299999332987,
+    "workload_id": "late_return-all-c3-s29"
+  },
+  {
+    "error": null,
+    "limitations": [
+      "Allocation tracing adds overhead to the wall-time observation.",
+      "Peak traced Python allocations are not process RSS or total system memory.",
+      "No target-device energy, network delay, warmup, or cross-system comparison is measured.",
+      "The caller must inspect status and preserve error records and environment metadata."
+    ],
+    "policy": "local_fallback",
+    "python_peak_traced_bytes": 6584,
+    "scope": "local Python process diagnostics; not device performance or energy",
+    "status": "completed",
+    "wall_time_seconds": 0.00030856400007905904,
+    "workload_id": "late_return-all-c3-s29"
+  }
+]

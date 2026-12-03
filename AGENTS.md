@@ -18,7 +18,7 @@ Keep failed experiments and raw results. Never describe a plan, thought experime
 
 ## Repository maintenance
 
-Explicitly authorized maintenance may establish directory structure, navigation, documentation, and integrity tooling. It does not authorize a change to research scope, acceptance criteria, substantive baselines, publication status, or holdout access. Preserve existing record content and compatibility links during moves. Document the maintenance separately from research progress.
+Explicitly authorized maintenance may establish directory structure, navigation, documentation, and integrity tooling. The human additionally authorized implementation of the missing research foundation on 2026-12-03; its scope and evidence are recorded in `research_memory/2026-12-03-foundation-implementation.md`. This does not authorize a change to research scope, acceptance criteria, substantive scientific baselines, publication status, or holdout access. Preserve existing record content and compatibility links during moves. Document maintenance separately from research progress.
 
 Before a maintenance commit, run:
 
@@ -26,4 +26,4 @@ Before a maintenance commit, run:
 python3 harness/orchestration/check_repository.py
 ```
 
-This command checks tracked structure, references, and recorded hashes. It is a consistency check, not an authorization boundary or independent evaluator. Actual role isolation, protected evaluator execution, and external holdout provisioning remain unimplemented. Do not claim otherwise.
+This command checks tracked structure, references, and recorded hashes. It is a consistency check, not an authorization boundary or independent evaluator. Run `python3 harness/orchestration/run_checks.py` after infrastructure code changes. Read `harness/implementation_status.json` for implemented components and observed runtime limits. The candidate sandbox must pass its real preflight before running untrusted code; never bypass failure with an unsandboxed fallback. Independent researcher/evaluator credentials and external holdout provisioning remain absent. Do not claim that child-process controls or a second agent establish that independence.

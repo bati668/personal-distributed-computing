@@ -1,0 +1,45 @@
+{
+  "deterministic_artifacts": {
+    "analysis.json": {
+      "equal": true,
+      "original": "1c50ebc004819afc92fba29b1aaa8869b4d24ed035eba1688d7e6ddf48f4579f",
+      "reexecuted": "1c50ebc004819afc92fba29b1aaa8869b4d24ed035eba1688d7e6ddf48f4579f"
+    },
+    "correctness.json": {
+      "equal": true,
+      "original": "1e2fcc919af2335e9ca612b4817e3946d75076f863c577f0eb682e915478a67e",
+      "reexecuted": "1e2fcc919af2335e9ca612b4817e3946d75076f863c577f0eb682e915478a67e"
+    },
+    "correctness.jsonl": {
+      "equal": true,
+      "original": "5ce4ac1fad6ace48c887e2de260798f126489915c423953ca950daf8ba31658d",
+      "reexecuted": "5ce4ac1fad6ace48c887e2de260798f126489915c423953ca950daf8ba31658d"
+    },
+    "raw_results.jsonl": {
+      "equal": true,
+      "original": "7608366798de6860b567cd635ffaa80adb6a756ba42d5010bbab9b7e7cf58380",
+      "reexecuted": "7608366798de6860b567cd635ffaa80adb6a756ba42d5010bbab9b7e7cf58380"
+    },
+    "scope.json": {
+      "equal": true,
+      "original": "825e38d22de1e1b583796c550b7e64fcba39792884ed866fe3c649c9bac20d85",
+      "reexecuted": "825e38d22de1e1b583796c550b7e64fcba39792884ed866fe3c649c9bac20d85"
+    },
+    "workloads.json": {
+      "equal": true,
+      "original": "5ac4746a05c12f2a9c00084bb3ae689a30d6c1b6978d922fb0b0bf8f271a0002",
+      "reexecuted": "5ac4746a05c12f2a9c00084bb3ae689a30d6c1b6978d922fb0b0bf8f271a0002"
+    }
+  },
+  "excluded_nondeterministic_fields": [
+    "timestamp",
+    "local elapsed time",
+    "Python allocation diagnostics"
+  ],
+  "independent_reproduction": false,
+  "kind": "same_environment_reexecution",
+  "passed": true,
+  "reexecuted_policy_runs": 96,
+  "schema_version": 1,
+  "source_hashes_equal": true
+}

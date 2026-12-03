@@ -12,6 +12,8 @@ These policies are declarative. The repository checker can detect covered change
 
 Technical enforcement will require separately controlled research and evaluation environments and credentials. That is an unresolved implementation task, not a completed outcome of adding these files.
 
+The [candidate runtime](../orchestration/sandbox_runtime.md) now implements mandatory child-process controls and refuses execution when its preflight cannot establish them. This narrower implementation does not enforce the research-role permissions above. The [status record](../implementation_status.json) separates its blocked host execution from the still-unprovisioned evaluator and private storage.
+
 ## Holdout handling
 
 This repository is public. Never commit hidden datasets, hidden test cases, their expected answers, restricted evaluator code, or credentials here. The public `evaluation/holdout/` directory documents the intended boundary only. Its contents must not be included in an ordinary research-worker workspace.

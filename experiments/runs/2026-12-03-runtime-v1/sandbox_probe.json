@@ -1,0 +1,35 @@
+{
+  "command": [
+    "python3",
+    "-B",
+    "harness/orchestration/sandbox.py",
+    "probe"
+  ],
+  "exit_code": 3,
+  "python_source_path": "harness/orchestration/sandbox.py",
+  "result": {
+    "additional_budget_jpy": 0,
+    "backend": "bubblewrap_linux_x86_64",
+    "candidate_execution_attempted": false,
+    "holdout_accessed": false,
+    "independent_evaluation": false,
+    "isolation_preflight": {
+      "captured_output_bytes": 80,
+      "cause": null,
+      "output_complete": true,
+      "passed": false,
+      "reason": "Required sandbox controls could not be established.",
+      "returncode": 1,
+      "stderr": "bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted\n",
+      "stderr_sha256": "31c2cb0dffdeb9049fa2269e24af62df15e4161d4f752a648faf9630259725fe",
+      "stdout": "",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_seconds": 0.037724
+    },
+    "schema_version": 1,
+    "started_at_utc": "2026-12-03T07:51:56.509489+00:00",
+    "status": "sandbox_unavailable"
+  },
+  "source_sha256": "a6b997f72faf13d0915eadfa630b23bb47eaf1d70d0888525d106f467e53f833",
+  "stderr": ""
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "snapshot_root": "source_snapshot",
+  "source_sha256": {
+    "algorithms/local_fallback.py": "a8c478a5ae802e5c72963720e5f79a783ce01c66390a4a53c035175e0b9eb4c4",
+    "baselines/remote_only.py": "b5dac3fffd6fa9c6ad208cd65b832ac9ea96c9306c97f1050d571c3c9151f296",
+    "evaluation/correctness/checks.py": "5ec990d8ee8b70b85fb51de084edd80e8db6f56711ca104aca3ff23deddc1a9a",
+    "evaluation/performance/measure.py": "e6b4d32a43b3acf82ef90fe3720f26c66c2350c41d05064f3bbdf4c3baffbceb",
+    "evaluation/statistics/paired.py": "ccd45b94bc05ee734f81f8aa858a80096fa3e15a8ae4171d475c028d14f080ee",
+    "simulator/model.py": "5cb9b86bf45d9e8c32518d8b3aadc3b23257659be4089bc1339082e0bc2a4ac6",
+    "simulator/run_suite.py": "e349883c8b99ac438187c3afd7c47f793a5da3056b0035c94a2dd5ffe045ad89",
+    "simulator/workloads.py": "240e6c6c3de771f88605ec7e509ff899b10239c6f9ece18d44b0126187540d92"
+  },
+  "starting_revision": "8a1553dfb6c68afc3a523bd7e0c70e55e7586c23 + authorized foundation working tree; source_sha256 identifies executed code"
+}

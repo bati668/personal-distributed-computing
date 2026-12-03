@@ -30,7 +30,9 @@ Execute only feasible work with zero additional spending. Preserve candidate rev
 
 Run the local repository checker and inspect its output. Treat protected criteria, baselines, and evaluation definitions as read-only during ordinary research. Report any detected divergence; do not edit the policy or reference hashes to hide it.
 
-Separate exploratory findings from confirmatory conclusions. Apply the [promotion policy](../policies/promotion.md) before adding anything to validated hypotheses or findings. Independent evaluator isolation and hidden-workload infrastructure are not implemented, so ordinary hourly runs cannot claim that these requirements were satisfied merely by invoking another agent.
+Separate exploratory findings from confirmatory conclusions. Apply the [promotion policy](../policies/promotion.md) before adding anything to validated hypotheses or findings. Consult [implementation status](../implementation_status.json) and actual run records rather than inferring runtime capability from file presence. The public synthetic suite, finite-state checker, and candidate sandbox code are available; the sandbox currently fails its required host preflight. Independent evaluator credentials/environment and hidden-workload infrastructure remain absent, so ordinary hourly runs cannot claim that these requirements were satisfied merely by invoking another agent.
+
+For an authorized code iteration, run the [infrastructure checks](run_checks.py), preserve the relevant public run artifacts, and retain failures. Candidate execution must use [sandbox.py](sandbox.py) and stop if isolation is unavailable. The trusted built-in toy simulator is an infrastructure exploration; do not extend its results into H3, device-performance, or independent-validation claims. A numerical setting for a public fixture or descriptive bootstrap is not a scientific acceptance threshold.
 
 ## 5. Record and report
 

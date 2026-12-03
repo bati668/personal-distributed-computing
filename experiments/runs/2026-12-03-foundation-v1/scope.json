@@ -1,0 +1,17 @@
+{
+  "additional_spending_jpy": 0,
+  "confirmatory": false,
+  "holdout_used": false,
+  "hypothesis_validated": false,
+  "independent_reproduction": false,
+  "kind": "public_synthetic_infrastructure_exploration",
+  "limitations": [
+    "No physical device, runtime continuation, AI inference, or external side effect is modeled.",
+    "Computation takes one abstract slot; reconciliation has zero modeled time and transfer cost.",
+    "Local capacity counts retained task results, not bytes; energy is not measured.",
+    "Inputs and runtime are assumed preloaded when input_cached is true; preparation is not priced.",
+    "The carried device and authoritative server never lose durable storage.",
+    "These deliberately chosen scenarios and repeated controls are not independent samples from real workloads.",
+    "Bootstrap intervals exercise the analysis pipeline; they do not support population or H3 inference."
+  ]
+}

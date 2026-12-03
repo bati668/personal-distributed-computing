@@ -1,0 +1,90 @@
+{
+  "command": [
+    "python3",
+    "formal/check_custody.py",
+    "--tasks",
+    "2",
+    "--capacity",
+    "1",
+    "--variant",
+    "volatile_ack"
+  ],
+  "exit_code": 1,
+  "result": {
+    "action_coverage": {
+      "CompleteLocal": 1,
+      "ToggleWAN": 1
+    },
+    "counterexample": {
+      "trace": [
+        {
+          "action": "Init",
+          "state": {
+            "acknowledged": [],
+            "authoritative_commit_counts": [
+              0,
+              0
+            ],
+            "local_durable": [],
+            "online": false
+          }
+        },
+        {
+          "action": "CompleteLocal(0)",
+          "state": {
+            "acknowledged": [
+              0
+            ],
+            "authoritative_commit_counts": [
+              0,
+              0
+            ],
+            "local_durable": [],
+            "online": false
+          }
+        }
+      ],
+      "violated_invariants": [
+        "AcknowledgedRecoverable"
+      ]
+    },
+    "evidence_class": "bounded_synthetic_model_check",
+    "exploration_complete": false,
+    "implementation_refinement_checked": false,
+    "independent_reproduction": false,
+    "invariants": [
+      "TypeOK",
+      "AcknowledgedRecoverable",
+      "SingleAuthoritativeCommit",
+      "CapacityRespected"
+    ],
+    "model": "task_custody_v1",
+    "parameters": {
+      "capacity": 1,
+      "max_states": 250000,
+      "tasks": 2,
+      "variant": "volatile_ack"
+    },
+    "python_version": "3.12.16",
+    "reachability_witnesses": {
+      "offline_local_completion": true,
+      "reclaimed_local_capacity": false,
+      "retry_after_acceptance": false
+    },
+    "result": "counterexample_found",
+    "schema_version": 1,
+    "source_sha256": {
+      "check_custody.py": "54d7023dbeaf20b4cecdb754faccc353ccb4502159e9c6c683cb3b43f9a6ae08",
+      "tla/TaskCustody.cfg": "44ed1f66d2bb9cdc6498db6573db7a6f4d9cb7a84ccee77754ac5a4632f15121",
+      "tla/TaskCustody.tla": "c5da6ac181e3eaa7ffe2a68aa0c1c289e62d14118ed9f4d7831aea8e84bec378"
+    },
+    "states_discovered": 3,
+    "states_expanded": 0,
+    "states_expansion_started": 1,
+    "tlc_executed": false,
+    "transitions_examined": 2,
+    "unbounded_proof": false,
+    "unexpanded_frontier_at_stop": 1
+  },
+  "stderr": ""
+}

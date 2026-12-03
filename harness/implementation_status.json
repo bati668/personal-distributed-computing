@@ -1,0 +1,74 @@
+{
+  "additional_spending_jpy": 0,
+  "as_of_utc": "2026-12-03",
+  "components": {
+    "bounded_safety": {
+      "implementation": "formal/check_custody.py",
+      "implementation_refinement_proved": false,
+      "status": "implemented_and_executed",
+      "unbounded_proof": false
+    },
+    "candidate_sandbox": {
+      "candidate_execution_attempted": false,
+      "evidence": "experiments/runs/2026-12-03-runtime-v1/sandbox_probe.json",
+      "implementation": "harness/orchestration/sandbox.py",
+      "observation": "bwrap NETLINK_ROUTE socket creation denied with Operation not permitted",
+      "status": "implemented_host_preflight_failed",
+      "unsafe_fallback": false
+    },
+    "independent_evaluator_environment": {
+      "status": "not_provisioned"
+    },
+    "lean": {
+      "status": "not_implemented_toolchain_unavailable_proof_not_selected"
+    },
+    "local_diagnostics": {
+      "implementation": "evaluation/performance/measure.py",
+      "scope": "elapsed local Python time and traced allocations; no energy or device performance claim",
+      "status": "implemented_and_executed"
+    },
+    "paired_statistics": {
+      "implementation": "evaluation/statistics/paired.py",
+      "scope": "descriptive whole-workload bootstrap; no confirmatory acceptance threshold",
+      "status": "implemented_and_executed"
+    },
+    "private_holdout_storage": {
+      "researcher_access": "forbidden",
+      "status": "not_provisioned"
+    },
+    "public_candidate_interface": {
+      "holdout_mode": false,
+      "implementation": "harness/orchestration/evaluate_public_candidate.py",
+      "status": "implemented_unit_tested_end_to_end_blocked_by_sandbox"
+    },
+    "public_simulator": {
+      "implementation": "simulator/model.py",
+      "scope": "public synthetic task-custody model; no application outputs or real device measurements",
+      "status": "implemented_and_executed"
+    },
+    "real_application_and_device_experiments": {
+      "status": "not_executed_workload_and_comparison_protocol_pending"
+    },
+    "reference_and_candidate": {
+      "novelty_claim": false,
+      "scientific_comparator_adopted": false,
+      "status": "implemented_for_public_infrastructure_fixtures"
+    },
+    "researcher_evaluator_credentials": {
+      "status": "not_separated"
+    },
+    "tla": {
+      "implementation": "formal/tla/TaskCustody.tla",
+      "status": "source_written_tlc_not_available_or_executed"
+    },
+    "trace_correctness": {
+      "implementation": "evaluation/correctness/checks.py",
+      "scope": "event legality and independent aggregate recomputation; not independent evaluator identity",
+      "status": "implemented_and_executed"
+    }
+  },
+  "evidence_record": "experiments/2026-12-03-foundation.md",
+  "schema_version": 1,
+  "scientific_acceptance_criteria_changed": false,
+  "scientific_milestones_completed_by_this_work": []
+}
