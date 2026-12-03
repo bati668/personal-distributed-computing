@@ -6,10 +6,10 @@ The [machine-readable index](index.json) contains **67 screened distinct works**
 
 ## Evidence depth
 
-- 4 initial records: review depth was not explicitly recorded; retain `preliminary_screening_depth_unspecified`.
-- 4 records: abstract/metadata or publisher-abstract screening.
+- 3 initial records: review depth was not explicitly recorded; retain `preliminary_screening_depth_unspecified`.
+- 3 records: abstract/metadata or publisher-abstract screening.
 - 1 record: official design description (Plan 9), without a comparative evaluation extracted here.
-- 48 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 50 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
 
 - 10 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
@@ -22,14 +22,14 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 | [P001](p001-amoeba-experiences-1990.md) | 1990 | Experiences with the Amoeba Distributed Operating System | `preliminary_screening_depth_unspecified` |
 | [P002](p002-amoeba-performance-1989.md) | 1989 | Performance of the Amoeba Distributed Operating System | `preliminary_screening_depth_unspecified` |
 | [P003](p003-vm-cloudlets-2009.md) | 2009 | The Case for VM-Based Cloudlets in Mobile Computing | `preliminary_screening_depth_unspecified` |
-| [P004](p004-maui-2010.md) | 2010 | MAUI: Making Smartphones Last Longer with Code Offload | `preliminary_screening_depth_unspecified` |
+| [P004](p004-maui-2010.md) | 2010 | MAUI: Making Smartphones Last Longer with Code Offload | `full_text_relevant_sections` |
 | [P005](p005-sprite-os-1988.md) | 1988 | The Sprite Network Operating System | `abstract_metadata` |
 | [P006](p006-sprite-migration-1991.md) | 1991 | Transparent Process Migration: Design Alternatives and the Sprite Implementation | `publisher_abstract` |
 | [P007](p007-plan9-1995.md) | 1995 | Plan 9 from Bell Labs | `official_design_description` |
 | [P008](p008-internet-suspend-resume-2002.md) | 2002 | Internet Suspend/Resume | `full_text_relevant_sections` |
 | [P009](p009-thin-client-experience-2006.md) | 2006 | Quantifying Interactive User Experience on Thin Clients | `full_text_relevant_sections` |
 | [P010](p010-snowbird-2007.md) | 2007 | Interactive Resource-Intensive Applications Made Easy | `full_text_relevant_sections` |
-| [P011](p011-clonecloud-2011.md) | 2011 | CloneCloud: Elastic Execution between Mobile Device and Cloud | `abstract_only` |
+| [P011](p011-clonecloud-2011.md) | 2011 | CloneCloud: Elastic Execution between Mobile Device and Cloud | `full_text_relevant_sections` |
 | [P012](p012-edge-vm-migration-2017.md) | 2017 | Fast Transparent Virtual Machine Migration in Distributed Edge Clouds | `abstract_only` |
 | [P013](p013-coda-disconnected-1992.md) | 1992 | Disconnected Operation in the Coda File System | `full_text_relevant_sections` |
 | [P014](p014-coda-experience-1993.md) | 1993 | Experience with Disconnected Operation in a Mobile Computing Environment | `full_text_relevant_sections` |

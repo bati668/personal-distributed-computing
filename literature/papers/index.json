@@ -59,17 +59,22 @@
       "title": "MAUI: Making Smartphones Last Longer with Code Offload",
       "year": 2010,
       "authors_as_recorded": "Cuervo et al.",
-      "doi": null,
-      "doi_verification": "not_recorded",
+      "doi": "10.1145/1814433.1814441",
+      "doi_verification": "publisher_metadata_confirmed",
       "note_path": "literature/papers/p004-maui-2010.md",
-      "evidence_path": "literature/evidence/2026-12-03-foundations.md",
-      "evidence_entry": 4,
-      "evidence_depth": "preliminary_screening_depth_unspecified",
+      "evidence_path": "literature/evidence/2026-12-04-offload-method-review.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
       "source_urls": [
-        "https://www.microsoft.com/en-us/research/publication/maui-making-smartphones-last-longer-with-code-offload/"
+        "https://www.microsoft.com/en-us/research/publication/maui-making-smartphones-last-longer-with-code-offload/",
+        "https://doi.org/10.1145/1814433.1814441",
+        "https://www.andrew.cmu.edu/course/15-821/assets/READINGS/PAPERS/cuervo2010.pdf"
       ],
       "screened_on": "2026-12-03",
-      "independently_reproduced": false
+      "independently_reproduced": false,
+      "prior_evidence_path": "literature/evidence/2026-12-03-foundations.md",
+      "prior_evidence_entry": 4,
+      "last_reviewed_on": "2026-12-04"
     },
     {
       "id": "P005",
@@ -186,17 +191,21 @@
       "year": 2011,
       "authors_as_recorded": "Chun et al.",
       "doi": "10.1145/1966445.1966473",
-      "doi_verification": "as_recorded",
+      "doi_verification": "publisher_metadata_confirmed",
       "note_path": "literature/papers/p011-clonecloud-2011.md",
-      "evidence_path": "literature/evidence/2026-12-03-state-and-interactivity.md",
-      "evidence_entry": 7,
-      "evidence_depth": "abstract_only",
+      "evidence_path": "literature/evidence/2026-12-04-offload-method-review.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
       "source_urls": [
         "https://doi.org/10.1145/1966445.1966473",
-        "https://snu.elsevierpure.com/en/publications/clonecloud-elastic-execution-between-mobile-device-and-cloud/"
+        "https://snu.elsevierpure.com/en/publications/clonecloud-elastic-execution-between-mobile-device-and-cloud/",
+        "https://www.cis.upenn.edu/~mhnaik/papers/eurosys11.pdf"
       ],
       "screened_on": "2026-12-03",
-      "independently_reproduced": false
+      "independently_reproduced": false,
+      "prior_evidence_path": "literature/evidence/2026-12-03-state-and-interactivity.md",
+      "prior_evidence_entry": 7,
+      "last_reviewed_on": "2026-12-04"
     },
     {
       "id": "P012",
