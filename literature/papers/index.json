@@ -441,6 +441,62 @@
       "doi_aliases": [
         "10.48550/arXiv.2411.02829"
       ]
+    },
+    {
+      "id": "P025",
+      "title": "Fault-tolerant and Transactional Stateful Serverless Workflows",
+      "year": 2020,
+      "authors_as_recorded": "Haoran Zhang, Adney Cardoza, Peter Baile Chen, Sebastian Angel, Vincent Liu",
+      "doi": null,
+      "doi_verification": "not_listed_in_official_proceedings_record",
+      "note_path": "literature/papers/p025-beldi-2020.md",
+      "evidence_path": "literature/evidence/2026-12-03-durable-execution.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/osdi20/presentation/zhang-haoran",
+        "https://files.usenix.org/s3fs-public/cdn/osdi20-zhang_haoran.pdf",
+        "https://github.com/eniac/Beldi"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P026",
+      "title": "Automated Verification of Idempotence for Stateful Serverless Applications",
+      "year": 2023,
+      "authors_as_recorded": "Haoran Ding, Zhaoguo Wang, Zhuohao Shen, Rong Chen, Haibo Chen",
+      "doi": null,
+      "doi_verification": "not_listed_in_official_proceedings_record",
+      "note_path": "literature/papers/p026-flux-2023.md",
+      "evidence_path": "literature/evidence/2026-12-03-durable-execution.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/osdi23/presentation/ding",
+        "https://www.usenix.org/system/files/osdi23-ding.pdf"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P027",
+      "title": "Netherite: Efficient Execution of Serverless Workflows",
+      "year": 2022,
+      "authors_as_recorded": "Sebastian Burckhardt, Badrish Chandramouli, Chris Gillum, David Justo, Konstantinos Kallas, Connor McMahon, Christopher S. Meiklejohn, Xiangfeng Zhu",
+      "doi": "10.14778/3529337.3529344",
+      "doi_verification": "publisher_or_proceedings_metadata",
+      "note_path": "literature/papers/p027-netherite-2022.md",
+      "evidence_path": "literature/evidence/2026-12-03-durable-execution.md",
+      "evidence_entry": 3,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.vldb.org/pvldb/vol15/p1591-burckhardt.pdf",
+        "https://doi.org/10.14778/3529337.3529344",
+        "https://github.com/microsoft/durabletask-netherite/tree/vldb-oct-2021"
+      ],
+      "screened_on": "2026-12-03",
+      "independently_reproduced": false
     }
   ]
 }

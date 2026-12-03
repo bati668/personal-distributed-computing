@@ -2,14 +2,14 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **24 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **27 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
 - 4 initial records: review depth was not explicitly recorded; retain `preliminary_screening_depth_unspecified`.
 - 4 records: abstract/metadata or publisher-abstract screening.
 - 1 record: official design description (Plan 9), without a comparative evaluation extracted here.
-- 13 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 16 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
 
 - 2 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
@@ -44,6 +44,10 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 | [P022](p022-correctable-operation-2026.md) | 2026 | Real-Time Fusion of Device, Cloudlet & Cloud AI | `full_text_relevant_sections` |
 | [P023](p023-edgeshard-2025.md) | 2025 | EdgeShard: Efficient LLM Inference via Collaborative Edge Computing | `preprint_full_text_relevant_sections_published_metadata` |
 | [P024](p024-ce-collm-2025.md) | 2025 | CE-CoLLM: Efficient and Adaptive Large Language Models Through Cloud-Edge Collaboration | `preprint_full_text_relevant_sections_published_metadata` |
+
+| [P025](p025-beldi-2020.md) | 2020 | Fault-tolerant and Transactional Stateful Serverless Workflows | `full_text_relevant_sections` |
+| [P026](p026-flux-2023.md) | 2023 | Automated Verification of Idempotence for Stateful Serverless Applications | `full_text_relevant_sections` |
+| [P027](p027-netherite-2022.md) | 2022 | Netherite: Efficient Execution of Serverless Workflows | `full_text_relevant_sections` |
 
 ## Adding evidence
 
