@@ -1,0 +1,9 @@
+# Candidate gap: portable work under explicit semantic and authority constraints
+
+Milestone ID: 1. Provisional. [Source review](../evidence/2026-12-04-invariant-confluence-and-mobisnap.md).
+
+P058–P059 show that portable intent programs, delayed user notification, and offline outcome guarantees using reservations are established prior art. P060 gives a precise framework for deciding which database operations need coordination. Do not claim novelty for these mechanisms or assume every task can be committed offline.
+
+Illustrative counterexample (reasoning, not an experiment or formal proof): with one remaining inventory unit, two disconnected replicas each accept an order for one unit. Each local outcome satisfies its local nonnegative-inventory test; merging both independent orders violates global capacity. Preallocated nonduplicable rights can prevent this particular conflict but constrain availability when the wrong replica has the rights. If a borrowed host can clone or roll back those rights, ordinary crash-only assumptions no longer suffice. If a lease expires before an intent reaches the authority, the reservation-based promise may fail. No general solution is established here.
+
+For RQ2/RQ3, compare semantic replay with reservations, escrow, and durable deferred intent (candidate families only). A bounded future workload could combine a shared calendar or inventory action with a user moving away from the host before confirmation. Measure recoverable work, guaranteed-but-pending outcomes, actual acceptance, rejection/correction, preallocation and reconciliation costs. Include poor demand predictions, no initial rights, expired leases, and unavailable authority. A competing explanation is that Mobisnap-style reservations already provide the same result and overhead under equivalent assumptions. Distinguish trustworthy carried state from untrusted host state. No baseline selected, no thresholds changed, no hypothesis promoted.

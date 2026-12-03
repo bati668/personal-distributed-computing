@@ -2,16 +2,16 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **57 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **60 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
 - 4 initial records: review depth was not explicitly recorded; retain `preliminary_screening_depth_unspecified`.
 - 4 records: abstract/metadata or publisher-abstract screening.
 - 1 record: official design description (Plan 9), without a comparative evaluation extracted here.
-- 40 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 42 records: relevant full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
 
-- 8 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
+- 9 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
 Metadata absent from the original records remains absent. Coda's journal DOI retains its unverified-publisher annotation. Bayou's two DOI aliases and alternate conference/technical-report versions do not create additional paper records.
 
@@ -86,6 +86,10 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 | [P055](p055-wave-2019.md) | 2019 | WAVE: A Decentralized Authorization Framework with Transitive Delegation | `full_text_relevant_sections` |
 | [P056](p056-bounded-counter-2015.md) | 2015 | Extending Eventually Consistent Cloud Databases for Enforcing Numeric Invariants | `preprint_full_text_relevant_sections_published_metadata` |
 | [P057](p057-exo-leasing-2008.md) | 2008 | Exo-Leasing: Escrow Synchronization for Mobile Clients of Commodity Storage Servers | `full_text_relevant_sections` |
+
+| [P058](p058-mobisnap-transactions-2000.md) | 2000 | Mobile Transaction Management in Mobisnap | `preprint_full_text_relevant_sections_published_metadata` |
+| [P059](p059-mobisnap-reservations-2003.md) | 2003 | Reservations for Conflict Avoidance in a Mobile Database System | `full_text_relevant_sections` |
+| [P060](p060-invariant-confluence-2014.md) | 2014 | Coordination Avoidance in Database Systems | `full_text_relevant_sections` |
 
 ## Adding evidence
 

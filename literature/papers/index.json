@@ -1043,6 +1043,64 @@
       ],
       "screened_on": "2026-12-04",
       "independently_reproduced": false
+    },
+    {
+      "id": "P058",
+      "title": "Mobile Transaction Management in Mobisnap",
+      "year": 2000,
+      "authors_as_recorded": "Nuno Preguiça, Carlos Baquero, Francisco Moura, J. Legatheaux Martins, Rui Oliveira, Henrique Domingos, J. Orlando Pereira, Sérgio Duarte",
+      "doi": "10.1007/3-540-44472-6_33",
+      "doi_verification": "publisher_metadata",
+      "note_path": "literature/papers/p058-mobisnap-transactions-2000.md",
+      "evidence_path": "literature/evidence/2026-12-04-invariant-confluence-and-mobisnap.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1007/3-540-44472-6_33",
+        "https://link.springer.com/chapter/10.1007/3-540-44472-6_33",
+        "https://asc.di.fct.unl.pt/~nmp/pubs/adbis-2000.pdf"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P059",
+      "title": "Reservations for Conflict Avoidance in a Mobile Database System",
+      "year": 2003,
+      "authors_as_recorded": "Nuno Preguiça, J. Legatheaux Martins, Miguel Cunha, Henrique Domingos",
+      "doi": "10.1145/1066116.1189038",
+      "doi_verification": "institutional_publication_metadata",
+      "note_path": "literature/papers/p059-mobisnap-reservations-2003.md",
+      "evidence_path": "literature/evidence/2026-12-04-invariant-confluence-and-mobisnap.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/1066116.1189038",
+        "https://www.usenix.org/conference/mobisys2003/reservations-conflict-avoidance-mobile-database-system",
+        "https://www.usenix.org/legacy/events/mobisys03/tech/full_papers/preguica/preguica_html/index.html",
+        "https://novaresearch.unl.pt/en/publications/reservations-for-conflict-avoidance-in-a-mobile-database-system-2/"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P060",
+      "title": "Coordination Avoidance in Database Systems",
+      "year": 2014,
+      "authors_as_recorded": "Peter Bailis, Alan Fekete, Michael J. Franklin, Ali Ghodsi, Joseph M. Hellerstein, Ion Stoica",
+      "doi": "10.14778/2735508.2735509",
+      "doi_verification": "bibliographic_metadata",
+      "note_path": "literature/papers/p060-invariant-confluence-2014.md",
+      "evidence_path": "literature/evidence/2026-12-04-invariant-confluence-and-mobisnap.md",
+      "evidence_entry": 3,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.14778/2735508.2735509",
+        "https://www.vldb.org/pvldb/vol8/p185-bailis.pdf",
+        "https://dblp.org/rec/journals/pvldb/BailisFFGHS14.html"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
     }
   ]
 }

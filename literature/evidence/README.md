@@ -28,6 +28,8 @@ The first three records preserve the previously published research notes **byte 
 
 | [Delegation and escrow](2026-12-04-delegation-and-escrow.md) | 4 | 57 |
 
+| [Mobile transactions and invariant confluence](2026-12-04-invariant-confluence-and-mobisnap.md) | 3 | 60 |
+
 Original paths one directory above remain as short link pages so previously shared URLs continue to work. New evidence belongs here. Preserve negative results and access limits; corrections should be traceable rather than silently upgrading past evidence.
 
 See the [paper index](../papers/README.md) for individual records and [candidate gaps](../research_gaps/README.md) for interpretations that remain unvalidated.
