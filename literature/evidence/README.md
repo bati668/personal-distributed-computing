@@ -36,6 +36,8 @@ The first three records preserve the previously published research notes **byte 
 
 | [Cue reliability and LLM response latency](2026-12-04-cue-reliability-and-llm-latency.md) | 2 | 67 |
 
+| [Checkpoint durability and disaggregated OS](2026-12-04-checkpoint-and-disaggregated-os.md) | 2 | 69 |
+
 Original paths one directory above remain as short link pages so previously shared URLs continue to work. New evidence belongs here. Preserve negative results and access limits; corrections should be traceable rather than silently upgrading past evidence.
 
 See the [paper index](../papers/README.md) for individual records and [candidate gaps](../research_gaps/README.md) for interpretations that remain unvalidated.

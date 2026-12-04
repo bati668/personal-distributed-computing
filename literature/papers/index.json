@@ -1268,6 +1268,43 @@
       "evidence_entry": 2,
       "screened_on": "2026-12-04",
       "independently_reproduced": false
+    },
+    {
+      "id": "P068",
+      "title": "DMTCP: Transparent Checkpointing for Cluster Computations and the Desktop",
+      "year": 2009,
+      "authors_as_recorded": "Jason Ansel, Kapil Arya, Gene Cooperman",
+      "doi": "10.1109/IPDPS.2009.5161063",
+      "note_path": "literature/papers/p068-dmtcp-2009.md",
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://dspace.mit.edu/entities/publication/4139cf19-6475-4d72-be17-2fef3984a682",
+        "https://people.csail.mit.edu/jansel/papers/2009ipdps-dmtcp.pdf",
+        "https://doi.org/10.1109/IPDPS.2009.5161063"
+      ],
+      "doi_verification": "institutional_published_metadata_confirmed",
+      "evidence_path": "literature/evidence/2026-12-04-checkpoint-and-disaggregated-os.md",
+      "evidence_entry": 1,
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P069",
+      "title": "LegoOS: A Disseminated, Distributed OS for Hardware Resource Disaggregation",
+      "year": 2018,
+      "authors_as_recorded": "Yizhou Shan, Yutong Huang, Yilun Chen, Yiying Zhang",
+      "doi": null,
+      "note_path": "literature/papers/p069-legoos-2018.md",
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/osdi18/presentation/shan",
+        "https://www.usenix.org/system/files/osdi18-shan.pdf"
+      ],
+      "doi_verification": "not_listed_in_official_bibliography",
+      "evidence_path": "literature/evidence/2026-12-04-checkpoint-and-disaggregated-os.md",
+      "evidence_entry": 2,
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
     }
   ]
 }

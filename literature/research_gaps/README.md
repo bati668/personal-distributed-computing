@@ -32,6 +32,8 @@ A gap candidate identifies something not established by the currently reviewed e
 
 - [Reliable attention recovery under distributed failure](2026-12-04-cue-reliability-and-llm-latency-gaps.md)
 
+- [Durability and resource granularity](2026-12-04-durability-and-resource-granularity-gaps.md)
+
 Hypotheses belong in [hypotheses](../../hypotheses/README.md); verified project findings belong in `findings/` only after the project's validation and approval requirements are met. Literature inferences must not be silently promoted there.
 
 [Back to literature](../README.md)

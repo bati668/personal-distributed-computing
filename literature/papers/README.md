@@ -2,12 +2,12 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **67 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **69 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
-- 55 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
-- 12 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
+- 56 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 13 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
 Metadata absent from the original records remains absent. Coda's journal DOI retains its unverified-publisher annotation. Bayou's two DOI aliases and alternate conference/technical-report versions do not create additional paper records.
 
@@ -96,6 +96,9 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 
 | [P066](p066-ar-cue-reliability-2025.md) | 2025 | AR Cue Reliability for Interrupted Task Resumption Affects Users' Resumption Strategies and Performance | `full_text_relevant_sections` |
 | [P067](p067-human-llm-latency-2026.md) | 2026 | The Impact of Response Latency and Task Type on Human-LLM Interaction and Perception | `full_text_relevant_sections` |
+
+| [P068](p068-dmtcp-2009.md) | 2009 | DMTCP: Transparent Checkpointing for Cluster Computations and the Desktop | `preprint_full_text_relevant_sections_published_metadata` |
+| [P069](p069-legoos-2018.md) | 2018 | LegoOS: A Disseminated, Distributed OS for Hardware Resource Disaggregation | `full_text_relevant_sections` |
 
 ## Adding evidence
 
