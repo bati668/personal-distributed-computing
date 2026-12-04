@@ -2,12 +2,12 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **93 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **97 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
-- 72 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
-- 21 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
+- 75 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 22 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
 Metadata absent from the original records remains absent. Coda's journal DOI retains its unverified-publisher annotation. Bayou's two DOI aliases and alternate conference/technical-report versions do not create additional paper records.
 
@@ -132,6 +132,11 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 
 | [P092](p092-mobile-notifications-in-situ-2014.md) | 2014 | An In-Situ Study of Mobile Phone Notifications | `preprint_full_text_relevant_sections_published_metadata` |
 | [P093](p093-my-phone-and-me-2016.md) | 2016 | My Phone and Me: Understanding People's Receptivity to Mobile Notifications | `preprint_full_text_relevant_sections_published_metadata` |
+
+| [P094](p094-copilot-field-experiments-2026.md) | 2026 | The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers | `preprint_full_text_relevant_sections_published_metadata` |
+| [P095](p095-echoes-ai-maintainability-2026.md) | 2026 | Echoes of AI: Investigating the downstream effects of AI assistants on software maintainability | `full_text_relevant_sections` |
+| [P096](p096-agent-developer-behavior-2026.md) | 2026 | Does Working with AI Agents Change How Developers Code, Test, and Review? | `full_text_relevant_sections` |
+| [P097](p097-erebus-ar-access-control-2023.md) | 2023 | Erebus: Access Control for Augmented Reality Systems | `full_text_relevant_sections` |
 
 ## Adding evidence
 

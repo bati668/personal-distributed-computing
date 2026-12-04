@@ -1,0 +1,9 @@
+# Agent output, human handoff and sensor authority — provisional
+
+Milestone ID: 1. [Evidence](../evidence/2026-12-04-agent-work-and-ar-permissions.md); relates to RQ1–RQ3, not a validated finding or new acceptance criterion.
+
+P094 distinguishes activity from completed PRs; P095 shows initial creation and downstream maintenance need separate evidence; P096 demonstrates that pre/post changes may disappear with a concurrent comparator. None establishes reduced sensitivity to network latency. Compare equivalent task outcomes under matched network conditions, account for documentation, review, correction and downstream handoff; retain incomplete/failed work. A non-AI asynchronous workflow or ordinary local editor plus existing agents could match PDC. Reject a claim of AI-specific latency benefit if it disappears after these controls. These are exploratory comparison considerations, not selected baselines or thresholds.
+
+P097 shows endpoint least-privilege filtering is established prior art and may impose nontrivial costs for camera data. Separate local capture authority, remote processing authorization, and authoritative external effects. A portable checkpoint must not imply portable sensor permissions. An offline or migrated task must not assume that an authorization from a prior physical context remains valid. Candidate comparisons include local semantic extraction and existing contextual permission frameworks; assess privacy leakage, false detections, end-to-end latency, resource cost and recovery. No new mechanism adopted. Existing mechanisms may suffice; no claim of novelty or H2/H3 support.
+
+Next: inspect LensCap and secure AR output, then review literature coverage and evidence depth against the existing milestone exit requirements. No formal model or experiment executed.

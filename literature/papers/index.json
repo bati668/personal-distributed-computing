@@ -1750,6 +1750,78 @@
       "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
       "screened_on": "2026-12-04",
       "independently_reproduced": false
+    },
+    {
+      "id": "P094",
+      "title": "The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers",
+      "year": 2026,
+      "authors_as_recorded": "Cui, Demirer, Jaffe, Musolff, Peng, Salz",
+      "doi": "10.1287/mnsc.2025.00535",
+      "doi_verification": "publisher metadata confirmed",
+      "note_path": "literature/papers/p094-copilot-field-experiments-2026.md",
+      "source_urls": [
+        "https://doi.org/10.1287/mnsc.2025.00535",
+        "https://economics.mit.edu/sites/default/files/inline-files/draft_copilot_experiments.pdf"
+      ],
+      "evidence_path": "literature/evidence/2026-12-04-agent-work-and-ar-permissions.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P095",
+      "title": "Echoes of AI: Investigating the downstream effects of AI assistants on software maintainability",
+      "year": 2026,
+      "authors_as_recorded": "Borg et al.",
+      "doi": "10.1007/s10664-026-10889-1",
+      "doi_verification": "publisher metadata confirmed",
+      "note_path": "literature/papers/p095-echoes-ai-maintainability-2026.md",
+      "source_urls": [
+        "https://doi.org/10.1007/s10664-026-10889-1",
+        "https://link.springer.com/article/10.1007/s10664-026-10889-1"
+      ],
+      "evidence_path": "literature/evidence/2026-12-04-agent-work-and-ar-permissions.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P096",
+      "title": "Does Working with AI Agents Change How Developers Code, Test, and Review?",
+      "year": 2026,
+      "authors_as_recorded": "Hamza, Siemon, Awan",
+      "doi": "10.4230/LIPIcs.ESEM.2026.67",
+      "doi_verification": "publisher metadata confirmed",
+      "note_path": "literature/papers/p096-agent-developer-behavior-2026.md",
+      "source_urls": [
+        "https://doi.org/10.4230/LIPIcs.ESEM.2026.67",
+        "https://drops.dagstuhl.de/storage/00lipics/lipics-vol394-esem2026/LIPIcs.ESEM.2026.67/LIPIcs.ESEM.2026.67.pdf"
+      ],
+      "evidence_path": "literature/evidence/2026-12-04-agent-work-and-ar-permissions.md",
+      "evidence_entry": 3,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P097",
+      "title": "Erebus: Access Control for Augmented Reality Systems",
+      "year": 2023,
+      "authors_as_recorded": "Kim, Goutam, Rahmati, Kaufman",
+      "doi": null,
+      "doi_verification": "not confirmed; official proceedings URL",
+      "note_path": "literature/papers/p097-erebus-ar-access-control-2023.md",
+      "source_urls": [
+        "https://www.usenix.org/conference/usenixsecurity23/presentation/kim-yoonsang",
+        "https://www.usenix.org/system/files/usenixsecurity23-kim-yoonsang.pdf"
+      ],
+      "evidence_path": "literature/evidence/2026-12-04-agent-work-and-ar-permissions.md",
+      "evidence_entry": 4,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
     }
   ]
 }
