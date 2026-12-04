@@ -1,0 +1,15 @@
+# Primary-source reinspection: resource naming and replicated execution — 2026-12-05 JST
+
+Starting revision: `76cad601db0d25abd33c5ea40b46b1682ac259ff`. Milestone 1. Targeted reinspection of two already indexed works; not a new systematic search, and neither is counted again.
+
+Queries (public web search, 2026-12-05 JST): "Plan 9 from Bell Labs per process namespace terminal cpu server file server 9p official Pike"; "Slingshot deploying stateful services wireless hotspots Su Flinn client home server surrogate deterministic USENIX"; "personal computing borrowed computer mobile user state personal computing infrastructure transient customization cloudlets portable desktop system". The search was purposive and total retrievable hit counts are unknown. Selected original HTML for P007 and P020; overview/manual/abstract and PDF copies of these same works were not counted separately. No novel work was screened in this iteration.
+
+## P007 — Plan 9 from Bell Labs (1995)
+
+Original design article, https://9p.io/sys/doc/9.html, Motivation and Design/Command-level View; official manual https://9p.io/magic/man2html/1/intro. DOI not identified in existing index. The paper describes portable personalized namespaces, shared CPU and file servers, and locally executed interactive applications. Resource naming across machines is established prior art. This is architectural evidence, not a modern mobile WAN benchmark or an adoption study. Native software and service assumptions limit applicability; a new kernel is neither necessary nor ruled out by this example.
+
+## P020 — Slingshot (MobiSys 2005)
+
+DOI https://doi.org/10.1145/1067170.1067180 ; original HTML https://static.usenix.org/events/mobisys05/tech/full_papers/su/su_html/index.html . Sections 2.2, 3.1, 5.2–5.6, Figures 12–13, and conclusion reinspected. Replica state is recoverable via the carried client and a reliable primary server administered by the user or their organization. Application-specific deterministic replay is assumed. Two workloads (speech and VNC), three trials per experiment, steady-state after startup. VNC warm-cache first-surrogate creation: without client microdrive, mean creation 27m48s and mean workload response during creation 22.8s; with microdrive, 6m37s and 24.1s. Remote-only 18.9s and nearby steady-state 7.4s. These are different metrics; faster replica creation does not imply faster foreground response during creation. Historical constrained network, VMware/Windows XP and workload assumptions limit transportability. Service discovery excluded for repeatability. Figure 13 contains an internally inconsistent low/high entry for the 27m48s mean; retain the mean as reported and do not use that range. Fail-stop surrogate failure is not a compromised-host guarantee; privacy and secure replica lifecycle are open issues in the source.
+
+No experiment or source reproduction was performed by PDC. Neither work is newly registered; index unchanged. See [comparative synthesis](../research_gaps/2026-12-05-existing-stack-os-necessity.md).
