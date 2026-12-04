@@ -1677,6 +1677,42 @@
       ],
       "screened_on": "2026-12-04",
       "independently_reproduced": false
+    },
+    {
+      "id": "P090",
+      "title": "The Cost of Interrupted Work: More Speed and Stress",
+      "year": 2008,
+      "authors_as_recorded": "Mark, Gudith, Klocke",
+      "doi": "10.1145/1357054.1357072",
+      "note_path": "literature/papers/p090-interrupted-work-2008.md",
+      "source_urls": [
+        "https://doi.org/10.1145/1357054.1357072",
+        "https://ics.uci.edu/~gmark/chi08-mark.pdf"
+      ],
+      "doi_verification": "ACM publisher metadata confirmed",
+      "evidence_path": "literature/evidence/2026-12-04-interruption-and-notification-cost.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P091",
+      "title": "Effects of Intelligent Notification Management on Users and Their Tasks",
+      "year": 2008,
+      "authors_as_recorded": "Iqbal and Bailey",
+      "doi": "10.1145/1357054.1357070",
+      "note_path": "literature/papers/p091-intelligent-notification-management-2008.md",
+      "source_urls": [
+        "https://doi.org/10.1145/1357054.1357070",
+        "https://interruptions.net/literature/Iqbal-CHI08.pdf"
+      ],
+      "doi_verification": "ACM publisher metadata confirmed",
+      "evidence_path": "literature/evidence/2026-12-04-interruption-and-notification-cost.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
     }
   ]
 }

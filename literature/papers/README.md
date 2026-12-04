@@ -2,11 +2,11 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **89 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **91 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
-- 70 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 72 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
 - 19 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
 Metadata absent from the original records remains absent. Coda's journal DOI retains its unverified-publisher annotation. Bayou's two DOI aliases and alternate conference/technical-report versions do not create additional paper records.
@@ -126,6 +126,9 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 | [P087](p087-speculative-remote-display-2008.md) | 2008 | Experiences With Client-based Speculative Remote Display | `full_text_relevant_sections` |
 | [P088](p088-interactive-latency-visual-analysis-2014.md) | 2014 | The Effects of Interactive Latency on Exploratory Visual Analysis | `full_text_relevant_sections` |
 | [P089](p089-distributed-speculative-execution-2026.md) | 2026 | Distributed Speculative Execution for Resilient Cloud Applications | `full_text_relevant_sections` |
+
+| [P090](p090-interrupted-work-2008.md) | 2008 | The Cost of Interrupted Work: More Speed and Stress | `full_text_relevant_sections` |
+| [P091](p091-intelligent-notification-management-2008.md) | 2008 | Effects of Intelligent Notification Management on Users and Their Tasks | `full_text_relevant_sections` |
 
 ## Adding evidence
 
