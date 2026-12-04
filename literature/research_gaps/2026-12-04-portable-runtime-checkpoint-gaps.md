@@ -1,0 +1,7 @@
+# Portable runtime checkpoint tradeoffs — provisional gap
+
+Milestone ID: 1. Unvalidated interpretation of [P073–P075](../evidence/2026-12-04-portable-runtime-checkpoints.md), relevant to H2 and H3. Not an architecture or baseline decision.
+
+Distinguish bytecode portability, portable execution state, durable state after abrupt resource loss, and external-resource recovery. Request-triggered checkpointing avoids some steady-state overhead but cannot recover progress not saved before unexpected loss. A self-hosted runtime can shrink a checkpoint while increasing execution cost substantially. Native unikernel migration can exploit spare hardware but may retain dependencies on remote memory or omit socket state.
+
+Potential later comparison: optimized VM/container checkpoint, portable Wasm runtime checkpoint, semantic task-state reconstruction, with equivalent output and external-effect correctness. Account for steady-state checkpoint cost, runtime slowdown, destination preparation, bytes, recovery delay and lost work; separate planned handoff from sudden loss. Keep caches and resource budgets comparable. No numerical success criteria or protocol adopted. If existing runtime checkpointing gives equivalent task semantics at comparable total cost, an additional PDC-specific representation may not be justified. Prior work on host handles and capability restoration, Nomad, and WharF must be screened before novelty assessment. No new experiment or validation.

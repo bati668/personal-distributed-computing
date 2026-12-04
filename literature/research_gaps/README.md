@@ -36,6 +36,8 @@ A gap candidate identifies something not established by the currently reviewed e
 
 - [Heterogeneous execution continuity](2026-12-04-heterogeneous-isa-gaps.md)
 
+- [Portable runtime checkpoint tradeoffs](2026-12-04-portable-runtime-checkpoint-gaps.md)
+
 Hypotheses belong in [hypotheses](../../hypotheses/README.md); verified project findings belong in `findings/` only after the project's validation and approval requirements are met. Literature inferences must not be silently promoted there.
 
 [Back to literature](../README.md)

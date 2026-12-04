@@ -1361,6 +1361,63 @@
       "evidence_entry": 3,
       "screened_on": "2026-12-04",
       "independently_reproduced": false
+    },
+    {
+      "id": "P073",
+      "title": "HEXO: Offloading Long-Running Compute- and Memory-Intensive Workloads on Low-Cost, Low-Power Embedded Systems",
+      "year": 2024,
+      "authors_as_recorded": "Pierre Olivier et al.",
+      "doi": "10.1109/TCC.2024.3482178",
+      "note_path": "literature/papers/p073-hexo-2024.md",
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1109/TCC.2024.3482178",
+        "https://research.manchester.ac.uk/en/publications/hexo-offloading-long-running-compute-and-memory-intensive-workloa/",
+        "https://www.pure.ed.ac.uk/ws/portalfiles/portal/482122876/OlivierEtalIEEETCC2024HEXOOffloadingLong-running.pdf"
+      ],
+      "doi_verification": "institutional_published_metadata_confirmed",
+      "evidence_path": "literature/evidence/2026-12-04-portable-runtime-checkpoints.md",
+      "evidence_entry": 1,
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P074",
+      "title": "Live migration of compiled Wasm modules across the Compute Continuum",
+      "year": 2025,
+      "authors_as_recorded": "E. Tinto, L. Marchiori, T. Vardanega",
+      "doi": "10.1016/j.sysarc.2025.103532",
+      "note_path": "literature/papers/p074-compiled-wasm-migration-2025.md",
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1016/j.sysarc.2025.103532",
+        "https://research.unipd.it/handle/11577/3558761",
+        "https://research.unipd.it/retrieve/3f09ee34-9cc7-4356-b4a9-ffc7694ad4a2/JSA%202025%20-%20Tinto.pdf"
+      ],
+      "doi_verification": "published_full_text_and_institutional_metadata_confirmed",
+      "evidence_path": "literature/evidence/2026-12-04-portable-runtime-checkpoints.md",
+      "evidence_entry": 2,
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P075",
+      "title": "Self-Hosted WebAssembly Runtime for Runtime-Neutral Checkpoint/Restore in Edge-Cloud Continuum",
+      "year": 2025,
+      "authors_as_recorded": "Yuki Nakata, Katsuya Matsubara",
+      "doi": "10.1145/3774898.3778040",
+      "note_path": "literature/papers/p075-self-hosted-wasm-checkpoint-2025.md",
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1145/3774898.3778040",
+        "https://arxiv.org/abs/2611.27225",
+        "https://arxiv.cnoctave.top/pdf/2611.27225"
+      ],
+      "doi_verification": "publisher_metadata_and_arxiv_related_doi_confirmed",
+      "evidence_path": "literature/evidence/2026-12-04-portable-runtime-checkpoints.md",
+      "evidence_entry": 3,
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
     }
   ]
 }
