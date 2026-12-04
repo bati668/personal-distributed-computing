@@ -1585,6 +1585,43 @@
       ],
       "screened_on": "2026-12-04",
       "independently_reproduced": false
+    },
+    {
+      "title": "Dissecting and Streamlining the Interactive Loop of Mobile Cloud Gaming",
+      "id": "P085",
+      "year": 2025,
+      "authors_as_recorded": "Li et al.",
+      "doi": null,
+      "doi_verification": "no_doi_located_in_usenix_proceedings_metadata",
+      "note_path": "literature/papers/p085-looptailor-2025.md",
+      "source_urls": [
+        "https://www.usenix.org/conference/nsdi25/presentation/li-yang",
+        "https://www.usenix.org/system/files/nsdi25-li-yang.pdf"
+      ],
+      "evidence_path": "literature/evidence/2026-12-04-mobile-rendering-interaction.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "title": "Kahawai: High-Quality Mobile Gaming Using GPU Offload",
+      "id": "P086",
+      "year": 2015,
+      "authors_as_recorded": "Cuervo et al.",
+      "doi": "10.1145/2742647.2742657",
+      "doi_verification": "acm_publication_imprint_confirmed",
+      "note_path": "literature/papers/p086-kahawai-2015.md",
+      "source_urls": [
+        "https://doi.org/10.1145/2742647.2742657",
+        "https://www.microsoft.com/en-us/research/publication/kahawai-high-quality-mobile-gaming-using-gpu-offload/",
+        "https://www.microsoft.com/en-us/research/wp-content/uploads/2019/08/mobi093f-cuervoA.pdf"
+      ],
+      "evidence_path": "literature/evidence/2026-12-04-mobile-rendering-interaction.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
     }
   ]
 }

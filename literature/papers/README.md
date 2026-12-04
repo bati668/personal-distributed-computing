@@ -2,11 +2,11 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **84 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **86 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
-- 65 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 67 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
 - 19 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
 Metadata absent from the original records remains absent. Coda's journal DOI retains its unverified-publisher annotation. Bayou's two DOI aliases and alternate conference/technical-report versions do not create additional paper records.
@@ -119,6 +119,9 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 | [P082](p082-tecla-interactivity-2021.md) | 2021 | Protocol-agnostic method for monitoring interactivity time in remote desktop services | `full_text_relevant_sections` |
 | [P083](p083-vdbench-2010.md) | 2010 | VDBench: A Benchmarking Toolkit for Thin-Client Based Virtual Desktop Environments | `full_text_relevant_sections` |
 | [P084](p084-daas-protocols-2019.md) | 2019 | Remote access protocols for Desktop-as-a-Service solutions | `full_text_relevant_sections` |
+
+| [P085](p085-looptailor-2025.md) | 2025 | Dissecting and Streamlining the Interactive Loop of Mobile Cloud Gaming | `full_text_relevant_sections` |
+| [P086](p086-kahawai-2015.md) | 2015 | Kahawai: High-Quality Mobile Gaming Using GPU Offload | `full_text_relevant_sections` |
 
 ## Adding evidence
 

@@ -48,6 +48,9 @@ The first three records preserve the previously published research notes **byte 
 
 | [VDI workload and consolidation](2026-12-04-vdi-workload-and-consolidation.md) | 3 | 81 |
 
+| [Remote-interaction measurement](2026-12-04-remote-interaction-measurement.md) | 3 | 84 |
+| [Mobile rendering and interactive latency](2026-12-04-mobile-rendering-interaction.md) | 2 | 86 |
+
 Original paths one directory above remain as short link pages so previously shared URLs continue to work. New evidence belongs here. Preserve negative results and access limits; corrections should be traceable rather than silently upgrading past evidence.
 
 See the [paper index](../papers/README.md) for individual records and [candidate gaps](../research_gaps/README.md) for interpretations that remain unvalidated.
