@@ -116,12 +116,12 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 | [P079](p079-vdi-consolidation-economics-2013.md) | 2013 | Empirical Analysis of Server Consolidation and Desktop Virtualization in Cloud Computing | `full_text_relevant_sections` |
 | [P080](p080-cloud-desktop-workload-2015.md) | 2015 | Cloud Desktop Workload: A Characterization Study | `full_text_relevant_sections` |
 | [P081](p081-enterprise-vdi-storage-2017.md) | 2017 | Understanding Storage Traffic Characteristics on Enterprise Virtual Desktop Infrastructure | `full_text_relevant_sections` |
+| [P082](p082-tecla-interactivity-2021.md) | 2021 | Protocol-agnostic method for monitoring interactivity time in remote desktop services | `full_text_relevant_sections` |
+| [P083](p083-vdbench-2010.md) | 2010 | VDBench: A Benchmarking Toolkit for Thin-Client Based Virtual Desktop Environments | `full_text_relevant_sections` |
+| [P084](p084-daas-protocols-2019.md) | 2019 | Remote access protocols for Desktop-as-a-Service solutions | `full_text_relevant_sections` |
 
 ## Adding evidence
 
 Assign a stable unused ID, deduplicate by DOI aliases and canonical title, add a card, and link a dated record in [evidence](../evidence/README.md). Update `index.json` in the same change. Update evidence depth only when a new dated record supports the change. Do not infer new verification from moving or indexing a document.
 
 [Back to literature](../README.md)
-| [P82](p82-tecla-interactivity-2021.md) | 2021 | Protocol-agnostic method for monitoring interactivity time in remote desktop services | `full_text_relevant_sections` |
-| [P83](p83-vdbench-2010.md) | 2010 | VDBench: A Benchmarking Toolkit for Thin-Client Based Virtual Desktop Environments | `full_text_relevant_sections` |
-| [P84](p84-daas-protocols-2019.md) | 2019 | Remote access protocols for Desktop-as-a-Service solutions | `full_text_relevant_sections` |

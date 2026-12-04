@@ -1,4 +1,4 @@
-# P83: VDBench: A Benchmarking Toolkit for Thin-Client Based Virtual Desktop Environments
+# P083: VDBench: A Benchmarking Toolkit for Thin-Client Based Virtual Desktop Environments
 
 - Authors: Berryman, Calyam, Honigford and Lai
 - Year: 2010

@@ -6,7 +6,7 @@ Milestone ID: 1. Starting revision: bb041223e22119a1e2e4e7bb9c340e56475df041. Ac
 
 Queries: `remote desktop interactive latency measurement user experience end to end input display latency thin client paper remote desktop protocol VNC 2019 2020`; `remote desktop protocol performance measurement input response time remote desktop user experience paper 2022 2023 cloud gaming interactive latency`; `remote desktop thin client latency measurement slow motion camera desktop virtualization paper interactive response time`; `"VDBench" Berryman Calyam pdf benchmarking toolkit`; `"Evaluation of RTT as an estimation of interactivity time" pdf Arellano`. Followed TeCLA bibliography to the 2019 PLOS paper. Included peer-reviewed relevant distinct works with accessible method/result sections and verified DOI. Not an exhaustive database search. Compared DOI and normalized title against 81 existing entries; no matching identities.
 
-## 1. P82 — Protocol-agnostic method for monitoring interactivity time in remote desktop services
+## 1. P082 — Protocol-agnostic method for monitoring interactivity time in remote desktop services
 
 Multimedia Tools and Applications 80, 19107–19135; Arellano-Uson, Magaña, Morató and Izal. DOI: 10.1007/s11042-021-10708-3. [Source](https://link.springer.com/article/10.1007/s11042-021-10708-3).
 
@@ -15,7 +15,7 @@ Multimedia Tools and Applications 80, 19107–19135; Arellano-Uson, Magaña, Mor
 - Limits: OS, client and protocol differ; screen capture is not independent physical photon measurement. Background changes and refresh quantization affect observation. A visual change is not proof of a correct or durable task outcome.
 - PDC reproduction: none.
 
-## 2. P83 — VDBench: A Benchmarking Toolkit for Thin-Client Based Virtual Desktop Environments
+## 2. P083 — VDBench: A Benchmarking Toolkit for Thin-Client Based Virtual Desktop Environments
 
 IEEE CloudCom 2010, pp. 480–487; Berryman, Calyam, Honigford and Lai. DOI: 10.1109/CloudCom.2010.106. [Source](https://www.osc.edu/files/staff_files/pcalyam/vdbench_cloudcom10.pdf).
 
@@ -24,7 +24,7 @@ IEEE CloudCom 2010, pp. 480–487; Berryman, Calyam, Honigford and Lai. DOI: 10.
 - Limits: Server-side network trace proxy excludes client input handling and display rendering; network latency is added as an approximation. Old implementations, synthetic workloads, no modern human-task equivalence. Hosted PDF has IEEE publication imprint and DOI; byte identity with publisher copy not checked.
 - PDC reproduction: none.
 
-## 3. P84 — Remote access protocols for Desktop-as-a-Service solutions
+## 3. P084 — Remote access protocols for Desktop-as-a-Service solutions
 
 PLOS ONE 14(1): e0207512; Magaña, Sesma, Morató and Izal. DOI: 10.1371/journal.pone.0207512. [Source](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207512).
 

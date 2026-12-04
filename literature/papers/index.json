@@ -1533,13 +1533,13 @@
       "independently_reproduced": false
     },
     {
-      "id": "P82",
+      "id": "P082",
       "title": "Protocol-agnostic method for monitoring interactivity time in remote desktop services",
       "year": 2021,
       "authors_as_recorded": "Arellano-Uson, Magaña, Morató and Izal",
       "doi": "10.1007/s11042-021-10708-3",
       "doi_verification": "publisher_metadata_and_published_full_text_confirmed",
-      "note_path": "literature/papers/p82-tecla-interactivity-2021.md",
+      "note_path": "literature/papers/p082-tecla-interactivity-2021.md",
       "evidence_path": "literature/evidence/2026-12-04-remote-interaction-measurement.md",
       "evidence_entry": 1,
       "evidence_depth": "full_text_relevant_sections",
@@ -1551,13 +1551,13 @@
       "independently_reproduced": false
     },
     {
-      "id": "P83",
+      "id": "P083",
       "title": "VDBench: A Benchmarking Toolkit for Thin-Client Based Virtual Desktop Environments",
       "year": 2010,
       "authors_as_recorded": "Berryman, Calyam, Honigford and Lai",
       "doi": "10.1109/CloudCom.2010.106",
       "doi_verification": "publisher_metadata_and_institution_hosted_published_text_confirmed",
-      "note_path": "literature/papers/p83-vdbench-2010.md",
+      "note_path": "literature/papers/p083-vdbench-2010.md",
       "evidence_path": "literature/evidence/2026-12-04-remote-interaction-measurement.md",
       "evidence_entry": 2,
       "evidence_depth": "full_text_relevant_sections",
@@ -1569,13 +1569,13 @@
       "independently_reproduced": false
     },
     {
-      "id": "P84",
+      "id": "P084",
       "title": "Remote access protocols for Desktop-as-a-Service solutions",
       "year": 2019,
       "authors_as_recorded": "Magaña, Sesma, Morató and Izal",
       "doi": "10.1371/journal.pone.0207512",
       "doi_verification": "publisher_metadata_and_published_full_text_confirmed",
-      "note_path": "literature/papers/p84-daas-protocols-2019.md",
+      "note_path": "literature/papers/p084-daas-protocols-2019.md",
       "evidence_path": "literature/evidence/2026-12-04-remote-interaction-measurement.md",
       "evidence_entry": 3,
       "evidence_depth": "full_text_relevant_sections",
