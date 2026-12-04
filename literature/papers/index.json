@@ -1438,6 +1438,44 @@
       "evidence_entry": 1,
       "screened_on": "2026-12-04",
       "independently_reproduced": false
+    },
+    {
+      "id": "P077",
+      "title": "Economic analysis of cloud-based desktop virtualization implementation at a hospital",
+      "year": 2012,
+      "authors_as_recorded": "Yoo et al.",
+      "doi": "10.1186/1472-6947-12-119",
+      "doi_verification": "publisher_and_pubmed_metadata_confirmed",
+      "note_path": "literature/papers/p077-hospital-vdi-economics-2012.md",
+      "evidence_path": "literature/evidence/2026-12-04-vdi-economics-and-power-measurement.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1186/1472-6947-12-119",
+        "https://link.springer.com/article/10.1186/1472-6947-12-119",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3534494/"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P078",
+      "title": "Measuring and analyzing the energy use of enterprise computing systems",
+      "year": 2013,
+      "authors_as_recorded": "Kazandjieva et al.",
+      "doi": "10.1016/j.suscom.2013.01.009",
+      "doi_verification": "institutional_publication_metadata_and_article_in_press_confirmed",
+      "note_path": "literature/papers/p078-enterprise-power-measurement-2013.md",
+      "evidence_path": "literature/evidence/2026-12-04-vdi-economics-and-power-measurement.md",
+      "evidence_entry": 2,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1016/j.suscom.2013.01.009",
+        "https://mast.stanford.edu/pubs/measuring_and_analyzing_the_energy_use_of_enterprise_computing_systems/",
+        "https://sing.stanford.edu/site/assets/publications/kazandjieva2013measuring.pdf"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
     }
   ]
 }

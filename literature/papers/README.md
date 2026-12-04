@@ -2,12 +2,12 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **76 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **78 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
-- 58 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
-- 18 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
+- 59 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 19 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
 Metadata absent from the original records remains absent. Coda's journal DOI retains its unverified-publisher annotation. Bayou's two DOI aliases and alternate conference/technical-report versions do not create additional paper records.
 
@@ -109,6 +109,9 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 | [P075](p075-self-hosted-wasm-checkpoint-2025.md) | 2025 | Self-Hosted WebAssembly Runtime for Runtime-Neutral Checkpoint/Restore in Edge-Cloud Continuum | `preprint_full_text_relevant_sections_published_metadata` |
 
 | [P076](p076-wanco-2025.md) | 2025 | Bringing Together Cross-ISA Checkpoint/Restoration and AOT Compilation of WebAssembly Programs | `preprint_full_text_relevant_sections_published_metadata` |
+
+| [P077](p077-hospital-vdi-economics-2012.md) | 2012 | Economic analysis of cloud-based desktop virtualization implementation at a hospital | `full_text_relevant_sections` |
+| [P078](p078-enterprise-power-measurement-2013.md) | 2013 | Measuring and analyzing the energy use of enterprise computing systems | `preprint_full_text_relevant_sections_published_metadata` |
 
 ## Adding evidence
 

@@ -40,6 +40,8 @@ A gap candidate identifies something not established by the currently reviewed e
 
 - [Host-resource recovery versus portable execution](2026-12-04-wasm-host-resource-recovery-gaps.md)
 
+- [VDI benefit realization and sampling](2026-12-04-vdi-benefit-realization-gaps.md)
+
 Hypotheses belong in [hypotheses](../../hypotheses/README.md); verified project findings belong in `findings/` only after the project's validation and approval requirements are met. Literature inferences must not be silently promoted there.
 
 [Back to literature](../README.md)
