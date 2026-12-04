@@ -2,7 +2,7 @@
 
 Milestone ID: 1 — open.
 
-The repository contains **100 screened distinct works** (see the dated evidence records and canonical paper index). The target remains 100 verified relevant papers. Screening counts, relevant full-text inspection, and independent reproduction are different measures; moving records into this structure does not change their evidence status.
+The repository contains **102 screened distinct works** (see the dated evidence records and canonical paper index). The target remains 100 verified relevant papers. Screening counts, relevant full-text inspection, and independent reproduction are different measures; moving records into this structure does not change their evidence status.
 
 | Location | Purpose |
 |---|---|

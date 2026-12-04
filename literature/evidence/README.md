@@ -61,6 +61,8 @@ The first three records preserve the previously published research notes **byte 
 
 | [AR input and output boundaries](2026-12-04-ar-input-output-boundaries.md) | 3 | 100 |
 
+| [Device substitution and decision quality](2026-12-05-device-substitution-review.md) | 2 | 102 |
+
 Original paths one directory above remain as short link pages so previously shared URLs continue to work. New evidence belongs here. Preserve negative results and access limits; corrections should be traceable rather than silently upgrading past evidence.
 
 See the [paper index](../papers/README.md) for individual records and [candidate gaps](../research_gaps/README.md) for interpretations that remain unvalidated.

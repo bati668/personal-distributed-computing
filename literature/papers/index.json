@@ -1879,6 +1879,43 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-04",
       "independently_reproduced": false
+    },
+    {
+      "id": "P101",
+      "title": "Mobile Device Type Substitution",
+      "year": 2018,
+      "authors_as_recorded": "Finley and Soikkeli",
+      "doi": "10.1145/3191740",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p101-mobile-device-substitution-2018.md",
+      "evidence_path": "literature/evidence/2026-12-05-device-substitution-review.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1145/3191740",
+        "https://arxiv.org/pdf/1803.09152",
+        "https://research.aalto.fi/en/publications/mobile-device-type-substitution/"
+      ],
+      "screened_on": "2026-12-05",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P102",
+      "title": "Less vigilant in the mobile era? A comparison of information processing on mobile phones and personal computers",
+      "year": 2025,
+      "authors_as_recorded": "Liao, Wang, Chen and Sundar",
+      "doi": "10.1177/14614448231209475",
+      "doi_verification": "publisher_metadata_confirmed",
+      "note_path": "literature/papers/p102-mobile-information-processing-2025.md",
+      "evidence_path": "literature/evidence/2026-12-05-device-substitution-review.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1177/14614448231209475",
+        "https://journals.sagepub.com/doi/10.1177/14614448231209475"
+      ],
+      "screened_on": "2026-12-05",
+      "independently_reproduced": false
     }
   ]
 }
