@@ -6,8 +6,7 @@ The [machine-readable index](index.json) contains **67 screened distinct works**
 
 ## Evidence depth
 
-- 1 record: official design description (Plan 9), without a comparative evaluation extracted here.
-- 54 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 55 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
 - 12 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
 Metadata absent from the original records remains absent. Coda's journal DOI retains its unverified-publisher annotation. Bayou's two DOI aliases and alternate conference/technical-report versions do not create additional paper records.
@@ -22,7 +21,7 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 | [P004](p004-maui-2010.md) | 2010 | MAUI: Making Smartphones Last Longer with Code Offload | `full_text_relevant_sections` |
 | [P005](p005-sprite-os-1988.md) | 1988 | The Sprite Network Operating System | `preprint_full_text_relevant_sections_published_metadata` |
 | [P006](p006-sprite-migration-1991.md) | 1991 | Transparent Process Migration: Design Alternatives and the Sprite Implementation | `full_text_relevant_sections` |
-| [P007](p007-plan9-1995.md) | 1995 | Plan 9 from Bell Labs | `official_design_description` |
+| [P007](p007-plan9-1995.md) | 1995 | Plan 9 from Bell Labs | `full_text_relevant_sections` |
 | [P008](p008-internet-suspend-resume-2002.md) | 2002 | Internet Suspend/Resume | `full_text_relevant_sections` |
 | [P009](p009-thin-client-experience-2006.md) | 2006 | Quantifying Interactive User Experience on Thin Clients | `full_text_relevant_sections` |
 | [P010](p010-snowbird-2007.md) | 2007 | Interactive Resource-Intensive Applications Made Easy | `full_text_relevant_sections` |

@@ -141,18 +141,23 @@
       "year": 1995,
       "authors_as_recorded": "Pike et al.",
       "doi": null,
-      "doi_verification": "not_located",
+      "doi_verification": "not_located_in_reviewed_publication_metadata",
       "note_path": "literature/papers/p007-plan9-1995.md",
-      "evidence_path": "literature/evidence/2026-12-03-state-and-interactivity.md",
-      "evidence_entry": 3,
-      "evidence_depth": "official_design_description",
+      "evidence_path": "literature/evidence/2026-12-04-plan9-method-review.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
       "source_urls": [
         "https://9p.io/sys/doc/9.html",
         "https://9p.io/sources/plan9/sys/doc/9.ms",
-        "https://9p.io/plan9/about.html"
+        "https://9p.io/plan9/about.html",
+        "https://www.usenix.org/legacy/publications/compsystems/1995/sum_pike.pdf",
+        "https://www.usenix.org/publications/compsystems/computing-systems-1995-1"
       ],
       "screened_on": "2026-12-03",
-      "independently_reproduced": false
+      "independently_reproduced": false,
+      "prior_evidence_path": "literature/evidence/2026-12-03-state-and-interactivity.md",
+      "prior_evidence_entry": 3,
+      "last_reviewed_on": "2026-12-04"
     },
     {
       "id": "P008",
