@@ -61,6 +61,8 @@ A gap candidate identifies something not established by the currently reviewed e
 
 - [Workspace cost and input friction](2026-12-05-workspace-cost-and-input-gaps.md)
 
+- [Speculation resource tradeoff](2026-12-05-speculation-resource-tradeoff.md)
+
 Hypotheses belong in [hypotheses](../../hypotheses/README.md); verified project findings belong in `findings/` only after the project's validation and approval requirements are met. Literature inferences must not be silently promoted there.
 
 [Back to literature](../README.md)

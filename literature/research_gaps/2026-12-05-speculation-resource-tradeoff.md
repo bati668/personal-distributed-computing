@@ -1,0 +1,7 @@
+# Speculation resource tradeoff — provisional gap, 2026-12-05
+
+Evidence: [P104 / Outatime](../papers/p104-outatime-2015.md), [screening record](../evidence/2026-12-05-outatime-screening-pilot.md), [P086 / Kahawai](../papers/p086-kahawai-2015.md), [previous speculation review](../evidence/2026-12-04-speculation-and-interaction.md).
+
+The relevant distinction is the user's wait versus the work required to hide that wait. A predictive remote interface may improve responsiveness by spending extra server compute and network capacity. AI task delegation might likewise reduce blocked time while increasing hidden work, invalid predictions or review effort. For PDC, examine the Pareto tradeoff between quality-checked completion, human-blocked time, resource use and recoverability. Existing speculative and non-AI asynchronous systems are competing explanations, not adopted baselines.
+
+A possible disconfirmation of an AI-specific advantage would be equivalent task outcomes and latency sensitivity using simpler predictive or asynchronous techniques when both are charged for correction and resource costs. A local rollback result does not support cross-host portability or disconnected durable completion. The gaming study tolerates transient approximation; an analogous approximation cannot silently count as a correct financial, document, or external-service outcome. No claimed novelty, threshold change, or experiment.

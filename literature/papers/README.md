@@ -2,11 +2,11 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **103 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **104 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
-- 80 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 81 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
 - 23 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
 Metadata absent from the original records remains absent. Coda's journal DOI retains its unverified-publisher annotation. Bayou's two DOI aliases and alternate conference/technical-report versions do not create additional paper records.
@@ -146,6 +146,8 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 | [P102](p102-mobile-information-processing-2025.md) | 2025 | Less vigilant in the mobile era? A comparison of information processing on mobile phones and personal computers | `full_text_relevant_sections` |
 
 | [P103](p103-business-smartphone-use-2011.md) | 2011 | Smart Phone Use by Non-Mobile Business Users | `full_text_relevant_sections` |
+
+| [P104](p104-outatime-2015.md) | 2015 | Outatime: Using Speculation to Enable Low-Latency Continuous Interaction for Mobile Cloud Gaming | `full_text_relevant_sections` |
 
 ## Adding evidence
 
