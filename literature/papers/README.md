@@ -2,11 +2,11 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **81 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **84 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
-- 62 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 65 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
 - 19 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
 Metadata absent from the original records remains absent. Coda's journal DOI retains its unverified-publisher annotation. Bayou's two DOI aliases and alternate conference/technical-report versions do not create additional paper records.
@@ -122,3 +122,6 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 Assign a stable unused ID, deduplicate by DOI aliases and canonical title, add a card, and link a dated record in [evidence](../evidence/README.md). Update `index.json` in the same change. Update evidence depth only when a new dated record supports the change. Do not infer new verification from moving or indexing a document.
 
 [Back to literature](../README.md)
+| [P82](p82-tecla-interactivity-2021.md) | 2021 | Protocol-agnostic method for monitoring interactivity time in remote desktop services | `full_text_relevant_sections` |
+| [P83](p83-vdbench-2010.md) | 2010 | VDBench: A Benchmarking Toolkit for Thin-Client Based Virtual Desktop Environments | `full_text_relevant_sections` |
+| [P84](p84-daas-protocols-2019.md) | 2019 | Remote access protocols for Desktop-as-a-Service solutions | `full_text_relevant_sections` |
