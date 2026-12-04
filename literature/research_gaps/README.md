@@ -38,6 +38,8 @@ A gap candidate identifies something not established by the currently reviewed e
 
 - [Portable runtime checkpoint tradeoffs](2026-12-04-portable-runtime-checkpoint-gaps.md)
 
+- [Host-resource recovery versus portable execution](2026-12-04-wasm-host-resource-recovery-gaps.md)
+
 Hypotheses belong in [hypotheses](../../hypotheses/README.md); verified project findings belong in `findings/` only after the project's validation and approval requirements are met. Literature inferences must not be silently promoted there.
 
 [Back to literature](../README.md)

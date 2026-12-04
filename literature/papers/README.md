@@ -2,12 +2,12 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **75 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **76 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
 - 58 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
-- 17 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
+- 18 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
 Metadata absent from the original records remains absent. Coda's journal DOI retains its unverified-publisher annotation. Bayou's two DOI aliases and alternate conference/technical-report versions do not create additional paper records.
 
@@ -107,6 +107,8 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 | [P073](p073-hexo-2024.md) | 2024 | HEXO: Offloading Long-Running Compute- and Memory-Intensive Workloads on Low-Cost, Low-Power Embedded Systems | `preprint_full_text_relevant_sections_published_metadata` |
 | [P074](p074-compiled-wasm-migration-2025.md) | 2025 | Live migration of compiled Wasm modules across the Compute Continuum | `full_text_relevant_sections` |
 | [P075](p075-self-hosted-wasm-checkpoint-2025.md) | 2025 | Self-Hosted WebAssembly Runtime for Runtime-Neutral Checkpoint/Restore in Edge-Cloud Continuum | `preprint_full_text_relevant_sections_published_metadata` |
+
+| [P076](p076-wanco-2025.md) | 2025 | Bringing Together Cross-ISA Checkpoint/Restoration and AOT Compilation of WebAssembly Programs | `preprint_full_text_relevant_sections_published_metadata` |
 
 ## Adding evidence
 

@@ -1418,6 +1418,26 @@
       "evidence_entry": 3,
       "screened_on": "2026-12-04",
       "independently_reproduced": false
+    },
+    {
+      "id": "P076",
+      "title": "Bringing Together Cross-ISA Checkpoint/Restoration and AOT Compilation of WebAssembly Programs",
+      "year": 2025,
+      "authors_as_recorded": "Raiki Tamura, Daisuke Kotani, Kazuyuki Shudo, Yasuo Okabe",
+      "doi": "10.1145/3759426.3760985",
+      "note_path": "literature/papers/p076-wanco-2025.md",
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1145/3759426.3760985",
+        "https://sigplan.github.io/OpenTOC/mplr25.html",
+        "https://shudo-lab.org/papers/",
+        "https://shudo.net/publications/202510-MPLR-2025-WASM/tamura-MPLR-2025-WASM.pdf"
+      ],
+      "doi_verification": "author_manuscript_and_institutional_publication_metadata_confirmed",
+      "evidence_path": "literature/evidence/2026-12-04-wasm-host-resource-recovery.md",
+      "evidence_entry": 1,
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
     }
   ]
 }
