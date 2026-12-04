@@ -2,12 +2,12 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **91 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **93 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
 - 72 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
-- 19 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
+- 21 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
 Metadata absent from the original records remains absent. Coda's journal DOI retains its unverified-publisher annotation. Bayou's two DOI aliases and alternate conference/technical-report versions do not create additional paper records.
 
@@ -129,6 +129,9 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 
 | [P090](p090-interrupted-work-2008.md) | 2008 | The Cost of Interrupted Work: More Speed and Stress | `full_text_relevant_sections` |
 | [P091](p091-intelligent-notification-management-2008.md) | 2008 | Effects of Intelligent Notification Management on Users and Their Tasks | `full_text_relevant_sections` |
+
+| [P092](p092-mobile-notifications-in-situ-2014.md) | 2014 | An In-Situ Study of Mobile Phone Notifications | `preprint_full_text_relevant_sections_published_metadata` |
+| [P093](p093-my-phone-and-me-2016.md) | 2016 | My Phone and Me: Understanding People's Receptivity to Mobile Notifications | `preprint_full_text_relevant_sections_published_metadata` |
 
 ## Adding evidence
 

@@ -1713,6 +1713,43 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-04",
       "independently_reproduced": false
+    },
+    {
+      "id": "P092",
+      "title": "An In-Situ Study of Mobile Phone Notifications",
+      "year": 2014,
+      "authors_as_recorded": "Pielot, Church, de Oliveira",
+      "doi": "10.1145/2628363.2628364",
+      "note_path": "literature/papers/p092-mobile-notifications-in-situ-2014.md",
+      "source_urls": [
+        "https://doi.org/10.1145/2628363.2628364",
+        "https://pielot.org/pubs/Pielot2014-MobileHCI-Notifications.pdf"
+      ],
+      "doi_verification": "ACM publisher metadata confirmed",
+      "evidence_path": "literature/evidence/2026-12-04-mobile-notification-field-studies.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P093",
+      "title": "My Phone and Me: Understanding People's Receptivity to Mobile Notifications",
+      "year": 2016,
+      "authors_as_recorded": "Mehrotra, Pejovic, Vermeulen, Hendley, Musolesi",
+      "doi": "10.1145/2858036.2858566",
+      "note_path": "literature/papers/p093-my-phone-and-me-2016.md",
+      "source_urls": [
+        "https://doi.org/10.1145/2858036.2858566",
+        "https://discovery.ucl.ac.uk/id/eprint/1502364/",
+        "https://pure-oai.bham.ac.uk/ws/files/29196179/Mehrotra_2016_CHI.pdf"
+      ],
+      "doi_verification": "ACM publisher metadata confirmed",
+      "evidence_path": "literature/evidence/2026-12-04-mobile-notification-field-studies.md",
+      "evidence_entry": 2,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
     }
   ]
 }
