@@ -47,6 +47,8 @@ A gap candidate identifies something not established by the currently reviewed e
 - [Interaction observation](2026-12-04-interaction-observation-gaps.md)
 - [Mobile rendering and interactive latency](2026-12-04-mobile-rendering-interaction-gaps.md)
 
+- [Speculative feedback, durable completion and human strategy](2026-12-04-speculation-and-interaction-gaps.md)
+
 Hypotheses belong in [hypotheses](../../hypotheses/README.md); verified project findings belong in `findings/` only after the project's validation and approval requirements are met. Literature inferences must not be silently promoted there.
 
 [Back to literature](../README.md)

@@ -1,0 +1,9 @@
+# Speculative feedback, durable completion and human strategy
+
+Status: provisional literature-derived gaps, not novelty or validated findings. Milestone ID: 1. Evidence: [review](../evidence/2026-12-04-speculation-and-interaction.md). Questions: RQ1/H1 and RQ2/H2.
+
+P087 shows that screen feedback can be predicted without a generative model, while authoritative correction remains necessary. P088 shows that interaction delay changes exploration strategy and data coverage, so equal session length does not imply equal work. P089 shows that non-AI speculation can remove sequential persistence waits, yet irreversible operations remain subject to durable dependencies.
+
+Candidate distinction: time to provisional feedback; time to independently usable output; time to durable authoritative completion. Compare hypothetical synchronous remote interaction, predictive remote interaction, non-generative deferred workflow and AI-assisted deferred workflow under equivalent output requirements, review burden and available resources. These are possible comparison families, not adopted baselines or a change to acceptance criteria. For repeated human trials consider order/carryover, not treating individual events as independent participants. No numerical threshold or statistical protocol selected.
+
+Disconfirmation: H1's claimed AI-specific benefit may disappear after a non-generative asynchronous control and quality correction; apparent latency improvement may only move delay to confirmation or correction. H2 may be challenged by existing durable speculative workflow engines if they preserve relevant semantics at equivalent cost. Distinguish reversible local display from irreversible external actions; never treat tentative rendering as proof of external acceptance. Investigate the cost of replay, prepositioned state and barriers during failures. No claim of a general gap until competing methods and workload conditions are more thoroughly reviewed.

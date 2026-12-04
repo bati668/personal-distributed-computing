@@ -1622,6 +1622,61 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-04",
       "independently_reproduced": false
+    },
+    {
+      "id": "P087",
+      "title": "Experiences With Client-based Speculative Remote Display",
+      "year": 2008,
+      "authors_as_recorded": "Lange, Dinda, Rossoff",
+      "doi": null,
+      "doi_verification": "DOI not found in official proceedings entry",
+      "note_path": "literature/papers/p087-speculative-remote-display-2008.md",
+      "evidence_path": "literature/evidence/2026-12-04-speculation-and-interaction.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/legacy/event/usenix08/tech/lange.html",
+        "https://static.usenix.org/events/usenix08/tech/full_papers/lange/lange_html/index.html"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P088",
+      "title": "The Effects of Interactive Latency on Exploratory Visual Analysis",
+      "year": 2014,
+      "authors_as_recorded": "Liu and Heer",
+      "doi": "10.1109/TVCG.2014.2346452",
+      "doi_verification": "author institutional publication metadata and PubMed confirmed",
+      "note_path": "literature/papers/p088-interactive-latency-visual-analysis-2014.md",
+      "evidence_path": "literature/evidence/2026-12-04-speculation-and-interaction.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://idl.uw.edu/papers/latency",
+        "https://idl.cs.washington.edu/files/2014-Latency-InfoVis.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/26356926/"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P089",
+      "title": "Distributed Speculative Execution for Resilient Cloud Applications",
+      "year": 2026,
+      "authors_as_recorded": "Li, Chandramouli, Bernstein, Madden",
+      "doi": null,
+      "doi_verification": "no paper DOI listed in official proceedings; artifact DOI is not paper identity",
+      "note_path": "literature/papers/p089-distributed-speculative-execution-2026.md",
+      "evidence_path": "literature/evidence/2026-12-04-speculation-and-interaction.md",
+      "evidence_entry": 3,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/osdi26/presentation/li-tianyu",
+        "https://www.usenix.org/system/files/osdi26-li-tianyu.pdf"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
     }
   ]
 }
