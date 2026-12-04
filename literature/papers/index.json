@@ -1916,6 +1916,26 @@
       ],
       "screened_on": "2026-12-05",
       "independently_reproduced": false
+    },
+    {
+      "id": "P103",
+      "title": "Smart Phone Use by Non-Mobile Business Users",
+      "year": 2011,
+      "authors_as_recorded": "Bao, Pierce, Whittaker, Zhai",
+      "doi": "10.1145/2037373.2037440",
+      "doi_verification": "DBLP publication metadata confirmed; IBM publication record and proceedings-formatted author-hosted PDF",
+      "note_path": "literature/papers/p103-business-smartphone-use-2011.md",
+      "evidence_path": "literature/evidence/2026-12-05-workspace-cost-and-input.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/2037373.2037440",
+        "https://collablab.northwestern.edu/patti/pubs/MobileHCI2011-BaoEtAl_SmartPhoneUse.pdf",
+        "https://research.ibm.com/publications/smart-phone-use-by-non-mobile-business-users",
+        "https://dblp.dagstuhl.de/rec/conf/mhci/BaoPWZ11.html"
+      ],
+      "screened_on": "2026-12-05",
+      "independently_reproduced": false
     }
   ]
 }

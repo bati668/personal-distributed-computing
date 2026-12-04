@@ -59,6 +59,8 @@ A gap candidate identifies something not established by the currently reviewed e
 
 - [Device substitution versus task coverage](2026-12-05-device-substitution-gaps.md)
 
+- [Workspace cost and input friction](2026-12-05-workspace-cost-and-input-gaps.md)
+
 Hypotheses belong in [hypotheses](../../hypotheses/README.md); verified project findings belong in `findings/` only after the project's validation and approval requirements are met. Literature inferences must not be silently promoted there.
 
 [Back to literature](../README.md)

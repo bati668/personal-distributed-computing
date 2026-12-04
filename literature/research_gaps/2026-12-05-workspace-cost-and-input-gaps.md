@@ -1,0 +1,7 @@
+# Workspace cost and input friction — provisional gaps
+
+Milestone ID: 1. Untested. See [evidence](../evidence/2026-12-05-workspace-cost-and-input.md). P103 suggests a task-specific input bottleneck; a remote CPU does not by itself change the cost of human text input. The 2024 cost case is a deferred lead, not a counted study or verified full-text extraction.
+
+A potential comparison would separate input/review modality (phone, keyboard and display, voice/AI) from execution placement (local, remote). Equivalent task output and failure outcomes are needed. If commodity external input plus conventional cloud desktop removes the observed limitation, specialized PDC interaction is not necessarily needed. If AI reduces input but increases correction and verification, the net benefit may disappear. Historical speed ratios cannot be assumed for modern devices.
+
+Economic interpretation requires separating fixed shared infrastructure, metered runtime, per-user recurring costs, provisioning/administration, owned endpoints and failure/rework costs. An institutional cost-per-hour reduction as user count grows can reflect amortization or changing utilization; it does not show lower total cost or an advantage over owned PCs. As a conceptual accounting identity, a shared fixed cost F allocated evenly to N users contributes F/N per user per period, but observed utilization, variable costs and system boundaries must be measured separately. No fitted model, cost measurement, baseline choice or threshold is introduced. No architecture or novelty claim.
