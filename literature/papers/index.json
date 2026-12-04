@@ -1305,6 +1305,62 @@
       "evidence_entry": 2,
       "screened_on": "2026-12-04",
       "independently_reproduced": false
+    },
+    {
+      "id": "P070",
+      "title": "Breaking the Boundaries in Heterogeneous-ISA Datacenters",
+      "year": 2017,
+      "authors_as_recorded": "Antonio Barbalace, Robert Lyerly, Christopher Jelesnianski, Anthony Carno, Ho-Ren Chuang, Vincent Legout, Binoy Ravindran",
+      "doi": "10.1145/3037697.3037738",
+      "note_path": "literature/papers/p070-popcorn-cross-isa-2017.md",
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/3037697.3037738",
+        "https://popcornlinux.org/publications/asplos2017.pdf"
+      ],
+      "doi_verification": "publication_pdf_confirmed",
+      "evidence_path": "literature/evidence/2026-12-04-heterogeneous-isa-migration.md",
+      "evidence_entry": 1,
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P071",
+      "title": "H-Container: Enabling Heterogeneous-ISA Container Migration in Edge Computing",
+      "year": 2022,
+      "authors_as_recorded": "Tong Xing, Antonio Barbalace, Pierre Olivier, Mohamed L. Karaoui, Wei Wang, Binoy Ravindran",
+      "doi": "10.1145/3524452",
+      "note_path": "literature/papers/p071-h-container-2022.md",
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1145/3524452",
+        "https://www.research.ed.ac.uk/en/publications/h-container-enabling-heterogeneous-isa-container-migration-in-edg/",
+        "https://www.pure.ed.ac.uk/ws/portalfiles/portal/265137588/H_Container_XING_DOA_07032022_AFV.pdf"
+      ],
+      "doi_verification": "institutional_published_metadata_confirmed",
+      "evidence_path": "literature/evidence/2026-12-04-heterogeneous-isa-migration.md",
+      "evidence_entry": 2,
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P072",
+      "title": "UNIFICO: Thread Migration in Heterogeneous-ISA CPUs without State Transformation",
+      "year": 2024,
+      "authors_as_recorded": "Nikolaos Mavrogeorgis, Christos Vasiladiotis, Pei Mu, Amir Khordadi, Björn Franke, Antonio Barbalace",
+      "doi": "10.1145/3640537.3641565",
+      "note_path": "literature/papers/p072-unifico-2024.md",
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1145/3640537.3641565",
+        "https://www.research.ed.ac.uk/en/publications/unifico-thread-migration-in-heterogeneous-isa-cpus-without-state-/",
+        "https://www.pure.ed.ac.uk/ws/portalfiles/portal/416254222/UNIFICO_MAVROGEORGIS_DOA23122023_AFV_CC_BY.pdf"
+      ],
+      "doi_verification": "institutional_published_metadata_confirmed",
+      "evidence_path": "literature/evidence/2026-12-04-heterogeneous-isa-migration.md",
+      "evidence_entry": 3,
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
     }
   ]
 }

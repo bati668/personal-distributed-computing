@@ -2,12 +2,12 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **69 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **72 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
-- 56 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
-- 13 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
+- 57 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 15 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
 Metadata absent from the original records remains absent. Coda's journal DOI retains its unverified-publisher annotation. Bayou's two DOI aliases and alternate conference/technical-report versions do not create additional paper records.
 
@@ -99,6 +99,10 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 
 | [P068](p068-dmtcp-2009.md) | 2009 | DMTCP: Transparent Checkpointing for Cluster Computations and the Desktop | `preprint_full_text_relevant_sections_published_metadata` |
 | [P069](p069-legoos-2018.md) | 2018 | LegoOS: A Disseminated, Distributed OS for Hardware Resource Disaggregation | `full_text_relevant_sections` |
+
+| [P070](p070-popcorn-cross-isa-2017.md) | 2017 | Breaking the Boundaries in Heterogeneous-ISA Datacenters | `full_text_relevant_sections` |
+| [P071](p071-h-container-2022.md) | 2022 | H-Container: Enabling Heterogeneous-ISA Container Migration in Edge Computing | `preprint_full_text_relevant_sections_published_metadata` |
+| [P072](p072-unifico-2024.md) | 2024 | UNIFICO: Thread Migration in Heterogeneous-ISA CPUs without State Transformation | `preprint_full_text_relevant_sections_published_metadata` |
 
 ## Adding evidence
 
