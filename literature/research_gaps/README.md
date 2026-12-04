@@ -42,6 +42,8 @@ A gap candidate identifies something not established by the currently reviewed e
 
 - [VDI benefit realization and sampling](2026-12-04-vdi-benefit-realization-gaps.md)
 
+- [Idle capacity and correlated demand](2026-12-04-idle-capacity-and-demand-gaps.md)
+
 Hypotheses belong in [hypotheses](../../hypotheses/README.md); verified project findings belong in `findings/` only after the project's validation and approval requirements are met. Literature inferences must not be silently promoted there.
 
 [Back to literature](../README.md)

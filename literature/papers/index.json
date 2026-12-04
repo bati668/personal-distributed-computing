@@ -1476,6 +1476,61 @@
       ],
       "screened_on": "2026-12-04",
       "independently_reproduced": false
+    },
+    {
+      "id": "P079",
+      "title": "Empirical Analysis of Server Consolidation and Desktop Virtualization in Cloud Computing",
+      "year": 2013,
+      "authors_as_recorded": "Chang, Tsai and Chen",
+      "doi": "10.1155/2013/947234",
+      "doi_verification": "publisher_metadata_and_published_full_text_confirmed",
+      "note_path": "literature/papers/p079-vdi-consolidation-economics-2013.md",
+      "evidence_path": "literature/evidence/2026-12-04-vdi-workload-and-consolidation.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1155/2013/947234",
+        "https://onlinelibrary.wiley.com/doi/10.1155/2013/947234"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P080",
+      "title": "Cloud Desktop Workload: A Characterization Study",
+      "year": 2015,
+      "authors_as_recorded": "Casalicchio, Iannucci and Silvestri",
+      "doi": "10.1109/IC2E.2015.25",
+      "doi_verification": "publisher_metadata_and_published_full_text_confirmed",
+      "note_path": "literature/papers/p080-cloud-desktop-workload-2015.md",
+      "evidence_path": "literature/evidence/2026-12-04-vdi-workload-and-consolidation.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1109/IC2E.2015.25",
+        "https://www.cse.msstate.edu/wp-content/uploads/2019/11/ic6.pdf",
+        "https://iris.uniroma3.it/handle/11590/404585"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P081",
+      "title": "Understanding Storage Traffic Characteristics on Enterprise Virtual Desktop Infrastructure",
+      "year": 2017,
+      "authors_as_recorded": "Lee et al.",
+      "doi": "10.1145/3078468.3078479",
+      "doi_verification": "publisher_metadata_and_published_full_text_confirmed",
+      "note_path": "literature/papers/p081-enterprise-vdi-storage-2017.md",
+      "evidence_path": "literature/evidence/2026-12-04-vdi-workload-and-consolidation.md",
+      "evidence_entry": 3,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/3078468.3078479",
+        "https://ftp.pdl.cmu.edu/pub/datasets/cacheDatasets/original/new/systor.pdf"
+      ],
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
     }
   ]
 }

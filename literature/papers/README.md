@@ -2,11 +2,11 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **78 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **81 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
-- 59 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 62 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
 - 19 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
 Metadata absent from the original records remains absent. Coda's journal DOI retains its unverified-publisher annotation. Bayou's two DOI aliases and alternate conference/technical-report versions do not create additional paper records.
@@ -112,6 +112,10 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 
 | [P077](p077-hospital-vdi-economics-2012.md) | 2012 | Economic analysis of cloud-based desktop virtualization implementation at a hospital | `full_text_relevant_sections` |
 | [P078](p078-enterprise-power-measurement-2013.md) | 2013 | Measuring and analyzing the energy use of enterprise computing systems | `preprint_full_text_relevant_sections_published_metadata` |
+
+| [P079](p079-vdi-consolidation-economics-2013.md) | 2013 | Empirical Analysis of Server Consolidation and Desktop Virtualization in Cloud Computing | `full_text_relevant_sections` |
+| [P080](p080-cloud-desktop-workload-2015.md) | 2015 | Cloud Desktop Workload: A Characterization Study | `full_text_relevant_sections` |
+| [P081](p081-enterprise-vdi-storage-2017.md) | 2017 | Understanding Storage Traffic Characteristics on Enterprise Virtual Desktop Infrastructure | `full_text_relevant_sections` |
 
 ## Adding evidence
 

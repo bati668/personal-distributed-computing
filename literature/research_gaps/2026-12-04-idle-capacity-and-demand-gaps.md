@@ -1,0 +1,7 @@
+# Idle capacity and correlated demand — provisional gap
+
+Status: untested. Extends [benefit realization](2026-12-04-vdi-benefit-realization-gaps.md) using [P079–P081](../evidence/2026-12-04-vdi-workload-and-consolidation.md). Not a new approved criterion, baseline or novelty claim.
+
+Separate purchased capacity, connected-session duration, actual productive task execution, durable retained state, and platform housekeeping. Shared compute does not imply that all idle allocation can be removed: updates, security scanning, warm state, queueing and recovery may create nonproductive demand or required headroom. Conversely, the traffic of continuously running VDI sessions is not a bound on task-granular PDC savings.
+
+Candidate analysis: compare the same quality-qualified workload across retained PC, pooled/hibernating VDI, and task-based resource acquisition; account for warm-up, durable state, patch/security duties, time-correlated demand peaks, network and user blocking, and provider vs user cost. Vary correlation and tail demand rather than size solely from mean concurrency. These are measurement candidates, not acceptance thresholds. A stronger conventional comparator could eliminate the apparent advantage. Reject an economic superiority claim if matched outcomes require equivalent or greater all-in cost; H1–H3 remain untested. Modern endpoint and real adoption/benefit data still missing.
