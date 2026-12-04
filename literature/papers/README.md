@@ -2,11 +2,11 @@
 
 Milestone ID: 1
 
-The [machine-readable index](index.json) contains **97 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
+The [machine-readable index](index.json) contains **100 screened distinct works**. These cards separate bibliographic identity from the dated review evidence. They do not certify independent reproduction or completion of the 100-paper milestone.
 
 ## Evidence depth
 
-- 75 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
+- 78 records: relevant published full-text sections inspected, without independent reproduction or exhaustive method/proof verification.
 - 22 records: relevant author-preprint full-text sections inspected with published bibliographic identity; final methods not inspected.
 
 Metadata absent from the original records remains absent. Coda's journal DOI retains its unverified-publisher annotation. Bayou's two DOI aliases and alternate conference/technical-report versions do not create additional paper records.
@@ -137,6 +137,10 @@ Metadata absent from the original records remains absent. Coda's journal DOI ret
 | [P095](p095-echoes-ai-maintainability-2026.md) | 2026 | Echoes of AI: Investigating the downstream effects of AI assistants on software maintainability | `full_text_relevant_sections` |
 | [P096](p096-agent-developer-behavior-2026.md) | 2026 | Does Working with AI Agents Change How Developers Code, Test, and Review? | `full_text_relevant_sections` |
 | [P097](p097-erebus-ar-access-control-2023.md) | 2023 | Erebus: Access Control for Augmented Reality Systems | `full_text_relevant_sections` |
+
+| [P098](p098-lenscap-visual-privacy-2021.md) | 2021 | LensCap: Split-Process Framework for Fine-Grained Visual Privacy Control for Augmented Reality Apps | `full_text_relevant_sections` |
+| [P099](p099-arya-secure-ar-output-2017.md) | 2017 | Securing Augmented Reality Output | `full_text_relevant_sections` |
+| [P100](p100-darkly-perceptual-privacy-2013.md) | 2013 | A Scanner Darkly: Protecting User Privacy from Perceptual Applications | `full_text_relevant_sections` |
 
 ## Adding evidence
 

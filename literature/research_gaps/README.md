@@ -55,6 +55,8 @@ A gap candidate identifies something not established by the currently reviewed e
 
 - [Agent output, human handoff and sensor authority](2026-12-04-agent-output-and-sensor-authority-gaps.md)
 
+- [AR input and output boundaries](2026-12-04-ar-input-output-boundaries-gaps.md)
+
 Hypotheses belong in [hypotheses](../../hypotheses/README.md); verified project findings belong in `findings/` only after the project's validation and approval requirements are met. Literature inferences must not be silently promoted there.
 
 [Back to literature](../README.md)

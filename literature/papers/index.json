@@ -1822,6 +1822,63 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-04",
       "independently_reproduced": false
+    },
+    {
+      "id": "P098",
+      "title": "LensCap: Split-Process Framework for Fine-Grained Visual Privacy Control for Augmented Reality Apps",
+      "year": 2021,
+      "authors_as_recorded": "Hu, Iosifescu, LiKamWa",
+      "doi": "10.1145/3458864.3467676",
+      "doi_verification": "institutional publication metadata and paper confirmed",
+      "note_path": "literature/papers/p098-lenscap-visual-privacy-2021.md",
+      "source_urls": [
+        "https://doi.org/10.1145/3458864.3467676",
+        "https://meteor.ame.asu.edu/airtable-media/publications/publications-pdfs/LensCap_mobisys21.pdf",
+        "https://asu.elsevierpure.com/en/publications/lenscap-split-process-framework-for-fine-grained-visual-privacy-c/"
+      ],
+      "evidence_path": "literature/evidence/2026-12-04-ar-input-output-boundaries.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P099",
+      "title": "Securing Augmented Reality Output",
+      "year": 2017,
+      "authors_as_recorded": "Lebeck, Ruth, Kohno, Roesner",
+      "doi": "10.1109/SP.2017.13",
+      "doi_verification": "DBLP bibliographic metadata confirmed; official conference PDF",
+      "note_path": "literature/papers/p099-arya-secure-ar-output-2017.md",
+      "source_urls": [
+        "https://doi.org/10.1109/SP.2017.13",
+        "https://www.ieee-security.org/TC/SP2017/papers/541.pdf",
+        "https://dblp.org/rec/conf/sp/LebeckRKR17.html"
+      ],
+      "evidence_path": "literature/evidence/2026-12-04-ar-input-output-boundaries.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P100",
+      "title": "A Scanner Darkly: Protecting User Privacy from Perceptual Applications",
+      "year": 2013,
+      "authors_as_recorded": "Jana, Narayanan, Shmatikov",
+      "doi": "10.1109/SP.2013.31",
+      "doi_verification": "DOI printed on official proceedings PDF and institutional metadata",
+      "note_path": "literature/papers/p100-darkly-perceptual-privacy-2013.md",
+      "source_urls": [
+        "https://doi.org/10.1109/SP.2013.31",
+        "https://www.ieee-security.org/TC/SP2013/papers/4977a349.pdf",
+        "https://collaborate.princeton.edu/en/publications/a-scanner-darkly-protecting-user-privacy-from-perceptual-applicat/"
+      ],
+      "evidence_path": "literature/evidence/2026-12-04-ar-input-output-boundaries.md",
+      "evidence_entry": 3,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-04",
+      "independently_reproduced": false
     }
   ]
 }

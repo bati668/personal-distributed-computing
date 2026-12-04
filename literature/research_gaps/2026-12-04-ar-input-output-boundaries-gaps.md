@@ -1,0 +1,7 @@
+# AR input/output boundaries — provisional gaps
+
+Source: [review](../evidence/2026-12-04-ar-input-output-boundaries.md), P098–P100, and P097 Erebus. Status: untested, novelty not established.
+
+A candidate PDC configuration could keep sensor mediation and approval rendering on a carried trusted endpoint while relocating computation. Input disclosure control does not imply output authenticity; neither implies durable task recovery. LensCap and Darkly already mediate sensor access, Arya already mediates visual output. A composition of those mechanisms and conventional authorization may suffice. Do not claim novelty for separation alone.
+
+For RQ2, a state migration must not silently extend a sensor authorization into a new location or host; for RQ3, a disconnection may preserve local visual work but not authoritative remote approval; for RQ1, delayed or misleading approval presentation can invalidate an apparent latency improvement. Candidate comparisons should hold work semantics, permitted data, trust assumptions and review requirements fixed. Candidate observations include unauthorized data release, missing/obscured approval prompts, failed or stale permissions, recoverable versus authoritative results, and local processing/communication overhead. Existing solutions achieving equivalent results at comparable cost would challenge the need for a new mechanism. No approved comparator, new numerical threshold or implementation selected. No validation or policy change.
