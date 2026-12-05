@@ -2054,6 +2054,26 @@
       ],
       "screened_on": "2026-12-05",
       "independently_reproduced": false
+    },
+    {
+      "id": "P110",
+      "title": "Balancing Awareness and Interruption: Investigation of Notification Deferral Policies",
+      "year": 2005,
+      "authors_as_recorded": "Eric Horvitz, Johnson Apacible, Muru Subramani",
+      "doi": "10.1007/11527886_59",
+      "doi_verification": "institutional_bibliographic_metadata_confirmed",
+      "note_path": "literature/papers/p110-bounded-deferral-2005.md",
+      "evidence_path": "literature/evidence/2026-12-06-bounded-deferral.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1007/11527886_59",
+        "https://www.interruptions.net/literature/Horvitz-UM05b.pdf",
+        "https://erichorvitz.com/bdef_studies.htm",
+        "https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=17096552&lang=en"
+      ],
+      "screened_on": "2026-12-06",
+      "independently_reproduced": false
     }
   ]
 }

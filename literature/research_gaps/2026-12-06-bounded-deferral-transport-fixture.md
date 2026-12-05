@@ -1,0 +1,11 @@
+# Bounded deferral versus transport unavailability — provisional control
+
+2026-12-06 JST; Milestone ID: 1; start `d260acc245e0769615d2142b66822e8579d4842d`. [P110 evidence](../evidence/2026-12-06-bounded-deferral.md), [previous availability controls](2026-12-06-pcp-availability-controls.md), [H1](../../hypotheses/proposed/H1.md).
+
+Prior art already exploits transitions in human availability and bounds intentional notification delays. A notification deadline cannot guarantee delivery when the receiver is unreachable. Distinguish intentional deferral, durable queueing, successful delivery, and version-valid response. Existing bounded deferral plus reliable messaging and trace-aware scheduling is a strong competing explanation, not an adopted baseline.
+
+## Small exact public fixture proposal (not executed)
+
+Define discrete unit slots, immediate service in an available slot, persistent request and no loss or expiry in the initial toy model. Compare two periodic availability sequences, 1 = service possible, 0 = impossible: A = 01010101; B = 00001111. Each has marginal 1/2. One request arrives at a uniformly chosen phase, no other jobs, no search or service cost, service at first 1 at or after arrival. Enumerating by hand gives waits A = [1,0,1,0,1,0,1,0], B = [4,3,2,1,0,0,0,0]; mean waits 0.5 and 1.25 slots, respectively; maximum 1 and 4. These are analytical expected values for future unit tests, not simulated observations, PCP reproduction or evidence about real users. This fixture purposely does not implement the full PCP state/action model.
+
+Next prospective controls: add a separate network availability trace and a fixed intentional deferral deadline; maintain the same request and answer semantics. Record delivery after a deadline as a transport miss, not as successful forced delivery. Contrast ordinary durable messaging with bounded deferral and a correlation-aware scheduler using the same traces. Compare end-to-end completion, human blocked/active time, stale responses, and rework. If an existing scheduler with durable messaging matches the candidate under equivalent quality, the proposed PDC-specific advantage is challenged. No thresholds, comparator adoption, H1 revision, or scientific protocol change.
