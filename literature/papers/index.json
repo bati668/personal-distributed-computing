@@ -2112,6 +2112,26 @@
       ],
       "screened_on": "2026-12-06",
       "independently_reproduced": false
+    },
+    {
+      "id": "P113",
+      "title": "Disruption and Recovery of Computing Tasks: Field Study, Analysis, and Directions",
+      "year": 2007,
+      "authors_as_recorded": "Shamsi T. Iqbal, Eric Horvitz",
+      "doi": "10.1145/1240624.1240730",
+      "doi_verification": "institutional_publication_and_bibliographic_metadata_confirmed",
+      "note_path": "literature/papers/p113-disruption-recovery-2007.md",
+      "evidence_path": "literature/evidence/2026-12-06-review-context-and-interruptions.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/1240624.1240730",
+        "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/11/CHI_2007_Iqbal_Horvitz-1.pdf",
+        "https://www.microsoft.com/en-us/research/publication/disruption-recovery-computing-tasks-field-study-analysis-directions/",
+        "https://dblp.org/rec/conf/chi/IqbalH07.html"
+      ],
+      "screened_on": "2026-12-06",
+      "independently_reproduced": false
     }
   ]
 }
