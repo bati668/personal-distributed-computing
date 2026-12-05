@@ -1,0 +1,7 @@
+# P118 — Aura: an architectural framework for user mobility in ubiquitous computing environments
+
+João Pedro Sousa, David Garlan (2002). DOI: https://doi.org/10.1007/978-0-387-35607-5_2. Screened 2026-12-06; preprint_full_text_relevant_sections_published_metadata; not independently reproduced.
+
+WICSA 2002, pp. 29–43. Author manuscript §§3–4, figures 4–5, §6: tasks represented through abstract services with transferable material and settings descriptors. Prototype switches between Windows and Linux with wrappers for Word/Emacs and Media Player/Xanim, using a distributed filesystem for shared files. Unsupported settings can survive checkpointing for later restoration. Explicit user suspend/resume; context sensing and adaptation not fully integrated. Prototype demonstration rather than a controlled performance experiment; no measured transfer overhead or equal-quality task timing in inspected sections. Publisher DOI inaccessible; final-version equivalence, code, license, raw data and reproduction unverified.
+
+Relevance: RQ2 and associated RQ1/RQ3 constraints. Sources: https://doi.org/10.1007/978-0-387-35607-5_2 ; https://www.cs.cmu.edu/~aura/docdir/sousa02.pdf ; https://www.cs.cmu.edu/~able/publications/wicsa3-aura/ ; https://acme.able.cs.cmu.edu/pubs/show/?project=Aura. [Evidence](../evidence/2026-12-06-aura-abc-tasktracer.md); [provisional gap](../research_gaps/2026-12-06-heterogeneous-task-semantics.md).

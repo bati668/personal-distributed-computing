@@ -2170,6 +2170,65 @@
       ],
       "screened_on": "2026-12-06",
       "independently_reproduced": false
+    },
+    {
+      "id": "P116",
+      "title": "Activity-based computing for medical work in hospitals",
+      "year": 2009,
+      "authors_as_recorded": "Jakob E. Bardram",
+      "doi": "10.1145/1534903.1534907",
+      "doi_verification": "author_publication_metadata_and_article_front_matter_confirmed",
+      "note_path": "literature/papers/p116-abc-hospitals-2009.md",
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/1534903.1534907",
+        "https://www.bardram.net/wp-content/papercite-data/pdf/tochi2009-bardram.pdf",
+        "https://www.bardram.net/abc/"
+      ],
+      "evidence_path": "literature/evidence/2026-12-06-aura-abc-tasktracer.md",
+      "evidence_entry": 1,
+      "screened_on": "2026-12-06",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P117",
+      "title": "TaskTracer: a desktop environment to support multi-tasking knowledge workers",
+      "year": 2005,
+      "authors_as_recorded": "Anton N. Dragunov, Thomas G. Dietterich, Kevin Johnsrude, Matthew McLaughlin, Lida Li, Jonathan L. Herlocker",
+      "doi": "10.1145/1040830.1040855",
+      "doi_verification": "bibliographic_registry_confirmed",
+      "note_path": "literature/papers/p117-tasktracer-2005.md",
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/1040830.1040855",
+        "https://www.interruptions.net/literature/Dragunov-IUI05.pdf",
+        "https://dblp.org/rec/conf/iui/DragunovDJMLH05.html",
+        "https://cir.nii.ac.jp/crid/1362544421370216704"
+      ],
+      "evidence_path": "literature/evidence/2026-12-06-aura-abc-tasktracer.md",
+      "evidence_entry": 2,
+      "screened_on": "2026-12-06",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P118",
+      "title": "Aura: an architectural framework for user mobility in ubiquitous computing environments",
+      "year": 2002,
+      "authors_as_recorded": "João Pedro Sousa, David Garlan",
+      "doi": "10.1007/978-0-387-35607-5_2",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p118-aura-task-mobility-2002.md",
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1007/978-0-387-35607-5_2",
+        "https://www.cs.cmu.edu/~aura/docdir/sousa02.pdf",
+        "https://www.cs.cmu.edu/~able/publications/wicsa3-aura/",
+        "https://acme.able.cs.cmu.edu/pubs/show/?project=Aura"
+      ],
+      "evidence_path": "literature/evidence/2026-12-06-aura-abc-tasktracer.md",
+      "evidence_entry": 3,
+      "screened_on": "2026-12-06",
+      "independently_reproduced": false
     }
   ]
 }
