@@ -2074,6 +2074,44 @@
       ],
       "screened_on": "2026-12-06",
       "independently_reproduced": false
+    },
+    {
+      "id": "P111",
+      "title": "Validating Human–Robot Interaction Schemes in Multitasking Environments",
+      "year": 2005,
+      "authors_as_recorded": "Jacob W. Crandall, Michael A. Goodrich, Dan R. Olsen Jr., Curtis W. Nielsen",
+      "doi": "10.1109/TSMCA.2005.850587",
+      "doi_verification": "publisher_and_full_text_confirmed",
+      "note_path": "literature/papers/p111-neglect-tolerance-2005.md",
+      "evidence_path": "literature/evidence/2026-12-06-shared-operator-attention.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1109/TSMCA.2005.850587",
+        "https://ieeexplore.ieee.org/abstract/document/1453692",
+        "https://faculty.cs.byu.edu/~crandall/papers/CGON_SMCa_05.pdf"
+      ],
+      "screened_on": "2026-12-06",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P112",
+      "title": "Computing the Effects of Operator Attention Allocation in Human Control of Multiple Robots",
+      "year": 2011,
+      "authors_as_recorded": "Jacob W. Crandall, Mary L. Cummings, Mauro Della Penna, Paul M. A. de Jong",
+      "doi": "10.1109/TSMCA.2010.2084082",
+      "doi_verification": "full_text_and_institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p112-operator-attention-2011.md",
+      "evidence_path": "literature/evidence/2026-12-06-shared-operator-attention.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1109/TSMCA.2010.2084082",
+        "https://faculty.cs.byu.edu/~crandall/papers/Crandall_tsma2011.pdf",
+        "https://research.tudelft.nl/en/publications/computing-the-effects-of-operator-attention-allocation-in-human-c/"
+      ],
+      "screened_on": "2026-12-06",
+      "independently_reproduced": false
     }
   ]
 }
