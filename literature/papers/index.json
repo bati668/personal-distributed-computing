@@ -1996,6 +1996,26 @@
       ],
       "screened_on": "2026-12-05",
       "independently_reproduced": false
+    },
+    {
+      "id": "P107",
+      "title": "When Should Users Check? Modeling Confirmation Frequency in Multi-Step Agentic AI Tasks",
+      "year": 2026,
+      "authors_as_recorded": "Jieyu Zhou, Aryan Roy, Sneh Gupta, Daniel Weitekamp, Christopher J. MacLellan",
+      "doi": "10.1145/3772318.3790655",
+      "doi_verification": "acm_publisher_index_and_author_lab_publication_metadata",
+      "note_path": "literature/papers/p107-confirmation-scheduling-2026.md",
+      "evidence_path": "literature/evidence/2026-12-05-confirmation-scheduling-h1.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1145/3772318.3790655",
+        "https://tail.cc.gatech.edu/publications/zhou-chi-2026/",
+        "https://arxiv.org/abs/2510.05307",
+        "https://arxiv.org/html/2510.05307v3"
+      ],
+      "screened_on": "2026-12-05",
+      "independently_reproduced": false
     }
   ]
 }
