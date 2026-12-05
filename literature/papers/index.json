@@ -2132,6 +2132,44 @@
       ],
       "screened_on": "2026-12-06",
       "independently_reproduced": false
+    },
+    {
+      "id": "P114",
+      "title": "Support for activity-based computing in a personal computing operating system",
+      "year": 2006,
+      "authors_as_recorded": "Jakob E. Bardram, Jonathan Bunde-Pedersen, Mads Soegaard",
+      "doi": "10.1145/1124772.1124805",
+      "doi_verification": "publisher_and_institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p114-activity-based-computing-2006.md",
+      "evidence_path": "literature/evidence/2026-12-06-activity-roaming-interrupted-service.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/1124772.1124805",
+        "https://interruptions.net/literature/Bardram-CHI06-p211-bardram.pdf",
+        "https://pure.au.dk/portal/en/publications/support-for-activity-based-computing-in-a-personal-computing-oper/"
+      ],
+      "screened_on": "2026-12-06",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P115",
+      "title": "Queueing systems with different types of server interruptions",
+      "year": 2008,
+      "authors_as_recorded": "Dieter Fiems, Tom Maertens, Herwig Bruneel",
+      "doi": "10.1016/j.ejor.2007.05.010",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p115-interrupted-service-2008.md",
+      "evidence_path": "literature/evidence/2026-12-06-activity-roaming-interrupted-service.md",
+      "evidence_entry": 2,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1016/j.ejor.2007.05.010",
+        "https://static.aminer.org/pdf/PDF/000/213/484/system_contents_versus_system_delay_for_discrete_time_queueing_systems.pdf",
+        "https://biblio.ugent.be/publication/624791"
+      ],
+      "screened_on": "2026-12-06",
+      "independently_reproduced": false
     }
   ]
 }

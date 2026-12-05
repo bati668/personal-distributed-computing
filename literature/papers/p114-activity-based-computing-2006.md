@@ -1,0 +1,9 @@
+# P114 — Activity-based computing in a personal computing operating system
+
+Bardram, Bunde-Pedersen and Soegaard, CHI 2006, pp. 211–220. DOI: https://doi.org/10.1145/1124772.1124805. Peer-reviewed status and metadata: https://pure.au.dk/portal/en/publications/support-for-activity-based-computing-in-a-personal-computing-oper/. Proceedings PDF: https://interruptions.net/literature/Bardram-CHI06-p211-bardram.pdf. Screened 2026-12-06; relevant full-text sections (state management, evaluation, discussion), not reproduced.
+
+Relevance: RQ2, with implications for RQ1. Windows XP extension groups applications and data into persistent activities and supports roaming across machines. State coverage varies: generic applications restore window geometry and executable, API-enabled applications use wrappers, source-accessible applications can annotate state. The paper leaves file roaming to subsequent work.
+
+Method: 16 computer science graduate students; individually tested for just over one hour; scripted six scenarios across three rooms with heterogeneous displays, interruptions, programming and presentation tasks. Think-aloud, observer ratings, questionnaire (39 items, seven-point scale) and interviews. Table 1 reports roaming 2.31 (SD 1.07; lower is more favorable). Task completion time deliberately not measured. Perceived usefulness is not causal productivity evidence; no equivalent-quality latency comparison or contemporary AI/AR deployment. Table and narrative disagree slightly on overall usability/usefulness averages; use the roaming row rather than resolving this silently. Source code, raw data, license and execution feasibility not verified.
+
+See [evidence](../evidence/2026-12-06-activity-roaming-interrupted-service.md) and [provisional comparison](../research_gaps/2026-12-06-resume-versus-restart-context.md).
