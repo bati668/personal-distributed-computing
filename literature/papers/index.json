@@ -1976,6 +1976,26 @@
       ],
       "screened_on": "2026-12-05",
       "independently_reproduced": false
+    },
+    {
+      "id": "P106",
+      "title": "The Chubby lock service for loosely-coupled distributed systems",
+      "year": 2006,
+      "authors_as_recorded": "Mike Burrows",
+      "doi": null,
+      "doi_verification": "not_listed_in_usenix_or_dblp",
+      "note_path": "literature/papers/p106-chubby-2006.md",
+      "evidence_path": "literature/evidence/2026-12-05-fencing-receiver-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/legacy/event/osdi06/tech/full_papers/burrows/burrows_html/",
+        "https://www.usenix.org/conference/osdi-06/chubby-lock-service-loosely-coupled-distributed-systems",
+        "https://research.google/pubs/the-chubby-lock-service-for-loosely-coupled-distributed-systems/",
+        "https://dblp.org/rec/conf/osdi/Burrows06.html"
+      ],
+      "screened_on": "2026-12-05",
+      "independently_reproduced": false
     }
   ]
 }
