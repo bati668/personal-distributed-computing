@@ -1,0 +1,23 @@
+# Existing-stack artifact feasibility — 2026-12-05 JST
+
+Milestone ID: 1 (preparatory gap work). Starting revision: `fa171de5fdc8c6400d0ad0813d90011e33e38cad`. Scope: official software documentation and license inspection, not additional scholarly publications or executed benchmarks. Related [prior dependency contrasts](../research_gaps/2026-12-05-recovery-dependency-controls.md), P016 local-first, P025/P027 durable workflows and P105 Histrio.
+
+## Search record
+Access date 2026-12-05. Targeted search strings (not a systematic database search):
+- Temporal development server SQLite local CLI MIT license durable execution activity idempotency official docs
+- site:docs.temporal.io activity idempotency retry external side effects Temporal activity execution
+- Automerge repo local first storage adapter filesystem network adapter MIT license official docs offline
+- site:github.com/automerge/automerge-repo MIT license automerge repo
+- SQLite atomic commit transaction outbox local durable storage official docs
+- site:sqlite.org copyright public domain SQLite
+
+Official sources inspected, not counted as papers (DOI not applicable):
+1. Temporal [development service](https://docs.temporal.io/develop/run-a-development-server), [CLI setup source](https://github.com/temporalio/documentation/blob/main/docs/cli/setup-cli.mdx), [CLI repository](https://github.com/temporalio/cli): local single-process development server with SQLite, default in-memory persistence; explicit file needed for persistence across server restarts. CLI MIT license reported in repository; no pinned release or transitive dependency audit. Documented example `temporal server start-dev --db-filename temporal.db` is a possible future command, NOT executed. A development server is not a production performance or fault-tolerance equivalent.
+2. Temporal [activity definition](https://docs.temporal.io/activity-definition) and [activities](https://docs.temporal.io/activities): activity execution may repeat if completion was not recorded, despite a single completion observed by the workflow. Idempotency keys require support at the called service; a key stable for a retry is not necessarily stable across a newly created workflow. A worker can checkpoint via heartbeat; arbitrary instruction-level continuation is not implied. These are documented guarantees/limitations, not PDC measurements.
+3. Automerge [repository guide](https://automerge.org/docs/reference/repositories/), [storage adapters](https://automerge.org/docs/reference/repositories/storage/), [local sync tutorial](https://automerge.org/docs/tutorial/local-sync/), [MIT license](https://github.com/automerge/automerge-repo/blob/main/LICENSE): local IndexedDB or NodeFS storage and optional networking; without a storage adapter a repository is transient. Document merging is not evidence that an external operation executed or that access is still authorized. The timing of durable acknowledgment, eviction, crash behavior, security and costs are unmeasured. No version or transitive license review, installation or execution.
+4. SQLite [atomic commit](https://www.sqlite.org/atomiccommit.html), [transactional guarantees](https://www.sqlite.org/transactional.html), [public domain statement](https://www.sqlite.org/copyright.html): local ACID transaction capability with storage/VFS assumptions, rollback-mode explanation distinct from WAL. A document revision and pending intent can be stored in one transaction if in the same database; this does not atomically commit a remote service operation. Core deliverable public-domain status per upstream; no proprietary extensions considered.
+
+## Actual local capability inspection
+`git ls-remote https://github.com/bati668/personal-distributed-computing.git refs/heads/main` failed DNS resolution (exit 128). Python 3.13.5, bundled SQLite 3.46.1 imported, Node v22.16.0 and npm present. temporal, pnpm, docker and bwrap not on PATH; no Automerge directory at /mnt/data/node_modules. This is a limited environment inventory, not exhaustive installation search or isolation preflight. No third-party downloads or code execution, no service started. No current checkout; repository checker not run. Candidate execution remains forbidden without actual successful sandbox preflight. No measurements of application correctness, latency, resource use, or recovery. Additional cost JPY 0.
+
+Temporal and Automerge are plausible zero-license-fee components, not verified runnable here, adopted, or approved as scientific comparators. SQLite module presence is confirmed, not application-level reproduction. A single-process local mock is not evidence of real device/host independence. No new paper identity, DOI, or experimental sample was added.
