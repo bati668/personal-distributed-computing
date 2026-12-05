@@ -1,0 +1,11 @@
+# PCP availability assumptions and exact-control review — 2026-12-06 JST
+
+Milestone ID: 1. Starting revision: `da4f93fcead1b6d8840993077f781e5a0bda14d3`. Follow-up to [PCP fixture extraction](2026-12-06-pcp-fixture-extraction.md) and [bounded deferral](2026-12-06-bounded-deferral.md). No new indexed work.
+
+Search strings: `site:arxiv.org "When Should AI Agents Ask" "availability" "pairwise"`; `site:arxiv.org "Clarification Requests Under Limited Human Attention" Bellman`. Search denominator unknown. Author preprint Hanzhao Wang, Shengjie Liu, Zhengchao Wang, [arXiv:2610.41129v1](https://arxiv.org/html/2610.41129v1), [preprint DOI](https://doi.org/10.48550/arXiv.2610.41129), accessed 2026-12-06. Relevant sections 4.1, 5.4, 6.1.4 and 7 inspected in HTML. Peer review and software license/source availability unverified. Do not count again.
+
+**Important novelty limitation:** Section 7 explicitly identifies temporal persistence of human availability and sessions of multiple answers as future work. It also identifies stale information, wrong answers and learning unknown parameters. The correlation extension suggested in the previous PDC record therefore overlaps an explicitly identified extension of PCP; neither proposing a Markov chain nor repeating that limitation establishes novelty.
+
+Section 4.1 Eq. (3) uses the expected wait under independent availability to compare continued search and waiting for a pending blocked task. Section 5.4 Theorem 3 is conditional on the source model, exact singleton/pair value tables and exact action minimization; its guarantees must not be transported unchanged into an augmented Markov or delivery model. The source's exact two-unresolved-task case is a useful prospective oracle, not an implemented PDC baseline.
+
+Section 6.1.4 varies estimated availability by 0.2 over 144 four-task portfolios. This is parameter misspecification within the original model, not a test of temporal correlation or device handoff. No author code inspected or run. See [hand-derived restricted fixture](../research_gaps/2026-12-06-pcp-two-task-exact-control.md).
