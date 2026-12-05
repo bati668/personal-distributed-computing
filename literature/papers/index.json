@@ -2016,6 +2016,44 @@
       ],
       "screened_on": "2026-12-05",
       "independently_reproduced": false
+    },
+    {
+      "id": "P108",
+      "title": "Cocoa: Co-Planning and Co-Execution with AI Agents",
+      "year": 2026,
+      "authors_as_recorded": "K. J. Kevin Feng, Kevin Pu, Matt Latzke, Tal August, Pao Siangliulue, Jonathan Bragg, Daniel S. Weld, Amy X. Zhang, Joseph Chee Chang",
+      "doi": "10.1145/3772318.3791673",
+      "doi_verification": "acm_publisher_index",
+      "note_path": "literature/papers/p108-cocoa-2026.md",
+      "evidence_path": "literature/evidence/2026-12-05-human-attention-coordination.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1145/3772318.3791673",
+        "https://arxiv.org/abs/2412.10999",
+        "https://arxiv.org/html/2412.10999v3"
+      ],
+      "screened_on": "2026-12-05",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P109",
+      "title": "Belief Updating and Delegation in Multi-Task Human–AI Interaction: Evidence from Controlled Simulations",
+      "year": 2026,
+      "authors_as_recorded": "Shreyan Biswas, Alexander Erlei, Ujwal Gadiraju",
+      "doi": "10.1145/3772318.3790775",
+      "doi_verification": "acm_publisher_index",
+      "note_path": "literature/papers/p109-belief-delegation-2026.md",
+      "evidence_path": "literature/evidence/2026-12-05-human-attention-coordination.md",
+      "evidence_entry": 2,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1145/3772318.3790775",
+        "https://arxiv.org/abs/2602.01986",
+        "https://arxiv.org/html/2602.01986v1"
+      ],
+      "screened_on": "2026-12-05",
+      "independently_reproduced": false
     }
   ]
 }
