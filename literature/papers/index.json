@@ -2229,6 +2229,25 @@
       "evidence_entry": 3,
       "screened_on": "2026-12-06",
       "independently_reproduced": false
+    },
+    {
+      "id": "P119",
+      "title": "Task-Based Adaptation for Ubiquitous Computing",
+      "year": 2006,
+      "authors_as_recorded": "Sousa et al.",
+      "doi": "10.1109/TSMCC.2006.871588",
+      "doi_verification": "publisher_pdf_and_institutional_metadata_confirmed",
+      "note_path": "literature/papers/p119-aura-adaptation-2006.md",
+      "evidence_path": "literature/evidence/2026-12-06-aura-adaptation-evaluation.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1109/TSMCC.2006.871588",
+        "https://acme.able.cs.cmu.edu/pubs/uploads/pdf/tbuc.pdf",
+        "https://acme.able.cs.cmu.edu/pubs/show/?project=Aura"
+      ],
+      "screened_on": "2026-12-06",
+      "independently_reproduced": false
     }
   ]
 }
