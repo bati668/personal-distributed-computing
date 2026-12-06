@@ -2341,6 +2341,43 @@
       ],
       "screened_on": "2026-12-06",
       "independently_reproduced": false
+    },
+    {
+      "id": "P125",
+      "title": "All File Systems Are Not Created Equal: On the Complexity of Crafting Crash-Consistent Applications",
+      "year": 2014,
+      "authors_as_recorded": "Thanumalayan Sankaranarayana Pillai, Vijay Chidambaram, Ramnatthan Alagappan, Samer Al-Kiswany, Andrea C. Arpaci-Dusseau, Remzi H. Arpaci-Dusseau",
+      "doi": null,
+      "doi_verification": "not_established_proceedings_metadata_no_doi_listed",
+      "note_path": "literature/papers/p125-application-crash-consistency-2014.md",
+      "evidence_path": "literature/evidence/2026-12-06-crash-consistency-methods.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/osdi14/technical-sessions/presentation/pillai",
+        "https://www.usenix.org/system/files/conference/osdi14/osdi14-paper-pillai.pdf"
+      ],
+      "screened_on": "2026-12-06",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P126",
+      "title": "Finding Crash-Consistency Bugs with Bounded Black-Box Crash Testing",
+      "year": 2018,
+      "authors_as_recorded": "Jayashree Mohan, Ashlie Martinez, Soujanya Ponnapalli, Pandian Raju, Vijay Chidambaram",
+      "doi": null,
+      "doi_verification": "not_established_proceedings_metadata_no_doi_listed",
+      "note_path": "literature/papers/p126-bounded-crash-testing-2018.md",
+      "evidence_path": "literature/evidence/2026-12-06-crash-consistency-methods.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/osdi18/presentation/mohan",
+        "https://www.usenix.org/system/files/osdi18-mohan.pdf",
+        "https://arxiv.org/abs/1810.02904"
+      ],
+      "screened_on": "2026-12-06",
+      "independently_reproduced": false
     }
   ]
 }
