@@ -2378,6 +2378,43 @@
       ],
       "screened_on": "2026-12-06",
       "independently_reproduced": false
+    },
+    {
+      "id": "P127",
+      "title": "Memory-Centric Data Storage for Mobile Systems",
+      "year": 2015,
+      "authors_as_recorded": "Jinglei Ren, Chieh-Jan Mike Liang, Yongwei Wu, Thomas Moscibroda",
+      "note_path": "literature/papers/p127-mobifs-2015.md",
+      "source_urls": [
+        "https://www.usenix.org/conference/atc15/technical-session/presentation/ren",
+        "https://www.usenix.org/system/files/conference/atc15/atc15-paper-ren.pdf#page=2",
+        "https://www.microsoft.com/en-us/research/publication/memory-centric-data-storage-for-mobile-systems/"
+      ],
+      "doi": null,
+      "doi_verification": "not_established_proceedings_metadata_no_doi_listed",
+      "evidence_path": "literature/evidence/2026-12-06-mobile-durability-and-fsync-failure.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-06",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P128",
+      "title": "Can Applications Recover from fsync Failures?",
+      "year": 2020,
+      "authors_as_recorded": "Anthony Rebello, Yuvraj Patel, Ramnatthan Alagappan, Andrea C. Arpaci-Dusseau, Remzi H. Arpaci-Dusseau",
+      "note_path": "literature/papers/p128-fsync-failures-2020.md",
+      "source_urls": [
+        "https://www.usenix.org/conference/atc20/presentation/rebello",
+        "https://files.usenix.org/s3fs-public/cdn/atc20-rebello.pdf"
+      ],
+      "doi": null,
+      "doi_verification": "not_established_proceedings_metadata_no_doi_listed",
+      "evidence_path": "literature/evidence/2026-12-06-mobile-durability-and-fsync-failure.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-06",
+      "independently_reproduced": false
     }
   ]
 }
