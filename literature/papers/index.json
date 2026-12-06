@@ -2248,6 +2248,25 @@
       ],
       "screened_on": "2026-12-06",
       "independently_reproduced": false
+    },
+    {
+      "id": "P120",
+      "title": "Leveraging Resource Prediction for Anticipatory Dynamic Configuration",
+      "year": 2007,
+      "authors_as_recorded": "Vahe Poladian, David Garlan, Mary Shaw, Bradley Schmerl, João Sousa, Mahadev Satyanarayanan",
+      "doi": "10.1109/SASO.2007.35",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p120-aura-anticipatory-2007.md",
+      "evidence_path": "literature/evidence/2026-12-06-anticipatory-and-isr-method-audit.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1109/SASO.2007.35",
+        "https://acme.able.cs.cmu.edu/pubs/uploads/pdf/predictive_configuration_16_marked.pdf",
+        "https://acme.able.cs.cmu.edu/pubs/show/?project=Aura"
+      ],
+      "screened_on": "2026-12-06",
+      "independently_reproduced": false
     }
   ]
 }
