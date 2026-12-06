@@ -2267,6 +2267,42 @@
       ],
       "screened_on": "2026-12-06",
       "independently_reproduced": false
+    },
+    {
+      "id": "P121",
+      "title": "Integrating Portable and Distributed Storage",
+      "year": 2004,
+      "authors_as_recorded": "Niraj Tolia, Jan Harkes, Michael Kozuch, M. Satyanarayanan",
+      "doi": null,
+      "doi_verification": "not_listed_in_proceedings_metadata",
+      "note_path": "literature/papers/p121-lookaside-caching-2004.md",
+      "evidence_path": "literature/evidence/2026-12-06-isr-lookaside-cas.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/legacy/event/fast04/tech/full_papers/tolia/tolia_html/index.html",
+        "https://www.usenix.org/legacy/events/fast04/tech/tolia.html"
+      ],
+      "screened_on": "2026-12-06",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P122",
+      "title": "Design Tradeoffs in Applying Content Addressable Storage to Enterprise-scale Systems Based on Virtual Machines",
+      "year": 2006,
+      "authors_as_recorded": "Partho Nath, Michael A. Kozuch, David R. O'Hallaron, Jan Harkes, M. Satyanarayanan, Niraj Tolia, Matt Toups",
+      "doi": null,
+      "doi_verification": "not_listed_in_proceedings_metadata",
+      "note_path": "literature/papers/p122-isr-cas-tradeoffs-2006.md",
+      "evidence_path": "literature/evidence/2026-12-06-isr-lookaside-cas.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/legacy/event/usenix06/tech/full_papers/nath/nath_html/",
+        "https://www.usenix.org/conference/2006-usenix-annual-technical-conference/design-tradeoffs-applying-content-addressable"
+      ],
+      "screened_on": "2026-12-06",
+      "independently_reproduced": false
     }
   ]
 }
