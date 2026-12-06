@@ -1,0 +1,5 @@
+# P128 — fsync failure recovery (2020)
+
+USENIX ATC 2020, pp. 753–767. Anthony Rebello, Yuvraj Patel, Ramnatthan Alagappan, Andrea C. Arpaci-Dusseau, Remzi H. Arpaci-Dusseau. [Proceedings](https://www.usenix.org/conference/atc20/presentation/rebello); [published PDF](https://files.usenix.org/s3fs-public/cdn/atc20-rebello.pdf). DOI not established.
+
+RQ2/RQ3: study of ext4, XFS and Btrfs and five database applications, using CuttleFS to model filesystem reactions to injected write faults. Section 4.2 varies application restart and cache eviction; section 4.3/Table 2 reports errors under a single-key insertion workload. SQLite WAL can report failure despite later visible data from cache; under the modeled ext4 data-journaling behavior, checkpoint faults can cause missing keys or corrupted values. These findings are conditional on the historical tested configurations, not a statement that present SQLite always fails. No actual mobile device or distributed operation tested by PDC. Source/license/raw data unverified; no adoption or reproduction. [Evidence](../evidence/2026-12-06-mobile-durability-and-fsync-failure.md).
