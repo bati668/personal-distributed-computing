@@ -1,0 +1,5 @@
+# P119 — Task-Based Adaptation for Ubiquitous Computing
+
+João Pedro Sousa, Vahe Poladian, David Garlan, Bradley Schmerl, Mary Shaw (2006). IEEE Transactions on Systems, Man, and Cybernetics, Part C, 36(3), 328–340. DOI: https://doi.org/10.1109/TSMCC.2006.871588. Screened 2026-12-06; full_text_relevant_sections; not independently reproduced.
+
+Sections IV–V: selects service suppliers and quality settings using user preferences, application profiles, and resource limits; penalizes reconfiguration. Single laptop case with 30 supplier combinations and roughly 15,000 quality points; mean configuration computation 531 ms (10 trials), mean CPU use 3.8% (50 periodic calls). Synthetic preferences and approximate profiling. Table VI says 8 MB memory, prose approximately 8.8 MB. No measured end-to-end PDC task continuity. Q-RAM dependency, source, license and raw data unverified. Relevance RQ2/RQ3 and RQ1 switching burden. [Evidence](../evidence/2026-12-06-aura-adaptation-evaluation.md). Sources: https://doi.org/10.1109/TSMCC.2006.871588 ; https://acme.able.cs.cmu.edu/pubs/uploads/pdf/tbuc.pdf ; https://acme.able.cs.cmu.edu/pubs/show/?project=Aura.
