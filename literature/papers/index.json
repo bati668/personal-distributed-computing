@@ -2303,6 +2303,44 @@
       ],
       "screened_on": "2026-12-06",
       "independently_reproduced": false
+    },
+    {
+      "id": "P123",
+      "title": "Reincarnating PCs with Portable SoulPads",
+      "year": 2005,
+      "authors_as_recorded": "Ramón Cáceres, Casey Carter, Chandra Narayanaswami, Mandayam Raghunath",
+      "doi": "10.1145/1067170.1067179",
+      "doi_verification": "secondary_bibliographic_metadata_confirmed_publisher_access_failed",
+      "note_path": "literature/papers/p123-soulpad-2005.md",
+      "evidence_path": "literature/evidence/2026-12-06-soulpad-personalraid.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/legacy/event/mobisys05/tech/caceres/caceres_html/",
+        "https://www.usenix.org/conference/mobisys2005/reincarnating-pcs-portable-soulpads",
+        "https://explore.metascienceobservatory.org/papers/W1999067777",
+        "https://doi.org/10.1145/1067170.1067179"
+      ],
+      "screened_on": "2026-12-06",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P124",
+      "title": "PersonalRAID: Mobile Storage for Distributed and Disconnected Computers",
+      "year": 2002,
+      "authors_as_recorded": "Sumeet Sobti, Nitin Garg, Chi Zhang, Xiang Yu, Arvind Krishnamurthy, Randolph Y. Wang",
+      "doi": null,
+      "doi_verification": "not_listed_in_proceedings_metadata",
+      "note_path": "literature/papers/p124-personalraid-2002.md",
+      "evidence_path": "literature/evidence/2026-12-06-soulpad-personalraid.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/legacy/publications/library/proceedings/fast02/full_papers/sobti/sobti_html/index.html",
+        "https://www.usenix.org/conference/fast-02/personalraid-mobile-storage-distributed-and-disconnected-computers"
+      ],
+      "screened_on": "2026-12-06",
+      "independently_reproduced": false
     }
   ]
 }
