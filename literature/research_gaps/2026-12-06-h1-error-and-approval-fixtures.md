@@ -1,0 +1,19 @@
+# H1 public error and mandatory approval accounting fixtures — 2026-12-06 JST
+
+Milestone ID: 1. Starting revision: `5f13522a1960703a5ad70c6ef56fb17aab74c0f0`. Follow-up to 2026-12-06-h1-availability-event-fixtures.md and ../evidence/2026-12-06-p107-figure5-repair-semantics.md. These are hand-derived deterministic development examples, not P107 reproduction, executable code, a scientific experiment, a formal proof, or hidden evaluation.
+
+## Stipulated public trace
+Two dependent actions take 10 time units each. First action contains one detectable error; second depends on its output. User unavailable before t=25, continuously available thereafter. Each review takes 2 units; notification and response travel 1 unit each. Review detects every injected error, and a deterministic repair takes 5 units and succeeds in this fixture only. Repair does not need another AI inference. After repair, a fresh review is required before any external commitment. All tentative computation is reversible and has no external effect. No other tasks, network jitter, or host loss.
+
+| Policy | Timeline (time units) | Elapsed | Active review | AI compute including repair | Invalidated compute |
+|---|---|---:|---:|---:|---:|
+| Check each step | action 1:0–10; review:25–27; repair starts after response at 28, ends 33; review:34–36; approval arrives 37; action 2:37–47; review:48–50; final approval arrives 51 | 51 | 6 | 25 | 0 |
+| Check at end, speculative step 2 allowed | actions 1/2:0–20; review:25–27; repair:28–33; replay step 2:33–43; review:44–46; final approval arrives 47 | 47 | 4 | 35 | 10 |
+
+Here invalidated compute denotes downstream execution discarded due to the upstream error, not the initial faulty action, common to both. Elapsed = AI compute + checkpoint waits (including notifications, review and response): 25+26=51 and 35+12=47. These are accounting identities from the stipulated trace. Both final results are assumed correct after deterministic repair/replay. Human-blocked time is not determined without an attention/demand trace. The final-only policy is faster by four units here but consumes ten more compute units, so completion time alone cannot rank policies. These values are not source-paper timings, statistical samples, or general performance claims.
+
+## Mandatory-approval negative control
+Change action 2 to an irreversible operation requiring explicit authorization for the exact version of action 1 before action 2 starts. Final-only scheduling that launches action 2 at t=10 is inadmissible, even if it would be faster or a later review could discover the error. Under the stipulated review/repair/availability conditions, earliest valid action 2 start is t=37 (fresh approval received for the corrected version). A speculative *pure preparation* may run early only if it cannot trigger the external operation; any reuse must be checked for input-version compatibility. Do not assign an elapsed-time advantage to a policy that violates authorization semantics. If an approval is absent, stale, or for a different version, return a blocked/pending outcome rather than completed. External authority acceptance is not modeled in the numeric trace; a mock receiver and deduplication/receipt semantics would be necessary to measure that separately.
+
+## Interpretation and limitations
+The two cases were selected by the researcher to isolate a trade-off and expose an inadmissible policy. They are not representative workload samples; repair success and detection are stipulated, not measured. Actual comparisons must retain task quality, approval obligations, human attention, resource costs, and failures. Existing approval-gated workflows can likely implement the negative control; no novelty claim. No change to H1, acceptance criteria, baselines, holdout or implementation. No code execution.
