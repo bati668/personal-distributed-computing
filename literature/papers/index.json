@@ -2452,6 +2452,44 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-07",
       "independently_reproduced": false
+    },
+    {
+      "id": "P131",
+      "title": "Eyo: Device-Transparent Personal Storage",
+      "year": 2011,
+      "authors_as_recorded": "Jacob Strauss, Justin Mazzola Paluska, Chris Lesniewski-Laas, Bryan Ford, Robert Morris, Frans Kaashoek",
+      "note_path": "literature/papers/p131-eyo-2011.md",
+      "source_urls": [
+        "https://www.usenix.org/conference/usenixatc11/eyo-device-transparent-personal-storage",
+        "https://pdos.csail.mit.edu/papers/eyo-usenix-atc11.pdf",
+        "https://dblp.org/db/conf/usenix/usenix2011.html"
+      ],
+      "doi": null,
+      "doi_verification": "not_established_proceedings_metadata_no_doi_listed",
+      "evidence_path": "literature/evidence/2026-12-07-rq3-eyo-practi-custody.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-07",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P132",
+      "title": "PRACTI Replication",
+      "year": 2006,
+      "authors_as_recorded": "Nalini Belaramani, Mike Dahlin, Lei Gao, Amol Nayate, Arun Venkataramani, Praveen Yalagandula, Jiandan Zheng",
+      "note_path": "literature/papers/p132-practi-2006.md",
+      "source_urls": [
+        "https://www.usenix.org/conference/nsdi-06/practi-replication",
+        "https://www.usenix.org/legacy/events/nsdi06/tech/full_papers/belaramani/belaramani_html/index.html",
+        "https://dblp1.uni-trier.de/rec/conf/nsdi/BelaramaniDGNVYZ06.html"
+      ],
+      "doi": null,
+      "doi_verification": "no_doi_listed_in_proceedings_and_dblp",
+      "evidence_path": "literature/evidence/2026-12-07-rq3-eyo-practi-custody.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-07",
+      "independently_reproduced": false
     }
   ]
 }

@@ -1,0 +1,26 @@
+# RQ3 — Eyo and PRACTI: custody, dependencies and availability
+
+Date: 2026-12-07 JST. Milestone ID: 1 (open). Start: cd6c551e39de2d849745ff243dbd848f7d2389b3. Evidence class: targeted review of primary methods, not executed experiment, scientific comparator adoption or independent reproduction. Additional spending: JPY 0.
+
+Search strings: Eyo device transparent personal storage NSDI 2011 Eyo full paper evaluation replication metadata; PRACTI replication OSDI 2006 NSDI partial replication consistency full paper evaluation dependencies DOI; exact titles plus DOI, authors and DBLP. Venue verified against conference proceedings (Eyo is ATC 2011, PRACTI is NSDI 2006, correcting the initial search leads). Include distinct relevant conference works with accessible primary methods; exclude the Eyo thesis and alternate PDFs from this iteration's count. No exhaustive search denominator. Starting index checked for normalized titles, IDs and canonical source URLs; neither work registered. No DOI established for either work; DBLP's PRACTI record explicitly lists none. Eyo's individual DBLP record was inaccessible, but its conference listing corroborates its identity.
+
+## 1. Eyo — P131
+[ATC proceedings](https://www.usenix.org/conference/usenixatc11/eyo-device-transparent-personal-storage); [author PDF](https://pdos.csail.mit.edu/papers/eyo-usenix-atc11.pdf), sections 2.3, 3.4, 4, 5.4–5.5 and 6; PDF pages 8 and 11 visually inspected (one-based).
+
+Eyo distributes object metadata to every member and places content by prioritized predicates. Its custody protocol retains a copy until a successor accepts responsibility in a later causal generation; the stated preservation property explicitly excludes device disappearance, theft or breakage. Thus neither prioritized placement nor acknowledged custody transfer alone is a new PDC mechanism. The paper does not offer cross-object consistency guarantees.
+
+Section 5.4 uses 1,000 objects on three replicas, with one offline for four hours to four months and updates averaging one per minute with 2 KB unique metadata. Stored history grows during absence and can shrink after resynchronization; content-changing workloads may incur larger costs. Section 5.5/Table 4 reports 5–15 ms propagation of one small update between nearby already-synchronized devices, not full working-set preparation or recovery. Prototype uses Python, SQLite and local files. Current executable artifact, dependency license, and independent reproduction not established.
+
+## 2. PRACTI — P132
+[NSDI proceedings](https://www.usenix.org/conference/nsdi-06/practi-replication); [primary HTML](https://www.usenix.org/legacy/events/nsdi06/tech/full_papers/belaramani/belaramani_html/index.html), sections 3.3–3.4 and 4.2, Figures 9–10.
+
+PRACTI supports partial content/metadata replication and cross-object causal consistency with explicit invalidation information; missing required state can block precise reads. Weaker per-object reads can trade semantics for availability. Incremental checkpoints update interest sets and bound log storage. This is stronger prior art than per-file convergence alone.
+
+The authors' mobile-storage test models a palmtop with 100 MB storage and 100 KB dirty data, and laptop with 10 GB and 10 MB dirty data. Desktop-class nodes store only dirty data; bandwidth is throttled in software. In the hotel scenario with a 50 Kb/s WAN path, direct palmtop/laptop synchronization takes 1.7 s versus 66 s via the central server. These are reported synchronization times, not phone energy, application-task recovery or real borrowed-host-loss measurements. Java/BerkeleyDB prototype is described; present code availability and licensing not established.
+
+## 3. Provisional comparison and disconfirmation
+Prior art now covers both object custody handoff (Eyo) and cross-object consistency (PRACTI). The earlier working-set proposal must not claim either as novel. Evaluate a stronger competing explanation: ordinary dependency-aware placement, verified versions and durable custody receipts on the carried device can satisfy bounded task recovery without a new algorithm. A causal consistency guarantee does not by itself supply missing bytes, compatible runtime, credentials or authority to complete external actions.
+
+For discussion only, distinguish (a) graceful transfer with acknowledged replacement, (b) abrupt disappearance before receipt, (c) disappearance after receipt with all declared dependencies retained, and (d) same receipt but a missing dependency or incompatible runtime. A correct comparison should charge all preloading, custody and reconciliation costs, preserve missing-input outcomes rather than discard them, and compare identical required semantics. A weaker read or stale output is not equivalent to successful work unless permitted by the task specification. If existing policies deliver comparable correct recoverable work within equal budgets, the motivation for a novel PDC policy weakens. This is an untested comparison model, not a revised hypothesis, new threshold, approved baseline, proof or finding.
+
+Next source lead: PodBase (ATC 2011) and dependency-aware caching/prefetching; inspect loss resilience and whether the capacity-bounded task selection problem is already covered. No new approval requested.
