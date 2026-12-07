@@ -2603,6 +2603,24 @@
       "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
       "screened_on": "2026-12-07",
       "independently_reproduced": false
+    },
+    {
+      "id": "P139",
+      "title": "Scheduling Computational and Energy Harvesting Tasks in Deadline-Aware Intermittent Systems",
+      "year": 2020,
+      "authors_as_recorded": "Bashima Islam, Shahriar Nirjon",
+      "note_path": "literature/papers/p139-celebi-2020.md",
+      "source_urls": [
+        "https://conferences.computer.org/cpsiot/pdfs/RTAS2020-4uXAu5nqG7QNiz5wFYyfj6/549900a092/549900a092.pdf",
+        "https://doi.org/10.1109/RTAS48715.2020.00013"
+      ],
+      "doi": "10.1109/RTAS48715.2020.00013",
+      "doi_verification": "published_conference_pdf_doi_confirmed",
+      "evidence_path": "literature/evidence/2026-12-07-rq3-intermittent-deadline-scheduling.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-07",
+      "independently_reproduced": false
     }
   ]
 }
