@@ -2621,6 +2621,43 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-07",
       "independently_reproduced": false
+    },
+    {
+      "id": "P140",
+      "title": "Zygarde: Time-Sensitive On-Device Deep Inference and Adaptation on Intermittently-Powered Systems",
+      "year": 2020,
+      "authors_as_recorded": "Bashima Islam, Shahriar Nirjon",
+      "note_path": "literature/papers/p140-zygarde-2020.md",
+      "source_urls": [
+        "https://doi.org/10.1145/3411808",
+        "https://storage.googleapis.com/lacuna-pdfs-lunar-airport-385023/pdfs/f2/a3/f2a38fea53a7b504ed708ec9897d32d4235aad65ec194a57e1f93aacb03eea52.pdf"
+      ],
+      "doi": "10.1145/3411808",
+      "doi_verification": "published_article_pdf_doi_confirmed",
+      "evidence_path": "literature/evidence/2026-12-07-rq3-quality-and-unknown-transfer-capacity.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-07",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P141",
+      "title": "Packing a Knapsack of Unknown Capacity",
+      "year": 2017,
+      "authors_as_recorded": "Yann Disser, Max Klimm, Nicole Megow, Sebastian Stiller",
+      "note_path": "literature/papers/p141-unknown-capacity-knapsack-2017.md",
+      "source_urls": [
+        "https://doi.org/10.1137/16M1070049",
+        "https://www.uni-bremen.de/fileadmin/user_upload/fachbereiche/fb3/infcon/CSLog/Publications/nmegow/DisserKMS-SIDMA2017.pdf",
+        "https://doi.org/10.4230/LIPIcs.STACS.2014.276"
+      ],
+      "doi": "10.1137/16M1070049",
+      "doi_verification": "publisher_and_published_pdf_confirmed",
+      "evidence_path": "literature/evidence/2026-12-07-rq3-quality-and-unknown-transfer-capacity.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-07",
+      "independently_reproduced": false
     }
   ]
 }
