@@ -1,0 +1,5 @@
+# P150 — Live Migration of Virtual Machines (2005)
+
+Christopher Clark, Keir Fraser, Steven Hand, Jacob Gorm Hansen, Eric Jul, Christian Limpach, Ian Pratt, Andrew Warfield. NSDI 2005. [USENIX record](https://www.usenix.org/conference/nsdi-05/live-migration-virtual-machines), [published HTML](https://www.usenix.org/legacy/event/nsdi05/tech/full_papers/clark/clark_html/). Accessed 2026-12-08 JST. DOI not confirmed from the publisher.
+
+Sections 3, 6.1–6.5 and 7 inspected. Xen pre-copy keeps the source authoritative until the consistent destination image is confirmed and migration committed; the source must remain stable until commitment. Evaluation used two Dell servers, 2 GB RAM each, gigabit Ethernet and generally network-attached storage. SPECweb99 with 800 MB VM and 350 conformant connections: 71 s migration and 210 ms downtime. Quake 3 with 64 MB VM and six players: 60 ms downtime. A write-intensive synthetic workload caused 3.5 s downtime. This is not an abrupt-source-loss or smartphone experiment. Software version/license and modern build feasibility not verified. See [evidence](../evidence/2026-12-08-rq2-rq3-migration-output-commit.md).

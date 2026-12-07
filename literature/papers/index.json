@@ -2813,6 +2813,42 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-08",
       "independently_reproduced": false
+    },
+    {
+      "id": "P150",
+      "title": "Live Migration of Virtual Machines",
+      "year": 2005,
+      "authors_as_recorded": "Christopher Clark, Keir Fraser, Steven Hand, Jacob Gorm Hansen, Eric Jul, Christian Limpach, Ian Pratt, Andrew Warfield",
+      "doi": null,
+      "note_path": "literature/papers/p150-live-vm-migration-2005.md",
+      "source_urls": [
+        "https://www.usenix.org/conference/nsdi-05/live-migration-virtual-machines",
+        "https://www.usenix.org/legacy/event/nsdi05/tech/full_papers/clark/clark_html/"
+      ],
+      "doi_verification": "not_confirmed",
+      "evidence_path": "literature/evidence/2026-12-08-rq2-rq3-migration-output-commit.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-08",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P151",
+      "title": "Remus: High Availability via Asynchronous Virtual Machine Replication",
+      "year": 2008,
+      "authors_as_recorded": "Brendan Cully, Geoffrey Lefebvre, Dutch Meyer, Mike Feeley, Norm Hutchinson, Andrew Warfield",
+      "doi": null,
+      "note_path": "literature/papers/p151-remus-2008.md",
+      "source_urls": [
+        "https://www.usenix.org/conference/nsdi-08/remus-high-availability-asynchronous-virtual-machine-replication",
+        "https://static.usenix.org/event/nsdi08/tech/full_papers/cully/cully_html/"
+      ],
+      "doi_verification": "not_confirmed",
+      "evidence_path": "literature/evidence/2026-12-08-rq2-rq3-migration-output-commit.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-08",
+      "independently_reproduced": false
     }
   ]
 }

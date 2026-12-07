@@ -1,0 +1,9 @@
+# RQ2/RQ3 migration and output commitment — 2026-12-08 JST 01:32
+
+Milestone ID: 1 (open). Starting commit 58497c1abcd4612df7d938d6a0f2c085e9693803; base tree b176dbce07ec3801b17c6e5babea75b9f31da309. Read AGENTS, canonical loop, all six SSOTs, roles, access/promotion policies, H1–H3, full index, latest memory and dual-site gap, implementation status, foundation and sandbox records; inspected experiment and memory listings. No holdout access. Repository access and main head confirmed.
+
+Added P150 and P151, [source review](../literature/evidence/2026-12-08-rq2-rq3-migration-output-commit.md), [provisional gap](../literature/research_gaps/2026-12-08-rq3-acknowledgement-boundaries.md), and index entries. Starting count 149 distinct works, 121 distinct non-null DOI, 115 published relevant-section and 34 manuscript relevant-section records. Expected ending counts 151, 121, 117, 34. Publisher HTML inspected; DOI unconfirmed, not guessed. No code, experiment, reproduction, promotion, hypothesis or protected-root changes. Source selection and semantic comparison are routine researcher decisions. No major claim or publication.
+
+Local /mnt/data empty of checkout; git ls-remote failed DNS; bwrap not on PATH. Repository consistency checker not executed because checkout unavailable. run_checks.py not applicable (no code changes). No candidate execution or fresh isolation proof; previous host preflight failure and absent independent evaluator/private holdout remain unresolved. No paid API or compute provisioned; additional cost JPY 0. Output revision is the commit containing this record; verify branch and files after write.
+
+Next: inspect application-level durable output and cross-device recovery protocols, distinguishing loss before receipt, before local persistence, and ambiguous external effects. Milestone 1 closure and any formal progression or major direction/criteria change remain human decisions. No new approval requested.
