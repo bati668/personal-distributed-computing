@@ -2907,6 +2907,25 @@
       ],
       "screened_on": "2026-12-08",
       "independently_reproduced": false
+    },
+    {
+      "id": "P155",
+      "title": "Consistent Local-First Software: Enforcing Safety and Invariants for Local-First Applications",
+      "year": 2025,
+      "authors_as_recorded": "Mirko Köhler, George Zakhour, Pascal Weisenburger, Guido Salvaneschi",
+      "doi": "10.1109/TSE.2024.3477723",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p155-conloc-2025.md",
+      "evidence_path": "literature/evidence/2026-12-08-rq3-conloc-guardts.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1109/TSE.2024.3477723",
+        "https://alexandria.unisg.ch/entities/publication/7d84ff01-c6a0-4480-8f14-98a7af87c128",
+        "https://programming-group.com/assets/pdf/papers/2024_Consistent-Local-First-Software-Enforcing-Safety-and-Invariants-for-Local-First-Applications.pdf"
+      ],
+      "screened_on": "2026-12-08",
+      "independently_reproduced": false
     }
   ]
 }
