@@ -1,0 +1,3 @@
+# P152 — Rollback-recovery survey (2002)
+
+Elnozahy, Alvisi, Wang, Johnson. ACM Computing Surveys 34(3), 375–408. [Published PDF](https://www.cs.rice.edu/~dbj/pubs/csur-rollback.pdf). DOI [10.1145/568522.568525](https://doi.org/10.1145/568522.568525) from secondary metadata, not verified at publisher. Accessed 2026-12-08 JST. Sections 2.3 and 4 reviewed: causal state recovery before irreversible output and logging tradeoffs are prior art. Survey, no new empirical trial; stable storage, generally no partitions, piecewise determinism for log-based recovery. No PDC reproduction or adopted implementation. [Evidence](../evidence/2026-12-08-rq2-rq3-output-commit-rpc.md).

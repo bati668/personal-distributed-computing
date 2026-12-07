@@ -2849,6 +2849,45 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-08",
       "independently_reproduced": false
+    },
+    {
+      "id": "P152",
+      "title": "A Survey of Rollback-Recovery Protocols in Message-Passing Systems",
+      "year": 2002,
+      "authors_as_recorded": "E. N. Elnozahy, Lorenzo Alvisi, Yi-Min Wang, David B. Johnson",
+      "doi": "10.1145/568522.568525",
+      "note_path": "literature/papers/p152-rollback-recovery-survey-2002.md",
+      "source_urls": [
+        "https://www.cs.rice.edu/~dbj/pubs/csur-rollback.pdf",
+        "https://d3ccyth396mz21.cloudfront.net/publications/a-survey-of-rollback-recovery-protocols-in-message-passing-systems",
+        "https://www.virascience.com/en/archive/a-survey-of-rollback-recovery-protocols-in-message-passing-systems/"
+      ],
+      "doi_verification": "bibliographic_catalogue_metadata_not_publisher_verified",
+      "evidence_path": "literature/evidence/2026-12-08-rq2-rq3-output-commit-rpc.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-08",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P153",
+      "title": "Implementing Remote Procedure Calls",
+      "year": 1984,
+      "authors_as_recorded": "Andrew D. Birrell, Bruce Jay Nelson",
+      "doi": "10.1145/2080.357392",
+      "note_path": "literature/papers/p153-implementing-rpc-1984.md",
+      "source_urls": [
+        "https://birrell.org/andrew/papers/ImplementingRPC.pdf",
+        "https://www.cs.cmu.edu/afs/cs/academic/class/15712-f08/www/readings/birrell842.pdf",
+        "https://www.microsoft.com/en-us/research/publication/implementing-remote-procedure-calls/",
+        "https://www.scienceopen.com/document?vid=fb22b737-e08f-49e0-8e88-d5b0fa89c01e"
+      ],
+      "doi_verification": "bibliographic_catalogue_metadata_not_publisher_verified",
+      "evidence_path": "literature/evidence/2026-12-08-rq2-rq3-output-commit-rpc.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-08",
+      "independently_reproduced": false
     }
   ]
 }

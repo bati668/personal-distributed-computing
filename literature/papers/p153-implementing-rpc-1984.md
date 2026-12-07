@@ -1,0 +1,3 @@
+# P153 — Implementing Remote Procedure Calls (1984)
+
+Birrell and Nelson. ACM TOCS 2(1), 39–59. [Published PDF](https://birrell.org/andrew/papers/ImplementingRPC.pdf). DOI [10.1145/2080.357392](https://doi.org/10.1145/2080.357392) from secondary metadata, not verified at publisher. Accessed 2026-12-08 JST. Sections 3.1–3.2 and 4: failed RPC leaves invocation outcome ambiguous; caller-activity identity and sequence suppress packet duplicates. 12,000 calls per procedure on Cedar Dorados and 2.94 Mbps Ethernet without encryption. No cross-device external-effect durability guarantee. No PDC reproduction; code/license/build unverified. [Evidence](../evidence/2026-12-08-rq2-rq3-output-commit-rpc.md).
