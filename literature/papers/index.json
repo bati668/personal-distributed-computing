@@ -2490,6 +2490,43 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-07",
       "independently_reproduced": false
+    },
+    {
+      "id": "P133",
+      "title": "Autonomous Storage Management for Personal Devices with PodBase",
+      "year": 2011,
+      "authors_as_recorded": "Ansley Post, Juan Navarro, Petr Kuznetsov, Peter Druschel",
+      "note_path": "literature/papers/p133-podbase-2011.md",
+      "source_urls": [
+        "https://www.usenix.org/conference/usenixatc11/autonomous-storage-management-personal-devices-podbase",
+        "https://www.usenix.org/legacy/event/atc11/tech/final_files/Post.pdf",
+        "https://dblp.org/pid/d/PDruschel.html"
+      ],
+      "doi": null,
+      "doi_verification": "not_established_proceedings_metadata_no_doi_listed",
+      "evidence_path": "literature/evidence/2026-12-07-rq3-podbase-cca.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-07",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P134",
+      "title": "CCA: Cost-Capacity-Aware Caching for In-Memory Data Analytics Frameworks",
+      "year": 2021,
+      "authors_as_recorded": "Seongsoo Park, Minseop Jeong, Hwansoo Han",
+      "note_path": "literature/papers/p134-cca-2021.md",
+      "source_urls": [
+        "https://www.mdpi.com/1424-8220/21/7/2321",
+        "https://doi.org/10.3390/s21072321"
+      ],
+      "doi": "10.3390/s21072321",
+      "doi_verification": "publisher_full_text_metadata",
+      "evidence_path": "literature/evidence/2026-12-07-rq3-podbase-cca.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-07",
+      "independently_reproduced": false
     }
   ]
 }
