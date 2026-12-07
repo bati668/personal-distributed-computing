@@ -2678,6 +2678,46 @@
       ],
       "screened_on": "2026-12-07",
       "independently_reproduced": false
+    },
+    {
+      "id": "P143",
+      "title": "Architectural Considerations for a New Generation of Protocols",
+      "year": 1990,
+      "authors_as_recorded": "David D. Clark, David L. Tennenhouse",
+      "doi": "10.1145/99508.99553",
+      "doi_verification": "bibliographic_aggregation_metadata_and_published_text_identity",
+      "note_path": "literature/papers/p143-application-level-framing-1990.md",
+      "evidence_path": "literature/evidence/2026-12-07-rq3-alf-rapid.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/99508.99553",
+        "https://doi.org/10.1145/99517.99553",
+        "https://people.eecs.berkeley.edu/~adj/cs262/papers/CT90-alf.pdf",
+        "https://oamonitor.ireland.openaire.eu/rpo/rcsi/search/publication?pid=10.1145%2F99517.99553"
+      ],
+      "screened_on": "2026-12-07",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P144",
+      "title": "Replication Routing in DTNs: A Resource Allocation Approach",
+      "year": 2010,
+      "authors_as_recorded": "Aruna Balasubramanian, Brian Neil Levine, Arun Venkataramani",
+      "doi": "10.1109/TNET.2009.2036365",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p144-rapid-2010.md",
+      "evidence_path": "literature/evidence/2026-12-07-rq3-alf-rapid.md",
+      "evidence_entry": 2,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1109/TNET.2009.2036365",
+        "https://people.cs.umass.edu/~arun/papers/RAPID-ToN.pdf",
+        "https://researchconnect.suny.edu/en/publications/replication-routing-in-dtns-a-resource-allocation-approach/",
+        "https://doi.org/10.1145/1282427.1282422"
+      ],
+      "screened_on": "2026-12-07",
+      "independently_reproduced": false
     }
   ]
 }
