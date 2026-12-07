@@ -2527,6 +2527,44 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-07",
       "independently_reproduced": false
+    },
+    {
+      "id": "P135",
+      "title": "Note: On the set-union knapsack problem",
+      "year": 1994,
+      "authors_as_recorded": "Olivier Goldschmidt, David Nehme, Gang Yu",
+      "note_path": "literature/papers/p135-set-union-knapsack-1994.md",
+      "source_urls": [
+        "https://doi.org/10.1002/1520-6750%28199410%2941%3A6%3C833%3A%3AAID-NAV3220410611%3E3.0.CO%3B2-Q",
+        "https://iiif.library.cmu.edu/file/Cooper_box00024_fld00053_bdl0001_doc0001/Cooper_box00024_fld00053_bdl0001_doc0001.pdf"
+      ],
+      "doi": "10.1002/1520-6750(199410)41:6<833::AID-NAV3220410611>3.0.CO;2-Q",
+      "doi_verification": "publisher_metadata_and_archived_published_text",
+      "evidence_path": "literature/evidence/2026-12-07-rq3-set-union-knapsack.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-07",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P136",
+      "title": "Kernel based tabu search for the Set-Union Knapsack Problem",
+      "year": 2021,
+      "authors_as_recorded": "Zequn Wei, Jin-Kao Hao",
+      "note_path": "literature/papers/p136-sukp-kbts-2021.md",
+      "source_urls": [
+        "https://doi.org/10.1016/j.eswa.2020.113802",
+        "https://leria-info.univ-angers.fr/~jinkao.hao/papers/WeiHaoESWA2020.pdf",
+        "https://leria-info.univ-angers.fr/~jinkao.hao/SUKP_KBTS.html",
+        "https://dblp.org/rec/journals/eswa/WeiH21"
+      ],
+      "doi": "10.1016/j.eswa.2020.113802",
+      "doi_verification": "author_manuscript_and_artifact_page_published_metadata",
+      "evidence_path": "literature/evidence/2026-12-07-rq3-set-union-knapsack.md",
+      "evidence_entry": 2,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "screened_on": "2026-12-07",
+      "independently_reproduced": false
     }
   ]
 }
