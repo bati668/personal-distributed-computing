@@ -2565,6 +2565,44 @@
       "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
       "screened_on": "2026-12-07",
       "independently_reproduced": false
+    },
+    {
+      "id": "P137",
+      "title": "Checkpointing Strategies for Scheduling Computational Workflows",
+      "year": 2016,
+      "authors_as_recorded": "Guillaume Aupy, Anne Benoit, Henri Casanova, Yves Robert",
+      "note_path": "literature/papers/p137-workflow-checkpoint-strategies-2016.md",
+      "source_urls": [
+        "https://doi.org/10.15803/ijnc.6.1_2",
+        "https://www.jstage.jst.go.jp/article/ijnc/6/1/6_2/_pdf",
+        "https://github.com/Gaupy/linear-workflows"
+      ],
+      "doi": "10.15803/ijnc.6.1_2",
+      "doi_verification": "publisher_metadata_confirmed",
+      "evidence_path": "literature/evidence/2026-12-07-rq3-fail-stop-workflow-checkpoints.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-07",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P138",
+      "title": "A generic approach to scheduling and checkpointing workflows",
+      "year": 2019,
+      "authors_as_recorded": "Li Han, Valentin Le Fèvre, Louis-Claude Canon, Yves Robert, Frédéric Vivien",
+      "note_path": "literature/papers/p138-generic-workflow-checkpointing-2019.md",
+      "source_urls": [
+        "https://doi.org/10.1177/1094342019866891",
+        "https://icl.utk.edu/files/publications/icl-utk-1177.pdf",
+        "https://github.com/vlefevre/task-graph-simulation"
+      ],
+      "doi": "10.1177/1094342019866891",
+      "doi_verification": "publisher_and_institutional_metadata_confirmed",
+      "evidence_path": "literature/evidence/2026-12-07-rq3-fail-stop-workflow-checkpoints.md",
+      "evidence_entry": 2,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "screened_on": "2026-12-07",
+      "independently_reproduced": false
     }
   ]
 }
