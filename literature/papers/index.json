@@ -2415,6 +2415,43 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-06",
       "independently_reproduced": false
+    },
+    {
+      "id": "P129",
+      "title": "Cimbiosys: A Platform for Content-based Partial Replication",
+      "year": 2009,
+      "authors_as_recorded": "Venugopalan Ramasubramanian, Thomas L. Rodeheffer, Douglas B. Terry, Meg Walraed-Sullivan, Ted Wobber, Catherine C. Marshall, Amin Vahdat",
+      "note_path": "literature/papers/p129-cimbiosys-2009.md",
+      "source_urls": [
+        "https://www.usenix.org/conference/nsdi-09/cimbiosys-platform-content-based-partial-replication",
+        "https://www.usenix.org/legacy/event/nsdi09/tech/full_papers/ramasubramanian/ramasubramanian_html/index.html",
+        "https://www.microsoft.com/en-us/research/publication/cimbiosys-a-platform-for-content-based-partial-replication/"
+      ],
+      "doi": null,
+      "doi_verification": "not_established_proceedings_metadata_no_doi_listed",
+      "evidence_path": "literature/evidence/2026-12-07-rq3-selective-replication.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-07",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P130",
+      "title": "Perspective: Semantic Data Management for the Home",
+      "year": 2009,
+      "authors_as_recorded": "Brandon Salmon, Steven W. Schlosser, Lorrie Faith Cranor, Gregory R. Ganger",
+      "note_path": "literature/papers/p130-perspective-2009.md",
+      "source_urls": [
+        "https://www.usenix.org/conference/fast-09/perspective-semantic-data-management-home",
+        "https://www.usenix.org/legacy/event/fast09/tech/full_papers/salmon/salmon_html/index.html"
+      ],
+      "doi": null,
+      "doi_verification": "not_established_proceedings_metadata_no_doi_listed",
+      "evidence_path": "literature/evidence/2026-12-07-rq3-selective-replication.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-07",
+      "independently_reproduced": false
     }
   ]
 }
