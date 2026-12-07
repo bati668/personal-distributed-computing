@@ -2658,6 +2658,26 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-07",
       "independently_reproduced": false
+    },
+    {
+      "id": "P142",
+      "title": "Message Fragmentation in Opportunistic DTNs",
+      "year": 2008,
+      "authors_as_recorded": "Mikko Pitkänen, Ari Keränen, Jörg Ott",
+      "doi": "10.1109/WOWMOM.2008.4594892",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p142-dtn-fragmentation-2008.md",
+      "evidence_path": "literature/evidence/2026-12-07-rq3-opportunistic-fragmentation.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1109/WOWMOM.2008.4594892",
+        "https://www.netlab.tkk.fi/~jo/papers/2008-aoc-dtn-fragmentation.pdf",
+        "https://portal.fis.tum.de/en/publications/message-fragmentation-in-opportunistic-dtns/",
+        "https://aaltodoc.aalto.fi/bitstreams/da37b167-3b54-45c0-b9f4-275065729de2/download"
+      ],
+      "screened_on": "2026-12-07",
+      "independently_reproduced": false
     }
   ]
 }
