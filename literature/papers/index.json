@@ -2756,6 +2756,45 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-07",
       "independently_reproduced": false
+    },
+    {
+      "id": "P147",
+      "title": "Incremental Maximization via Continuization",
+      "year": 2023,
+      "authors_as_recorded": "Yann Disser, Max Klimm, Kevin Schewior, David Weckbecker",
+      "doi": "10.4230/LIPIcs.ICALP.2023.47",
+      "note_path": "literature/papers/p147-incremental-continuization-2023.md",
+      "source_urls": [
+        "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ICALP.2023.47",
+        "https://www2.mathematik.tu-darmstadt.de/~disser/pdfs/DisserKlimmSchewiorWeckbecker23.pdf",
+        "https://arxiv.org/abs/2305.01310"
+      ],
+      "doi_verification": "publisher_metadata_confirmed",
+      "evidence_path": "literature/evidence/2026-12-07-rq3-randomized-incremental-knapsack.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-07",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P148",
+      "title": "Fractionally Subadditive Maximization under an Incremental Knapsack Constraint with Applications to Incremental Flows",
+      "year": 2024,
+      "authors_as_recorded": "Yann Disser, Max Klimm, Annette Lutz, David Weckbecker",
+      "doi": "10.1137/23M1569265",
+      "note_path": "literature/papers/p148-fractionally-subadditive-incremental-knapsack-2024.md",
+      "source_urls": [
+        "https://epubs.siam.org/doi/10.1137/23M1569265",
+        "https://www2.mathematik.tu-darmstadt.de/~disser/pdfs/DisserKlimmLutzWeckbecker24.pdf",
+        "https://arxiv.org/abs/2106.14454",
+        "https://doi.org/10.1007/978-3-030-92702-8_13"
+      ],
+      "doi_verification": "publisher_metadata_confirmed",
+      "evidence_path": "literature/evidence/2026-12-07-rq3-randomized-incremental-knapsack.md",
+      "evidence_entry": 2,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "screened_on": "2026-12-07",
+      "independently_reproduced": false
     }
   ]
 }
