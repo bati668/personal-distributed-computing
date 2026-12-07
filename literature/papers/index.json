@@ -2795,6 +2795,24 @@
       "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
       "screened_on": "2026-12-07",
       "independently_reproduced": false
+    },
+    {
+      "id": "P149",
+      "title": "Incremental–decremental maximization",
+      "year": 2026,
+      "authors_as_recorded": "Yann Disser, Max Klimm, Annette Lutz, Lea Strubberg",
+      "doi": "10.1007/s00236-026-00546-x",
+      "note_path": "literature/papers/p149-incremental-decremental-maximization-2026.md",
+      "source_urls": [
+        "https://link.springer.com/article/10.1007/s00236-026-00546-x",
+        "https://www3.math.tu-berlin.de/disco/research/publications/"
+      ],
+      "doi_verification": "publisher_metadata_confirmed",
+      "evidence_path": "literature/evidence/2026-12-08-rq3-incremental-decremental.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-08",
+      "independently_reproduced": false
     }
   ]
 }

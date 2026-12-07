@@ -1,0 +1,15 @@
+# RQ3 source review — planned transition versus abrupt source loss
+
+Date: 2026-12-08 JST. Start: 076c2abf6a12b71bfba1cacc6117efc7ecfd792e. Milestone 1 remains open.
+
+Searches: "incremental maximization resource augmentation bicriteria incremental decremental maximization Disser Weckbecker 10.1007/s00236-026-00546-x"; "incremental maximization resource augmentation bicriteria knapsack incremental maximization capacity competitive ratio"; "incremental maximization resource augmentation bicriteria unknown capacity ordering competitive incremental optimization resource augmentation submodular". Inclusion: identifiable primary theoretical or systems work bearing on transfer order or retained utility, with inspectable relevant sections; deduplicate DOI/title and preliminary versions against all 148 indexed entries. Exclude repeated P145–P148 and institutional listing as additional works. Resource augmentation search returned mostly known works; no additional distinct relevant source verified in this bounded pass. This does not establish absence of such prior art.
+
+## 1. P149 — Incremental–decremental maximization
+
+[Journal version](https://link.springer.com/article/10.1007/s00236-026-00546-x), published 14 Aug 2026; [institutional bibliography](https://www3.math.tu-berlin.de/disco/research/publications/) identifies WAOA 2025 antecedent. Publisher HTML sections inspected (not PDF). Sections 1–2, Definition 1, Theorems 1 and 3, Corollary 2 and Section 5 discussion. DOI verified from publisher.
+
+Original model: equal-cardinality transformation stages, disjoint old/new allocation, separately additive utility contributions, permutation without reversals. The deterministic bound for monotone submodular g,h is about 2.582; the gross-substitutes bound is 2. Proposition 5 combines incremental solutions into a randomized expected-value guarantee. Definition 1 requires strictly positive generic submodularity ratio for Theorem 1. No datasets generated/analyzed according to the article. No implementation or experiment reproduced. No software license/build audit.
+
+PDC interpretation (not a result of the source): an intentionally migrated task may still need to remain recoverable on the original host until the destination acknowledges durable receipt. Abrupt source loss removes the entire source utility regardless of the chosen prefix. Adding independent old/new utilities is also not appropriate when the same task is duplicated or requires cross-site dependencies. The earlier PDC illustrative complementary function has generic submodularity ratio zero: a missing prerequisite may have zero marginal contribution before another prerequisite arrives, but positive afterward. Thus the theorem's hypotheses cannot simply be assumed. See [provisional gap](../research_gaps/2026-12-08-rq3-dual-site-utility.md).
+
+Next: inspect prior work on make-before-break migration and durable receipt/commit, and resource-augmented prefix policies. No novelty, general impossibility, or scientific validation asserted.
