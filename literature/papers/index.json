@@ -2718,6 +2718,44 @@
       ],
       "screened_on": "2026-12-07",
       "independently_reproduced": false
+    },
+    {
+      "id": "P145",
+      "title": "General bounds for incremental maximization",
+      "year": 2022,
+      "authors_as_recorded": "Aaron Bernstein, Yann Disser, Martin Groß, Sandra Himburg",
+      "doi": "10.1007/s10107-020-01576-0",
+      "note_path": "literature/papers/p145-general-incremental-maximization-2022.md",
+      "source_urls": [
+        "https://link.springer.com/article/10.1007/s10107-020-01576-0",
+        "https://doi.org/10.1007/s10107-020-01576-0",
+        "https://doi.org/10.4230/LIPIcs.ICALP.2017.43"
+      ],
+      "doi_verification": "publisher_metadata_confirmed",
+      "evidence_path": "literature/evidence/2026-12-07-rq3-incremental-maximization.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-07",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P146",
+      "title": "Incremental Maximization for a Broad Class of Objectives",
+      "year": 2025,
+      "authors_as_recorded": "Yann Disser, David Weckbecker",
+      "doi": "10.4230/LIPIcs.ESA.2025.92",
+      "note_path": "literature/papers/p146-broad-incremental-maximization-2025.md",
+      "source_urls": [
+        "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESA.2025.92",
+        "https://drops.dagstuhl.de/storage/00lipics/lipics-vol351-esa2025/html/LIPIcs.ESA.2025.92/LIPIcs.ESA.2025.92.html",
+        "https://doi.org/10.4230/LIPIcs.ESA.2025.92"
+      ],
+      "doi_verification": "publisher_metadata_confirmed",
+      "evidence_path": "literature/evidence/2026-12-07-rq3-incremental-maximization.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-07",
+      "independently_reproduced": false
     }
   ]
 }
