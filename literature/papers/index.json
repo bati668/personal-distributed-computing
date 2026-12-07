@@ -2888,6 +2888,25 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-08",
       "independently_reproduced": false
+    },
+    {
+      "id": "P154",
+      "title": "To the Best of Knowledge and Belief: On Eventually Consistent Access Control",
+      "year": 2025,
+      "authors_as_recorded": "Florian Jacob, Hannes Hartenstein",
+      "doi": "10.1145/3714393.3726520",
+      "doi_verification": "published_full_text",
+      "note_path": "literature/papers/p154-eventually-consistent-access-control-2025.md",
+      "evidence_path": "literature/evidence/2026-12-08-rq3-ecac-local-first.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/3714393.3726520",
+        "https://publikationen.bibliothek.kit.edu/1000182337",
+        "https://publikationen.bibliothek.kit.edu/1000182337/161057123"
+      ],
+      "screened_on": "2026-12-08",
+      "independently_reproduced": false
     }
   ]
 }
