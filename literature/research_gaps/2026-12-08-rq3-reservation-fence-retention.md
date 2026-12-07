@@ -1,0 +1,14 @@
+# Provisional RQ3 comparison — three independent lifecycle boundaries
+
+2026-12-08 JST. Extends [callback custody](2026-12-08-rq3-callback-custody.md), [prior fencing review](../evidence/2026-12-05-fencing-receiver-boundary.md) and [today's source revisit](../evidence/2026-12-08-rq3-offline-reservation-and-fencing.md). This is an illustrative comparison, not a new protocol, approved workload or experimental result.
+
+For a cooperating authority and a borrowed worker handing off to a carried phone, distinguish: (1) validity of a preallocated right, (2) whether a writer's generation is accepted at the resource, (3) whether the old operation's durable result remains queryable. Also preserve the operation identifier and local work separately. Assume authenticated identities, not arbitrary Byzantine workers. For illustration use a document revision with an external conditional write.
+
+Cases to compare in a later public workload:
+- A phone holds a valid reservation and complete inputs, but has no WAN. A conditional local guarantee is not an authoritative commit. Mobisnap already covers conditional execution.
+- A prior worker's queued request reaches the authority after a new generation is installed there. A resource enforcing monotonic generation checks can reject the stale request. If only a local lease expired or a newer generation is issued but not known at the resource, rejection cannot be assumed.
+- A prior operation actually commits, its reply is lost, and the result record expires. A stale-write fence can reject further writes but does not reconstruct that outcome. Keep the outcome unknown absent a separate authoritative history or evidence.
+- A reservation expires before a previously guaranteed local operation arrives. Its local data may remain recoverable but the original result guarantee no longer follows. Reconciliation or reauthorization may be required.
+- Even if result retention is long, the new worker needs appropriate authorization and stable operation identity to retrieve it; possession of local data does not prove either.
+
+Candidate comparison families, not adopted baselines: server-side reservations with semantic replay (Mobisnap), recipient-enforced generation checks (Chubby family), durable operation identity and result retention (RIFL family), combinations with phone-held intent. Compare the same semantics and disclosed availability, preparation, trust and expiry assumptions. Observations: local recoverable work, conditional versus authoritative outcomes, stale writes rejected, unresolved outcomes, blocked competing work, resource reservation utilization, retention bytes and recovery costs. Do not collapse these into one success score. Existing systems cover the component mechanisms; any PDC-specific benefit must exceed appropriate compositions under equivalent conditions. No proof, implementation, measurement or novelty claim. No criteria or hypotheses changed.
