@@ -1,0 +1,9 @@
+# RQ3 — Causal stability and churn — 2026-12-08 JST 08:31
+
+Milestone ID: 1 (open). Starting revision 56c77b2505f42c2c51ae8c9d39cfb1654590909e; base tree 1e32de552f0fc13678ec104ec1493ceb635efa4a. Verified main access, governing SSOTs, AGENTS, loop, access/role/promotion policies, proposed H1–H3, recent memory, literature index, implementation status, experiment directory and foundation/sandbox execution records. No holdout contents accessed.
+
+Added P156/P157 after DOI/title deduplication; both are published proceedings works with accepted manuscript relevant sections inspected. P156 page image available; P157 screenshot attempts failed. DOI landing retrieval failed, institutional metadata and manuscript covers agree. New distinct screened works: 2; planned index total 157, DOI 127, published relevant-section 120, author manuscript relevant-section 37. See [evidence](../literature/evidence/2026-12-08-rq3-causal-stability-churn.md) and [gap](../literature/research_gaps/2026-12-08-rq3-replica-retirement.md). Choice of literature and provisional comparisons are researcher decisions; no direction, baseline or acceptance changes.
+
+No scientific experiment, formal proof, code change, promotion, or independent reproduction. Local git ls-remote failed DNS; no checkout present and bwrap not on PATH. check_repository.py not executed; run_checks.py not applicable. No new sandbox preflight or candidate execution. Historical evidence indicates evaluator credentials and private holdout not provisioned. Additional spending JPY 0; no paid APIs or cloud provisioning. Output revision is the commit containing this entry, to be verified after write.
+
+Next: examine explicit replica retirement/rejoin and state/delta CRDT compaction literature, distinguishing forgotten members from durable pending work. Human decisions: Milestone 1 closure, formal progression, confirmatory protocol, independent evaluator provisioning.

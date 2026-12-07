@@ -2926,6 +2926,44 @@
       ],
       "screened_on": "2026-12-08",
       "independently_reproduced": false
+    },
+    {
+      "id": "P156",
+      "title": "Memory Efficient CRDTs in Dynamic Environments",
+      "year": 2019,
+      "authors_as_recorded": "Jim Bauwens, Elisa Gonzalez Boix",
+      "doi": "10.1145/3358504.3361231",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p156-memory-efficient-crdts-dynamic-2019.md",
+      "evidence_path": "literature/evidence/2026-12-08-rq3-causal-stability-churn.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1145/3358504.3361231",
+        "https://researchportal.vub.be/en/publications/memory-efficient-crdts-in-dynamic-environments/",
+        "https://cris.vub.be/ws/portalfiles/portal/75725375/official_paper_final.pdf"
+      ],
+      "screened_on": "2026-12-08",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P157",
+      "title": "From Causality to Stability: Understanding and Reducing Meta-Data in CRDTs",
+      "year": 2020,
+      "authors_as_recorded": "Jim Bauwens, Elisa Gonzalez Boix",
+      "doi": "10.1145/3426182.3426183",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p157-causality-to-stability-crdts-2020.md",
+      "evidence_path": "literature/evidence/2026-12-08-rq3-causal-stability-churn.md",
+      "evidence_entry": 2,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1145/3426182.3426183",
+        "https://researchportal.vub.be/en/publications/from-causality-to-stability-understanding-and-reducing-meta-data-/",
+        "https://cris.vub.be/ws/portalfiles/portal/75725237/mplr20_from_causality_to_stability_jimbauwens.pdf"
+      ],
+      "screened_on": "2026-12-08",
+      "independently_reproduced": false
     }
   ]
 }
