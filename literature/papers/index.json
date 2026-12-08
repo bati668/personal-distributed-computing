@@ -2964,6 +2964,44 @@
       ],
       "screened_on": "2026-12-08",
       "independently_reproduced": false
+    },
+    {
+      "id": "P158",
+      "title": "Delta state replicated data types",
+      "year": 2018,
+      "authors_as_recorded": "Paulo Sérgio Almeida, Ali Shoker, Carlos Baquero",
+      "doi": "10.1016/j.jpdc.2017.08.003",
+      "note_path": "literature/papers/p158-delta-state-crdts-2018.md",
+      "source_urls": [
+        "https://doi.org/10.1016/j.jpdc.2017.08.003",
+        "https://repositorio.inesctec.pt/items/8334cb3f-6ae8-4baa-b119-dc5b28945e7c",
+        "https://members.loria.fr/CIgnat/files/replication/Delta-CRDT.pdf"
+      ],
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "evidence_path": "literature/evidence/2026-12-08-rq3-delta-state-rejoin.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-08",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P159",
+      "title": "Efficient Synchronization of State-based CRDTs",
+      "year": 2019,
+      "authors_as_recorded": "Vitor Enes, Paulo Sérgio Almeida, Carlos Baquero, João Leitão",
+      "doi": "10.1109/ICDE.2019.00022",
+      "note_path": "literature/papers/p159-efficient-state-crdt-sync-2019.md",
+      "source_urls": [
+        "https://doi.org/10.1109/ICDE.2019.00022",
+        "https://repositorio.inesctec.pt/handle/123456789/10538",
+        "https://vitorenes.org/publication/enes-efficient-synchronization/enes-efficient-synchronization.pdf"
+      ],
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "evidence_path": "literature/evidence/2026-12-08-rq3-delta-state-rejoin.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-08",
+      "independently_reproduced": false
     }
   ]
 }
