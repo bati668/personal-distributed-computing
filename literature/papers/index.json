@@ -3041,6 +3041,25 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-08",
       "independently_reproduced": false
+    },
+    {
+      "id": "P162",
+      "title": "Chain Replication for Supporting High Throughput and Availability",
+      "year": 2004,
+      "authors_as_recorded": "Robbert van Renesse, Fred B. Schneider",
+      "doi": null,
+      "doi_verification": "not_found_usenix_proceedings_and_dblp",
+      "note_path": "literature/papers/p162-chain-replication-2004.md",
+      "source_urls": [
+        "https://www.usenix.org/conference/osdi-04/chain-replication-supporting-high-throughput-and-availability",
+        "https://www.usenix.org/legacy/events/osdi04/tech/full_papers/renesse/renesse_html/",
+        "https://dblp.org/rec/conf/osdi/RenesseS04.html"
+      ],
+      "evidence_path": "literature/evidence/2026-12-08-rq3-replication-acknowledgment.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-08",
+      "independently_reproduced": false
     }
   ]
 }
