@@ -3060,6 +3060,43 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-08",
       "independently_reproduced": false
+    },
+    {
+      "id": "P163",
+      "title": "Recovering Shared Objects Without Stable Storage",
+      "year": 2017,
+      "authors_as_recorded": "Ellis Michael, Dan R. K. Ports, Naveen Kr. Sharma, Adriana Szekeres",
+      "doi": "10.4230/LIPIcs.DISC.2017.36",
+      "doi_verification": "publisher_metadata_and_full_text_confirmed",
+      "note_path": "literature/papers/p163-diskless-crash-recovery-2017.md",
+      "source_urls": [
+        "https://doi.org/10.4230/LIPIcs.DISC.2017.36",
+        "https://drops.dagstuhl.de/storage/00lipics/lipics-vol091-disc2017/LIPIcs.DISC.2017.36/LIPIcs.DISC.2017.36.pdf"
+      ],
+      "evidence_path": "literature/evidence/2026-12-08-rq3-diskless-recovery.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-08",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P164",
+      "title": "RADON: Repairable Atomic Data Object in Networks",
+      "year": 2016,
+      "authors_as_recorded": "Kishori M. Konwar, N. Prakash, Nancy A. Lynch, Muriel Médard",
+      "doi": "10.4230/LIPIcs.OPODIS.2016.28",
+      "doi_verification": "publisher_full_text_and_institutional_metadata_confirmed",
+      "note_path": "literature/papers/p164-radon-2016.md",
+      "source_urls": [
+        "https://doi.org/10.4230/LIPIcs.OPODIS.2016.28",
+        "https://drops.dagstuhl.de/storage/00lipics/lipics-vol070-opodis2016/LIPIcs.OPODIS.2016.28/LIPIcs.OPODIS.2016.28.pdf",
+        "https://dspace.mit.edu/entities/publication/f895df3f-359d-4103-a437-cfebc4fa75d9"
+      ],
+      "evidence_path": "literature/evidence/2026-12-08-rq3-diskless-recovery.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-08",
+      "independently_reproduced": false
     }
   ]
 }
