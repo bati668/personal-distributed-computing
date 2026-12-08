@@ -1,0 +1,5 @@
+# P161 — Flexible Update Propagation for Weakly Consistent Replication
+
+Petersen et al., SOSP 1997, pp. 288–301. DOI: [10.1145/268998.266711](https://doi.org/10.1145/268998.266711). Distinct from P015 (Bayou conflict handling, 1995); alternate proceedings/journal DOI variants ending in .266711 must not be counted separately. DOI corroborated by Duke course bibliography, not directly resolved at publisher. Publication-format PDF hosted by UT Austin inspected, including page images. See [evidence](../evidence/2026-12-08-rq3-bayou-dynamic-membership.md).
+
+RQ3: planned replica retirement and identifier metadata overhead are established prior art. A retiring server stops taking writes and propagates its log to another server before leaving; the protocol's membership inference uses ordered creation and retirement records. Section 6.3 contrasts shallow and chained creation patterns. Sudden loss before handoff and hostile or unauthorized reactivation are not established as solved by these measurements. No PDC reproduction; source code/license/modern build feasibility not inspected.

@@ -3022,6 +3022,25 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-08",
       "independently_reproduced": false
+    },
+    {
+      "id": "P161",
+      "title": "Flexible Update Propagation for Weakly Consistent Replication",
+      "year": 1997,
+      "authors_as_recorded": "Karin Petersen, Mike J. Spreitzer, Douglas B. Terry, Marvin M. Theimer, Alan J. Demers",
+      "doi": "10.1145/268998.266711",
+      "doi_verification": "institutional_bibliography_confirmed_publisher_resolution_unavailable",
+      "note_path": "literature/papers/p161-bayou-update-propagation-1997.md",
+      "source_urls": [
+        "https://www.cs.utexas.edu/~dahlin/Classes/GradOS/papers/p288-petersen.pdf",
+        "https://users.cs.duke.edu/~chase/cps212/papers_bib.html",
+        "https://doi.org/10.1145/268998.266711"
+      ],
+      "evidence_path": "literature/evidence/2026-12-08-rq3-bayou-dynamic-membership.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-08",
+      "independently_reproduced": false
     }
   ]
 }
