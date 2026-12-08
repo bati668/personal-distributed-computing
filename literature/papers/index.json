@@ -3139,6 +3139,25 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-08",
       "independently_reproduced": false
+    },
+    {
+      "id": "P167",
+      "title": "The Personal Server: Changing the Way We Think about Ubiquitous Computing",
+      "year": 2002,
+      "authors_as_recorded": "Roy Want, Trevor Pering, Gunner Danneels, Muthu Kumar, Murali Sundar, John Light",
+      "doi": "10.1007/3-540-45809-3_15",
+      "doi_verification": "publisher_metadata_confirmed",
+      "note_path": "literature/papers/p167-personal-server-2002.md",
+      "source_urls": [
+        "https://doi.org/10.1007/3-540-45809-3_15",
+        "https://www.roywant.com/cv/papers/pubs/2002-09%20%28Ubicomp02%29%20Personal%20Servers.pdf",
+        "https://dblp.uni-trier.de/rec/conf/huc/WantPDKSL02.html"
+      ],
+      "evidence_path": "literature/evidence/2026-12-08-rq3-personal-server-synthesis.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "screened_on": "2026-12-08",
+      "independently_reproduced": false
     }
   ]
 }
