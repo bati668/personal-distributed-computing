@@ -3119,6 +3119,26 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-08",
       "independently_reproduced": false
+    },
+    {
+      "id": "P166",
+      "title": "The Case for Reconfiguration without Consensus: Comparing Algorithms for Atomic Storage",
+      "year": 2016,
+      "authors_as_recorded": "Leander Jehl, Hein Meling",
+      "doi": "10.4230/LIPIcs.OPODIS.2016.31",
+      "doi_verification": "publisher_metadata_and_full_text_confirmed",
+      "note_path": "literature/papers/p166-reconfiguration-comparison-2016.md",
+      "source_urls": [
+        "https://doi.org/10.4230/LIPIcs.OPODIS.2016.31",
+        "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2016.31",
+        "https://drops.dagstuhl.de/storage/00lipics/lipics-vol070-opodis2016/LIPIcs.OPODIS.2016.31/LIPIcs.OPODIS.2016.31.pdf",
+        "https://github.com/relab/smartmerge/tree/original"
+      ],
+      "evidence_path": "literature/evidence/2026-12-08-rq3-reconfiguration-performance.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-08",
+      "independently_reproduced": false
     }
   ]
 }
