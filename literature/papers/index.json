@@ -3097,6 +3097,28 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-08",
       "independently_reproduced": false
+    },
+    {
+      "id": "P165",
+      "title": "Dynamic Atomic Storage Without Consensus",
+      "year": 2009,
+      "authors_as_recorded": "Marcos K. Aguilera, Idit Keidar, Dahlia Malkhi, Alexander Shraer",
+      "doi": "10.1145/1582716.1582726",
+      "doi_verification": "dblp_and_author_institution_publication_metadata_confirmed",
+      "note_path": "literature/papers/p165-dynastore-2009.md",
+      "source_urls": [
+        "https://doi.org/10.1145/1582716.1582726",
+        "https://csaws.cs.technion.ac.il/~shralex/DynaStore-PODC09.pdf",
+        "https://www.microsoft.com/en-us/research/publication/dynamic-atomic-storage-without-consensus/",
+        "https://dblp.org/rec/conf/podc/AguileraKMS09.html",
+        "https://people.csail.mit.edu/idish/publications.html",
+        "https://doi.org/10.1145/1944345.1944348"
+      ],
+      "evidence_path": "literature/evidence/2026-12-08-rq3-dynastore-reconfiguration.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-08",
+      "independently_reproduced": false
     }
   ]
 }
