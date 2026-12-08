@@ -12,7 +12,7 @@ Previously screened roots: pycrdt-websocket 0.16.6, pycrdt-store 0.1.5, sqlite-a
 - [h2 4.4.1 manifest](https://github.com/python-hyper/h2/blob/v4.4.1/pyproject.toml), blob 9ea90beeb0d4b4ba61c50b988186e3eb3a46af43: MIT; Python >=3.10; hyperframe >=6.1,<7 and hpack >=4.2,<5. Candidate releases [hyperframe 6.1.0](https://pypi.org/project/hyperframe/6.1.0/) and [hpack 4.2.0](https://pypi.org/project/hpack/4.2.0/) both MIT.
 - [wsproto 1.3.2 manifest](https://github.com/python-hyper/wsproto/blob/1.3.2/pyproject.toml), blob fa55bc567f97a3fe682a7ee73ecbb713ebe44e61: MIT, Python >=3.10; h11 >=0.16.0,<1. Candidate [h11 0.16.0](https://pypi.org/project/h11/0.16.0/) MIT and [priority 2.0.0](https://pypi.org/project/priority/2.0.0/) MIT (registry lists Python >=3.6.1, not proof of runtime support on 3.13).
 
-The reviewed declared ranges admit these choices, giving 13 named Python distributions including four roots; this is a provisional graph, not a verified closure. Leaf metadata/markers, exact wheel METADATA, all hashes and licenses, JS/browser dependencies and actual interoperability are not fully verified. No resolver or package executed. No latest-version or safety claim.
+The reviewed declared ranges admit these choices, giving 14 named Python distributions including four roots; this is a provisional graph, not a verified closure. Leaf metadata/markers, exact wheel METADATA, all hashes and licenses, JS/browser dependencies and actual interoperability are not fully verified. No resolver or package executed. No latest-version or safety claim.
 
 ## Advisory screening
 | Advisory | Affected | Patched | Candidate |
@@ -31,3 +31,5 @@ These ranges exclude the named candidate versions for the six specific advisorie
 
 ## Interpretation and next step
 Separate network/library failure from the intended injected outage. Record exact transport versions, process termination cause, and expected document on recovery; dependency-induced failures are preserved and not counted as intended outage evidence. Before candidate execution require real sandbox preflight and a reviewed pinned artifact inventory; no remote provisioning. Full native and browser closure and independent environment remain open. A loopback-only local fixture can reduce exposure but cannot substitute for isolation or security screening. No scientific baseline or licensing adoption, no new paper, no H1-H3 change, no experiment.
+
+Correction (same iteration, after initial commit): the provisional count is 14 (four roots plus ten other named distributions), not 13. No change to version choices or evidence status.
