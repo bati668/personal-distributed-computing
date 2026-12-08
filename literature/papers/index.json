@@ -3002,6 +3002,26 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-08",
       "independently_reproduced": false
+    },
+    {
+      "id": "P160",
+      "title": "Wait-Free Replicated Data Types and Fair Reconciliation",
+      "year": 2026,
+      "authors_as_recorded": "Petr Kuznetsov, Maxence Perion, Sara Tucci-Piergiovanni",
+      "doi": "10.4230/LIPIcs.DISC.2026.32",
+      "doi_verification": "publisher_metadata_confirmed",
+      "note_path": "literature/papers/p160-wait-free-fair-reconciliation-2026.md",
+      "source_urls": [
+        "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2026.32",
+        "https://drops.dagstuhl.de/storage/00lipics/lipics-vol397-disc2026/LIPIcs.DISC.2026.32/LIPIcs.DISC.2026.32.pdf",
+        "https://doi.org/10.4230/LIPIcs.DISC.2026.32",
+        "https://arxiv.org/abs/2508.18193"
+      ],
+      "evidence_path": "literature/evidence/2026-12-08-rq3-elastic-replication-fairness.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-08",
+      "independently_reproduced": false
     }
   ]
 }
