@@ -3196,6 +3196,25 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-09",
       "independently_reproduced": false
+    },
+    {
+      "id": "P170",
+      "title": "Quantifying total lifetimes of consumer products: Stochastic modelling accounting for second-hand use and establishing an open-collaborative database",
+      "year": 2023,
+      "authors_as_recorded": "Levon Amatuni, Tales Yamamoto, Cornelis Peter Baldé, Christian Clemm, José M. Mogollón",
+      "doi": "10.1016/j.resconrec.2023.107103",
+      "doi_verification": "institutional_publication_metadata_and_published_text_confirmed",
+      "note_path": "literature/papers/p170-quantifying-total-lifetimes-2023.md",
+      "source_urls": [
+        "https://doi.org/10.1016/j.resconrec.2023.107103",
+        "https://scholarlypublications.universiteitleiden.nl/access/item%3A3714596/view",
+        "https://research.tudelft.nl/en/publications/quantifying-total-lifetimes-of-consumer-products-stochastic-model/"
+      ],
+      "evidence_path": "literature/evidence/2026-12-09-pc-replacement-risk-set.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-09",
+      "independently_reproduced": false
     }
   ]
 }
