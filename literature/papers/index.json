@@ -3253,6 +3253,44 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-09",
       "independently_reproduced": false
+    },
+    {
+      "id": "P173",
+      "title": "Leases: An Efficient Fault-Tolerant Mechanism for Distributed File Cache Consistency",
+      "year": 1989,
+      "authors_as_recorded": "Cary G. Gray, David R. Cheriton",
+      "doi": "10.1145/74850.74870",
+      "doi_verification": "dblp_proceedings_metadata_confirmed_alternate_serial_doi_same_work",
+      "note_path": "literature/papers/p173-gray-cheriton-leases-1989.md",
+      "source_urls": [
+        "https://doi.org/10.1145/74850.74870",
+        "https://dblp.org/rec/conf/sosp/GrayC89.html",
+        "https://web.stanford.edu/class/archive/cs/cs240/cs240.1076/readings/89-leases.pdf"
+      ],
+      "evidence_path": "literature/evidence/2026-12-09-lease-clock-session-boundaries.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-09",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P174",
+      "title": "ZooKeeper: Wait-free Coordination for Internet-scale Systems",
+      "year": 2010,
+      "authors_as_recorded": "Patrick Hunt, Mahadev Konar, Flavio P. Junqueira, Benjamin Reed",
+      "doi": null,
+      "doi_verification": "not_found_in_usenix_and_dblp_metadata",
+      "note_path": "literature/papers/p174-zookeeper-2010.md",
+      "source_urls": [
+        "https://www.usenix.org/conference/usenix-atc-10/zookeeper-wait-free-coordination-internet-scale-systems",
+        "https://www.usenix.org/legacy/event/atc10/tech/full_papers/Hunt.pdf",
+        "https://dblp.org/rec/conf/usenix/HuntKJR10.html"
+      ],
+      "evidence_path": "literature/evidence/2026-12-09-lease-clock-session-boundaries.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-09",
+      "independently_reproduced": false
     }
   ]
 }
