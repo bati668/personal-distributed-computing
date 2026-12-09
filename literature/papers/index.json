@@ -3311,6 +3311,25 @@
       ],
       "screened_on": "2026-12-09",
       "independently_reproduced": false
+    },
+    {
+      "id": "P176",
+      "title": "Post-Copy Live Migration of Virtual Machines",
+      "year": 2009,
+      "authors_as_recorded": "Michael R. Hines, Umesh Deshpande, Kartik Gopalan",
+      "doi": "10.1145/1618525.1618528",
+      "doi_verification": "dblp_and_secondary_metadata_confirmed_publisher_access_failed",
+      "note_path": "literature/papers/p176-post-copy-live-migration-2009.md",
+      "evidence_path": "literature/evidence/2026-12-10-rq2-migration-continuation-endpoints.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1145/1618525.1618528",
+        "https://dblp.org/rec/journals/sigops/HinesDG09",
+        "https://kartikgopalan.github.io/publications/hines09postcopy_osr.pdf"
+      ],
+      "screened_on": "2026-12-10",
+      "independently_reproduced": false
     }
   ]
 }
