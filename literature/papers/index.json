@@ -3291,6 +3291,26 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-09",
       "independently_reproduced": false
+    },
+    {
+      "id": "P175",
+      "title": "Sagas",
+      "year": 1987,
+      "authors_as_recorded": "Hector Garcia-Molina, Kenneth Salem",
+      "doi": "10.1145/38713.38742",
+      "doi_verification": "publisher_and_dblp_metadata_confirmed_alternate_serial_doi_same_work",
+      "note_path": "literature/papers/p175-sagas-1987.md",
+      "evidence_path": "literature/evidence/2026-12-09-multi-service-compensation-boundaries.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/38713.38742",
+        "https://doi.org/10.1145/38714.38742",
+        "https://sigmodrecord.org/publications/sigmodRecord/8712/pdfs/38714.38742.pdf",
+        "https://dblp.org/rec/conf/sigmod/Garcia-MolinaS87.html"
+      ],
+      "screened_on": "2026-12-09",
+      "independently_reproduced": false
     }
   ]
 }
