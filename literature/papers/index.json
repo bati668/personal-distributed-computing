@@ -3234,6 +3234,25 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-09",
       "independently_reproduced": false
+    },
+    {
+      "id": "P172",
+      "title": "A Nitpicker's guide to a minimal-complexity secure GUI",
+      "year": 2005,
+      "authors_as_recorded": "Norman Feske, Christian Helmuth",
+      "doi": "10.1109/CSAC.2005.7",
+      "doi_verification": "publisher_metadata_and_conference_full_text_confirmed",
+      "note_path": "literature/papers/p172-nitpicker-2005.md",
+      "source_urls": [
+        "https://doi.org/10.1109/CSAC.2005.7",
+        "https://www.acsac.org/2005/papers/54.pdf",
+        "https://www.acsac.org/2005/abstracts/54.html"
+      ],
+      "evidence_path": "literature/evidence/2026-12-09-trusted-display-action-binding.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-09",
+      "independently_reproduced": false
     }
   ]
 }
