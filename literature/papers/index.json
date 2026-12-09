@@ -3215,6 +3215,25 @@
       "evidence_depth": "full_text_relevant_sections",
       "screened_on": "2026-12-09",
       "independently_reproduced": false
+    },
+    {
+      "id": "P171",
+      "title": "Bump in the Ether: A Framework for Securing Sensitive User Input",
+      "year": 2006,
+      "authors_as_recorded": "Jonathan M. McCune, Adrian Perrig, Michael K. Reiter",
+      "doi": null,
+      "doi_verification": "not_found_in_inspected_usenix_and_institutional_metadata",
+      "note_path": "literature/papers/p171-bite-2006.md",
+      "source_urls": [
+        "https://www.usenix.org/legacy/event/usenix06/tech/full_papers/mccune/mccune_html/index.html",
+        "https://www.usenix.org/legacy/events/usenix06/tech/mccune.html",
+        "https://scholars.duke.edu/publication/1631554"
+      ],
+      "evidence_path": "literature/evidence/2026-12-09-trusted-mobile-io-lifecycle.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-09",
+      "independently_reproduced": false
     }
   ]
 }
