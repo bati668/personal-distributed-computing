@@ -3158,6 +3158,44 @@
       "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
       "screened_on": "2026-12-08",
       "independently_reproduced": false
+    },
+    {
+      "id": "P168",
+      "title": "Replaced too soon? An exploration of Western European consumers’ replacement of electronic products",
+      "year": 2022,
+      "authors_as_recorded": "L. Magnier, R. Mugge",
+      "doi": "10.1016/j.resconrec.2022.106448",
+      "doi_verification": "publisher_metadata_and_full_text_confirmed",
+      "note_path": "literature/papers/p168-replaced-too-soon-2022.md",
+      "source_urls": [
+        "https://doi.org/10.1016/j.resconrec.2022.106448",
+        "https://repository.tudelft.nl/file/File_fb109f7e-1c6e-4bfc-9ce2-f67716ec5d6d",
+        "https://research.tudelft.nl/en/publications/replaced-too-soon-an-exploration-of-western-european-consumers-re/"
+      ],
+      "evidence_path": "literature/evidence/2026-12-09-endpoint-retirement-reasons.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-09",
+      "independently_reproduced": false
+    },
+    {
+      "id": "P169",
+      "title": "Regulating Smart Device Support Periods: User Expectations and the European Cyber Resilience Act",
+      "year": 2025,
+      "authors_as_recorded": "Lorenz Kustosch, Carlos Gañán, Mattis van ’t Schip, Michel van Eeten, Simon Parkin",
+      "doi": null,
+      "doi_verification": "no_doi_found_in_proceedings_or_dblp",
+      "note_path": "literature/papers/p169-smart-device-support-periods-2025.md",
+      "source_urls": [
+        "https://www.usenix.org/conference/usenixsecurity25/presentation/kustosch-regulating",
+        "https://www.usenix.org/system/files/usenixsecurity25-kustosch-regulating.pdf",
+        "https://dblp.org/rec/conf/uss/KustoschGSEP25.html"
+      ],
+      "evidence_path": "literature/evidence/2026-12-09-endpoint-retirement-reasons.md",
+      "evidence_entry": 2,
+      "evidence_depth": "full_text_relevant_sections",
+      "screened_on": "2026-12-09",
+      "independently_reproduced": false
     }
   ]
 }
