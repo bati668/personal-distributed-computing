@@ -3387,6 +3387,25 @@
       ],
       "screened_on": "2026-12-10",
       "independently_reproduced": false
+    },
+    {
+      "id": "P180",
+      "title": "Survivable Key Compromise in Software Update Systems",
+      "year": 2010,
+      "authors_as_recorded": "Justin Samuel, Nick Mathewson, Justin Cappos, Roger Dingledine",
+      "doi": "10.1145/1866307.1866315",
+      "doi_verification": "dblp_proceedings_metadata_and_project_hosted_original_paper",
+      "note_path": "literature/papers/p180-tuf-survivable-key-compromise-2010.md",
+      "evidence_path": "literature/evidence/2026-12-10-rq2-provenance-freshness.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/1866307.1866315",
+        "https://theupdateframework.github.io/papers/survivable-key-compromise-ccs2010.pdf",
+        "https://dblp.org/rec/conf/ccs/SamuelMCD10.html"
+      ],
+      "screened_on": "2026-12-10",
+      "independently_reproduced": false
     }
   ]
 }
