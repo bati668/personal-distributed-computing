@@ -3487,6 +3487,25 @@
       ],
       "screened_on": "2026-12-11",
       "independently_reproduced": false
+    },
+    {
+      "id": "P185",
+      "title": "Segank: A Distributed Mobile Storage System",
+      "year": 2004,
+      "authors_as_recorded": "Sumeet Sobti, Nitin Garg, Fengzhou Zheng, Junwen Lai, Yilei Shao, Chi Zhang, Elisha Ziskind, Arvind Krishnamurthy, Randolph Y. Wang",
+      "doi": null,
+      "doi_verification": "not_listed_in_official_proceedings_or_dblp",
+      "note_path": "literature/papers/p185-segank-2004.md",
+      "evidence_path": "literature/evidence/2026-12-11-p185-segank-refresh-vs-availability.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/fast-04/segank-distributed-mobile-storage-system",
+        "https://www.usenix.org/legacy/events/fast04/tech/full_papers/sobti/sobti_html/index.html",
+        "https://dblp1.uni-trier.de/rec/conf/fast/SobtiGZLSZZKW04.html"
+      ],
+      "screened_on": "2026-12-11",
+      "independently_reproduced": false
     }
   ]
 }
