@@ -1,0 +1,32 @@
+# Wasm portability, steady-state costs and recovery equivalence — 2026-12-10 JST
+
+Milestone ID: 1 (open). Starting revision: c9c5a298fe2da8f1a45e61979a98e18b70550e40. Existing P074/P075, no additional work identities. Previous extraction: [portable runtime review](2026-12-04-portable-runtime-checkpoints.md), [gap](../research_gaps/2026-12-04-portable-runtime-checkpoint-gaps.md), [host-resource review](2026-12-04-wasm-host-resource-recovery.md). This follow-up focuses on a cost envelope and test-oracle boundaries rather than recounting those papers.
+
+## Search and source access
+
+Targeted searches on 2026-12-10: "Live migration of compiled Wasm modules across the Compute Continuum" Tinto checkpoint table; "Self-Hosted WebAssembly Runtime for Runtime-Neutral Checkpoint/Restore" Chiwawa SQLite checkpoint; "Chiwawa" "426.95" WebAssembly checkpoint; WebAssembly Chiwawa Nakata Matsubara checkpoint source code GitHub. Include existing indexed published research and author-maintained artifact documentation; do not count preprint versions or README pages. Not an exhaustive search. Index at start: 180 works, 144 distinct nonempty DOIs.
+
+- P074, Tinto et al., JSA 168 (2025), DOI https://doi.org/10.1016/j.sysarc.2025.103532 . Institutional version-of-record metadata https://www.research.unipd.it/handle/11577/3558761 ; indexed publisher PDF text, sections 3.4, 4, 5–6 and Table 6: https://research.unipd.it/retrieve/3f09ee34-9cc7-4356-b4a9-ffc7694ad4a2/JSA%202025%20-%20Tinto.pdf#page=9 . Direct retrieval and screenshot failed; text only. Existing evidence depth unchanged.
+- P075, Nakata and Matsubara, Mid4CC 2025, DOI https://doi.org/10.1145/3774898.3778040 . Author version https://arxiv.org/abs/2611.27225 (2026-11-20), official PDF retrieval failed; mirror https://arxiv.cnoctave.top/pdf/2611.27225 pp. 5–6 visually inspected, Figs. 2–3, Table 2 and conclusion. Not a verified match to final publication; no evidence-depth upgrade.
+- Current author project README https://github.com/oss-fun/chiwawa describes MIT license, Rust build aliases, tail-call versus loop dispatch and thread-based versus periodically polled checkpoint trigger. This is current documentation, not a pinned paper artifact. License text/dependencies and exact publication revision not audited; no adoption, build or execution.
+
+## Methodological extraction
+
+P074 uses region-boundary instrumentation and compares repeated checkpoints to request-triggered state capture. The evaluation changes CPU affinity on a single host, not an actual edge-cloud network; the authors explicitly exclude orchestration. PolyBenchC computations run 5–20 times, with averages reported, and some interference noted. Regular checkpointing can substantially increase execution time; the request-triggered approach is a different recovery contract and requires a cooperating source. A trap at a completed checkpoint is not evidence of surviving abrupt loss before that checkpoint. The authors discuss potentially coarse regions and limitations of the benchmark.
+
+P075 uses a nested self-hosted Wasm runtime. Section 6.2 and Fig. 2 report direct Wasmtime 32 versus Chiwawa on SQLite with 100 entries (16-byte keys, 100-byte values); relative elapsed time 13.64–426.95, peak memory about 77 versus 33 MB. Section 6.3 Table 2 instead measures dumped state after 1,000 inserts: 1,076 KB for Chiwawa and 9,232 KB for CRIU/Wasmtime. Other host runtimes have different CRIU sizes. Figure 3 compares with Wizard tracing as a mock, not implemented C/R. The authors state OS-dependent file/socket recovery through WASI is unsupported. These are different experiments; their numbers must not be combined as if jointly measured on the same task or as a complete migration benchmark.
+
+## Cost envelope (analytical bookkeeping, not an executed experiment)
+
+For an equivalent completed task, assume additive nonoverlapping times, a constant effective payload rate B in bytes/s, no overlap and comparable destination hardware. Let T be the ordinary execution time, r the alternative runtime multiplier, n the number of migrations, deltaS the per-migration byte savings of the alternative, and deltaC all other incremental costs (preparation, capture, restore, verification, recomputation and reconciliation). Then the alternative's time difference is (r-1)*T - n*deltaS/B + deltaC. It is faster only if n*deltaS/B > (r-1)*T + deltaC. For unequal events replace n*deltaS/B by the sum of event-specific savings. If work cannot be recovered correctly, this time comparison does not establish equivalence. Not a novel theorem, acceptance threshold or prediction.
+
+Illustration of only the transfer term from P075 Table 2: 9,232 - 1,076 = 8,156 KB, or 88.34% less dumped state relative to CRIU/Wasmtime. If KB is interpreted as decimal kB and the effective payload rate is hypothetically 10 Mbit/s, this amounts to 6.5248 seconds saved per transfer; at 100 Mbit/s it is 0.65248 seconds. Neither rate is observed; exclude network setup, compression, other dependencies and overlap. Do not insert the Section 6.2 multiplier into this example to infer a crossover point: workloads and measurements differ. Obtain paired measurements on the same workload before making a comparative claim.
+
+## Candidate correctness and measurement obligations
+
+- Planned handoff: restore at an agreed checkpoint, compare subsequent output and state against uninterrupted execution; measure the time from request to safe source release, not only runtime instantiation.
+- Abrupt source loss: remove access to source before a new checkpoint can be created; use only previously durable state and report lost work, including failure to resume. A graceful trap is not an equivalent condition.
+- External resource continuation: if the workload needs a file, socket or credential, validate the corresponding resource identity, content/version and permitted operation; record unsupported cases as such. Internal Wasm state alone is insufficient.
+- Keep all attempts and charge steady-state runtime, setup, preloading and reconciliation to the relevant method. Do not extrapolate single-host results to phone energy, WAN performance or general PC replacement.
+
+The existing portable-runtime gap remains provisional; these observations narrow future comparison design but establish neither novelty nor support/rejection of H2/H3. No baseline, protocol, numerical threshold, licensing decision or architecture adopted. New works 0, PDC scientific experiments 0, independent reproductions 0.
