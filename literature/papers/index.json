@@ -3427,6 +3427,26 @@
       ],
       "screened_on": "2026-12-10",
       "independently_reproduced": false
+    },
+    {
+      "id": "P182",
+      "title": "MyWebstrates: Webstrates as Local-first Software",
+      "year": 2024,
+      "authors_as_recorded": "Clemens Nylandsted Klokmose, James R. Eagan, Peter van Hardenberg",
+      "doi": "10.1145/3654777.3676445",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p182-mywebstrates-2024.md",
+      "evidence_path": "literature/evidence/2026-12-10-p182-local-first-browser-custody.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/3654777.3676445",
+        "https://pure.au.dk/ws/files/385885602/MyWebstrates-UIST2024.pdf",
+        "https://pure.au.dk/portal/en/publications/mywebstrates-webstrates-as-local-first-software/",
+        "https://researchportal.ip-paris.fr/en/publications/mywebstrates-webstrates-as-local-first-software/"
+      ],
+      "screened_on": "2026-12-10",
+      "independently_reproduced": false
     }
   ]
 }
