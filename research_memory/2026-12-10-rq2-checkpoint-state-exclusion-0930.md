@@ -1,0 +1,9 @@
+# RQ2 checkpoint state-exclusion review — 2026-12-10 JST
+
+Milestone ID: 1 (open). Starting commit `eb2e7a264cb60249c03f48f9fb0e30f3a814a0ad`. Repository read/push and main checked. Read AGENTS, loop, constitution, vision, questions, strategy, criteria, milestones, access policy, roles, promotion policy, H1–H3, index, prior migration/checkpoint records, latest memory, implementation status and historical foundation/sandbox records. Listed memory, evidence, gaps, proposed hypotheses and experiments (no holdout access).
+
+[Evidence](../literature/evidence/2026-12-10-rq2-checkpoint-state-exclusion.md) and [P177](../literature/papers/p177-libckpt-1995.md) record one new distinct screened work (176 -> 177, 142 unique nonempty DOI values unchanged). Original methods inspected visually; DOI, final publisher-version equivalence and historical review procedure not established. DMTCP/CRIU documentation not counted. Proposal: include application-directed omission and resource-rebinding controls before claiming H2 novelty or advantage. No approved comparator, protocol or threshold change. No experiments, source-data reanalysis, independent reproduction, validated hypothesis or promotion.
+
+Local Git ls-remote failed with DNS resolution error; /mnt/data empty; bwrap not in PATH. Repository checker not executed; run_checks.py not applicable (no code change). Historical sandbox preflight remains failed, no new preflight or candidate execution. Workflow-directory lookup 404; no explicit workflow launch or cloud provisioning. Protected paths unchanged. Additional spending JPY 0. Output revision is the commit containing this record.
+
+Next: examine an existing application-level checkpoint/replay comparator with explicit dependency-version validation and failure recovery, and avoid repeating the state exclusion review. Human decisions remain milestone 1 closure, comparator/protocol/license approval, zero-cost isolation and independent evaluation/private holdout.
