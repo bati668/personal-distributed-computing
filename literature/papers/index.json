@@ -3447,6 +3447,26 @@
       ],
       "screened_on": "2026-12-10",
       "independently_reproduced": false
+    },
+    {
+      "id": "P183",
+      "title": "Mosh: An Interactive Remote Shell for Mobile Clients",
+      "year": 2012,
+      "authors_as_recorded": "Keith Winstein, Hari Balakrishnan",
+      "doi": null,
+      "doi_verification": "not_listed_in_official_proceedings_bibtex_not_confirmed",
+      "note_path": "literature/papers/p183-mosh-2012.md",
+      "evidence_path": "literature/evidence/2026-12-11-p183-roaming-vs-host-loss.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://www.usenix.org/conference/atc12/technical-sessions/presentation/winstein",
+        "https://mosh.org/mosh-paper.pdf",
+        "https://dspace.mit.edu/entities/publication/16c980a8-e000-401c-9dbf-ff8d5c5028f9",
+        "https://dblp.org/rec/conf/usenix/WinsteinB12"
+      ],
+      "screened_on": "2026-12-11",
+      "independently_reproduced": false
     }
   ]
 }
