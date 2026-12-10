@@ -3467,6 +3467,26 @@
       ],
       "screened_on": "2026-12-11",
       "independently_reproduced": false
+    },
+    {
+      "id": "P184",
+      "title": "ExoFlow: A Universal Workflow System for Exactly-Once DAGs",
+      "year": 2023,
+      "authors_as_recorded": "Siyuan Zhuang, Stephanie Wang, Eric Liang, Yi Cheng, Ion Stoica",
+      "doi": null,
+      "doi_verification": "not_listed_in_official_proceedings_or_dblp",
+      "note_path": "literature/papers/p184-exoflow-2023.md",
+      "evidence_path": "literature/evidence/2026-12-11-p184-recovery-dependency-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/osdi23/presentation/zhuang",
+        "https://www.usenix.org/system/files/osdi23-zhuang.pdf",
+        "https://dblp.org/rec/conf/osdi/ZhuangWLCS23.html",
+        "https://github.com/suquark/ExoFlow"
+      ],
+      "screened_on": "2026-12-11",
+      "independently_reproduced": false
     }
   ]
 }
