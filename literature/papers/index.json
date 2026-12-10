@@ -3368,6 +3368,25 @@
       ],
       "screened_on": "2026-12-10",
       "independently_reproduced": false
+    },
+    {
+      "id": "P179",
+      "title": "in-toto: Providing farm-to-table guarantees for bits and bytes",
+      "year": 2019,
+      "authors_as_recorded": "Santiago Torres-Arias, Hammad Afzali, Trishank Karthik Kuppusamy, Reza Curtmola, Justin Cappos",
+      "doi": null,
+      "doi_verification": "not_listed_in_publisher_or_dblp_metadata",
+      "note_path": "literature/papers/p179-in-toto-2019.md",
+      "evidence_path": "literature/evidence/2026-12-10-rq2-cache-result-binding.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/usenixsecurity19/presentation/torres-arias",
+        "https://www.usenix.org/system/files/sec19-torres-arias.pdf",
+        "https://dblp.org/rec/conf/uss/Torres-AriasAKC19.html"
+      ],
+      "screened_on": "2026-12-10",
+      "independently_reproduced": false
     }
   ]
 }
