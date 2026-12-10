@@ -3406,6 +3406,27 @@
       ],
       "screened_on": "2026-12-10",
       "independently_reproduced": false
+    },
+    {
+      "id": "P181",
+      "title": "Session Guarantees for Weakly Consistent Replicated Data",
+      "year": 1994,
+      "authors_as_recorded": "Douglas B. Terry, Alan J. Demers, Karin Petersen, Mike J. Spreitzer, Marvin M. Theimer, Brent B. Welch",
+      "doi": "10.1109/PDIS.1994.331722",
+      "doi_verification": "ieee_publisher_metadata_and_dblp_confirmed",
+      "note_path": "literature/papers/p181-session-guarantees-1994.md",
+      "evidence_path": "literature/evidence/2026-12-10-p181-session-state-and-device-handoff.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1109/PDIS.1994.331722",
+        "https://ieeexplore.ieee.org/document/331722/",
+        "https://dblp.org/rec/conf/pdis/TerryDPSTW94.html",
+        "https://pages.cs.wisc.edu/~remzi/Classes/739/Papers/bayou-sessions94.pdf",
+        "https://www.cs.cornell.edu/courses/cs734/2000FA/cached%20papers/SessionGuaranteesPDIS_1.html"
+      ],
+      "screened_on": "2026-12-10",
+      "independently_reproduced": false
     }
   ]
 }
