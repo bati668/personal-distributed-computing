@@ -1,0 +1,25 @@
+# P036 — Display-path confounding and period estimand audit
+
+Date: 2026-12-11 JST. Milestone ID: 1 (open). Starting revision: `cef1b63909a8d25610a899ef4f404e8e21448ab9`. Additional spending: JPY 0. Literature-method review and arithmetic, not a scientific PDC experiment.
+
+## Search, identity and access
+
+Targeted queries: '"Do we still need physical monitors" Pavanatto 2021 759 767 pdf IEEE published version'; '"Do we still need physical monitors" Pavanatto order task sequence Latin square PDF'. Included only the already-indexed P036 work, DOI [10.1109/VR50410.2021.00103](https://doi.org/10.1109/VR50410.2021.00103). Excluded repeated metadata and alternate author copies from the work count. No new indexed work. The [author-hosted manuscript](https://leonardopavanatto.com/wp-content/uploads/2021/01/VR21__Do_we_still_need_physical_monitors__An_evaluation_of_the_usability_of_AR_virtual_monitors_for_productivity_work.pdf) was accessible: Sections 3.1–3.3, 3.6–3.7, 4.1–4.2, Table 3 and Figure 3; visually inspected PDF zero-based pages 2 and 4. The [author publication list](https://leonardopavanatto.com/publications/) identifies its linked alternative copy as a preprint; [DBLP](https://dblp.uni-trier.de/rec/conf/vr/Soares0BBS21.html) confirms bibliographic identity and closed access. [IEEE document 9417776](https://ieeexplore.ieee.org/document/9417776) returned a JavaScript verification page, not published full text. No publisher-version upgrade. Prior [P036 card](../papers/p036-ar-virtual-monitors-2021.md) and [F-tail audit](2026-12-10-p036-p037-f-tail-audit.md) already describe the broad comparison and unresolved omnibus statistics. The incremental question here is the display transport pathway and relative-time denominator, not a repeat of the F audit.
+
+## Apparatus and interpretation
+
+18 participants, three repeated conditions counterbalanced by Latin square. HoloLens 2 worn in every arm; physical-only, mixed, virtual-only displays. All arms use one Windows 10 PC, wired mouse and keyboard. In virtual display arms, Holographic Remoting Player carries tracking data and rendered content over Wi-Fi; host performs the rendering computations. Virtual screens are placed at 2 m and enlarged to 1.5 times the central physical screen's angular size. Thus the contrast bundles display optics, spatial geometry and the remoting path; it does not independently vary transport latency or execution location. The physical arm also includes wearing the headset. No measured network delay distribution or transport-only treatment found in the inspected methods/results.
+
+## Descriptive arithmetic
+
+Section 4.1 reports mean seconds physical 551.94, virtual 640.40; by period first 720.06, second 591.41, third 495.45. Recomputed with local Python standard arithmetic:
+- Virtual minus physical = 88.46 s, or 16.03% of physical time; physical is 13.81% lower relative to virtual.
+- Second vs first = 17.87% lower; third vs second = 16.23% lower; third vs first = 31.19% lower (224.61 s). The manuscript's 21.7% and 19.36% descriptions use values consistent with the reverse denominators (21.75%, 19.37%), not reduction relative to the earlier period.
+- The first-to-third marginal mean difference is 2.54 times the virtual-minus-physical marginal difference in seconds. This compares descriptive scales only, not two independently estimated causal effects.
+- Table 3 examples (physical vs comparator): rubric 49.28 vs 68.06 s, TA grade transfer 46.04 vs 70.94 s, average calculation 73.01 vs 96.83 s (hybrid). Reductions relative to the slower comparator are 27.59%, 35.10%, 24.60%; the manuscript's larger percentages correspond to comparator increases relative to physical. Use absolute seconds and explicitly name the denominator in downstream summaries.
+
+Commands: local Python 3.13.5 inline arithmetic using (later-earlier)/earlier, (later-earlier)/later and absolute differences. No external dependencies or downloaded code. Source estimates are rounded means; no new sampling uncertainty computed. Raw participant-level data/covariance and sequence-specific results not acquired. The original authors report order effects and counterbalancing; no claim that period imbalance caused their display contrast. The earlier F-tail caveat remains unresolved; do not use the above as validated inference or power-analysis inputs.
+
+## PDC implication (provisional)
+
+For a future human-facing comparison, hold display and input pathway fixed while varying execution placement or network conditions, and separately measure display modality if it is a target factor. Retain participant-level paired outcomes, period, sequence, task variant, training, and measured interaction-path timing; distinguish a local render/streaming bottleneck from WAN compute latency. This is a design consideration, not an adopted criterion or change to the fixed RQ3 browser fixture. No evidence for general ownership replacement, H1–H3 support/rejection, or novelty. No index, baseline, SSOT, evaluation or harness changes.
