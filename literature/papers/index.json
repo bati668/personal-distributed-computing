@@ -3744,6 +3744,26 @@
       ],
       "screened_on": "2026-12-12",
       "independently_reproduced": false
+    },
+    {
+      "id": "P198",
+      "title": "WearWrite: Crowd-Assisted Writing from Smartwatches",
+      "year": 2016,
+      "authors_as_recorded": "Michael Nebeling, Alexandra To, Anhong Guo, Adrian A. de Freitas, Jaime Teevan, Steven P. Dow, Jeffrey P. Bigham",
+      "doi": "10.1145/2858036.2858169",
+      "doi_verification": "author_pdf_and_institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p198-nebeling-wearwrite-2016.md",
+      "evidence_path": "literature/evidence/2026-12-12-p198-wearwrite-device-review.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://www.cs.cmu.edu/~jbigham/pubs/pdfs/2016/wearwrite.pdf",
+        "https://www.cs.cmu.edu/~jbigham/pubs/",
+        "https://www.microsoft.com/en-us/research/publication/wearwrite-crowd-assisted-writing-from-smartwatches/",
+        "https://doi.org/10.1145/2858036.2858169"
+      ],
+      "screened_on": "2026-12-12",
+      "independently_reproduced": false
     }
   ]
 }
