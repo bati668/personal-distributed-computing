@@ -1,0 +1,5 @@
+# P200 — Duet: complementary mobile interfaces
+
+Chen, X. A., Grossman, T., Wigdor, D., and Fitzmaurice, G. (2014). Duet: Exploring Joint Interactions on a Smart Phone and a Smart Watch. CHI 2014, pp. 159–168. DOI: [10.1145/2556288.2556955](https://doi.org/10.1145/2556288.2556955).
+
+Evidence depth: ACM proceedings-formatted PDF hosted by Autodesk Research; relevant implementation, evaluation, feedback and discussion sections read, printed pp. 163, 165 and 166 visually checked. The [author organization publication page](https://www.research.autodesk.com/publications/duet-exploring-joint-interactions-on-a-smart-phone-and-a-smart-watch/) corroborates identity; DOI resolver itself was inaccessible in this session. Relevant to RQ1/RQ3 as prior art for complementary interfaces, recognition errors and dependency on a secondary device, not AI, resource migration or PC replacement. See [evidence](../evidence/2026-12-12-p200-duet-complementarity.md). Raw data, code and implementation licensing not verified. Independently reproduced: false.

@@ -3783,6 +3783,25 @@
       ],
       "screened_on": "2026-12-12",
       "independently_reproduced": false
+    },
+    {
+      "id": "P200",
+      "title": "Duet: Exploring Joint Interactions on a Smart Phone and a Smart Watch",
+      "year": 2014,
+      "authors_as_recorded": "Xiang Anthony Chen, Tovi Grossman, Daniel Wigdor, George Fitzmaurice",
+      "doi": "10.1145/2556288.2556955",
+      "doi_verification": "printed_proceedings_pdf_and_author_organization_publication_page_confirmed",
+      "note_path": "literature/papers/p200-chen-duet-2014.md",
+      "evidence_path": "literature/evidence/2026-12-12-p200-duet-complementarity.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://damassets.autodesk.net/content/dam/autodesk/research/publications-assets/pdf/duet-exploring-joint-interactions.pdf",
+        "https://www.research.autodesk.com/publications/duet-exploring-joint-interactions-on-a-smart-phone-and-a-smart-watch/",
+        "https://doi.org/10.1145/2556288.2556955"
+      ],
+      "screened_on": "2026-12-12",
+      "independently_reproduced": false
     }
   ]
 }
