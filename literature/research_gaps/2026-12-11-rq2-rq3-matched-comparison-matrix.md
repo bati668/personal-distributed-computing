@@ -1,0 +1,43 @@
+# Provisional RQ2/RQ3 matched comparison matrix
+
+Date: 2026-12-11 JST. Milestone ID: 1 (open). Starting revision: d66f66664429c7c3e3ec83ceac0ba6d56f288a51. Evidence class: synthesis of registered literature and workload proposals, not an approved protocol, implementation, formal proof or experimental result. The bounded task follows the preceding iteration. No new paper; search within the existing index and evidence for VM migration, disconnected operation, selective checkpointing, workflow recovery, external effects and object incarnation. Reopened the published [Clark full text](https://www.usenix.org/legacy/event/nsdi05/tech/full_papers/clark/clark_html/) (Sections 3.1–3.3) and official [ExoFlow](https://www.usenix.org/conference/osdi23/presentation/zhuang) and [Unum](https://www.usenix.org/conference/nsdi23/presentation/liu-david) proceedings abstracts on this date; no fresh PDF method extraction. Existing detailed source audits remain the provenance for their method limits.
+
+## 1. Workload and observable semantics
+
+An approved synthetic document digest is submitted to a local mock authority; a carried device, replaceable worker and separate authority represent distinct failure domains. A second document task is independent of the first submission's outcome. No real identity, payment, cloud or AI service is needed. Keep fixed the input document, digest-bound approval, operation identity, authorized principal and business definition of historical acceptance. A local edit, durable recoverable work, authority acceptance and client knowledge of that acceptance are four distinct observations. A pending/unknown outcome is neither a success nor necessarily a correctness failure. The independent task must not require the unresolved receipt. A changed document requires the same approval policy in all treatments.
+
+## 2. Comparator families (not adopted)
+
+| Family | Established capability / evidence | Matched comparison requirement |
+|---|---|---|
+| Full VM pre-copy (P150) | Planned migration with source retained until commitment, LAN and shared storage in source study | Compare H2 planned handoff here; count disk dependencies and preloading. Do not present abrupt source failure as a failed live migration experiment. |
+| VM checkpoint/replication (P151) | Recovery and output commit; source study has fencing limitations | For unplanned failure compare a suitable recovery-capable baseline with its replica/storage cost and disclosed failure domains, not live migration alone. |
+| Application/workflow checkpoint and replay (P184, P192) | Selective durable state recovery and dependency-local reclamation, subject to surviving storage and endpoint assumptions | Permit these methods equivalent persistence, local caching, retry identity and reconciliation; compare existing selective recovery rather than only a whole VM. |
+| Conventional local-first document + durable outbox | Disconnected work and tentative results (P013, P015), previous outbox proposal | Permit durable carried-device intent and digest-bound approvals, independent-task execution and identical endpoint capabilities; this is a strong competing explanation for H3. |
+| Candidate portable task state | No selected implementation | Must preserve the same observable task semantics while paying for all dependencies, preparation, replay, receipt retention and reconciliation. |
+
+Sources: [VM migration/output commit](../evidence/2026-12-08-rq2-rq3-migration-output-commit.md), [offline/phone review](../evidence/2026-12-03-offline-state-and-phone-resources.md), [ExoFlow](../evidence/2026-12-11-p184-recovery-dependency-boundary.md), [Unum](../evidence/2026-12-11-p192-unum-dependency-local-gc.md). These are comparator families, not claims of equivalent implemented guarantees or approved licenses.
+
+## 3. Candidate matched scenario blocks
+
+| Block | Intervention | Essential control / interpretation |
+|---|---|---|
+| Planned handoff | Source survives until destination ready | Warm and cold destination separately; identical task and endpoint; count prepositioning and overlap. |
+| Abrupt loss | Worker disappears before/after authority acceptance or before durable response persistence | Compare fault-tolerant variants; separately declare whether remote storage, carried storage and authority survive. |
+| WAN partition | Worker remains or departs while WAN unavailable | No outage control; zero local capacity and missing input controls; distinguish local recoverability from authority acceptance. |
+| Stale retry | Reconnect after dedup expiry, with object present, deleted or recreated | Separate provider-handle, client-name/conditional-create, retained receipt contracts; compare within, not across, contracts; permission-denied and delayed search controls. |
+| Independent progress | One ambiguous operation plus one unrelated ready task | Same quotas and offered workload; dependency-free control and shared-resource accounting; refusing all work must not look like successful recovery. |
+
+Keep process/host loss, storage loss, authority unavailability and malicious-host behavior distinct. Initially restrict to fail-stop workers and explicitly modeled authority behavior; Byzantine/security claims are out of scope for this workload, not for the research program. Use a synthetic authority-side acceptance event log as public-test observation ground truth, not as a recovery oracle available to candidate code. All eligible methods get only the same endpoint's exposed capabilities. This is a proposed public test design, not private holdout material or changes to evaluation.
+
+## 4. Attribution and cost accounting
+
+A possible diagnostic ablation for comparable application-level implementations is 2 x 2: durable intent on carried device vs remote store only, crossed with local executable fallback enabled vs disabled. All four must disclose equal resource ceilings, cache preparation, authorization and identical endpoint semantics, while measuring actual usage. This is not a replacement for the VM/workflow comparators. Remote store availability is an explicit scenario factor: a result attributable solely to surviving storage or extra local resources is not evidence of a unique PDC algorithm.
+
+Record total bytes by network path, including prepositioning, replication, handoff, replay and reconciliation; peak and retained storage (byte-seconds), CPU time on each resource, overlap time and unresolved duration. Time until first correct useful continuation and time until backlog is cleared are different. Track historical unique acceptance, duplicates, omissions at the defined observation horizon, approval violations, recoverability, client knowledge and independent useful task completion. An unresolved task at observation end is reported separately rather than dropped. Local byte/CPU diagnostics are not phone battery measurements or economic pricing. A zero-cost experiment does not establish a zero-cost deployment.
+
+## 5. Disconfirmation and remaining gates
+
+H2 is challenged if an apparent snapshot-size benefit vanishes after accounting for preparation and replay, or semantic equivalence fails; stronger existing selective recovery is a competing explanation for novelty even if H2's VM-relative claim holds. H3 is challenged if local execution fails to preserve more recoverable useful work under matched conditions or if required working-set/retention/reconciliation cost removes the proposed advantage. Equivalent results from conventional local-first/outbox designs would weaken a claim of PDC-specific novelty, not by themselves refute all forms of H3. H1 is not addressed by this document.
+
+Prior [handle/search](2026-12-11-rq2-rq3-handle-custody-search-lag.md), [incarnation](2026-12-11-rq2-rq3-name-incarnation-boundary.md), [retention](2026-12-11-rq2-rq3-unum-dependency-local-retention.md), [stale retry](2026-12-11-rq2-rq3-stale-retry-outcome-boundary.md), [replay backlog](2026-12-11-rq2-rq3-replay-backlog-and-external-effects.md) and [approval](2026-12-06-offline-approval-reconciliation.md) records motivate the blocks. No new numeric threshold, sample size, comparator adoption, workload selection, validation, experiment or scientific claim. The PI must approve the comparison protocol/licensing and milestone transition; evaluator isolation and private holdout remain absent. Future local adaptations are not reproductions of cloud-paper performance. JPY 0 additional spending.
