@@ -3705,6 +3705,26 @@
       ],
       "screened_on": "2026-12-12",
       "independently_reproduced": false
+    },
+    {
+      "id": "P196",
+      "title": "Making Time Fly: Using Fillers to Improve Perceived Latency in Crowd-Powered Conversational Systems",
+      "year": 2021,
+      "authors_as_recorded": "Tahir Abbas, Ujwal Gadiraju, Vassilis-Javed Khan, Panos Markopoulos",
+      "doi": "10.1609/hcomp.v9i1.18935",
+      "doi_verification": "published_pdf_and_institutional_metadata_confirmed",
+      "note_path": "literature/papers/p196-abbas-making-time-fly-2021.md",
+      "evidence_path": "literature/evidence/2026-12-12-p196-filler-vs-productive-overlap.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://cdn.aaai.org/ojs/18935/18935-64-22701-1-2-20211004.pdf",
+        "https://doi.org/10.1609/hcomp.v9i1.18935",
+        "https://research.tue.nl/en/publications/making-time-fly-using-fillers-to-improve-perceived-latency-in-cro/",
+        "https://www.humancomputation.com/2021/papers.html"
+      ],
+      "screened_on": "2026-12-12",
+      "independently_reproduced": false
     }
   ]
 }

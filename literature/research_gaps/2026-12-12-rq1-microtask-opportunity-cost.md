@@ -1,0 +1,7 @@
+# RQ1 provisional gap — secondary work opportunity cost
+
+Date: 2026-12-12. Status: untested measurement proposal; no changes to acceptance criteria.
+
+[P196](../papers/p196-abbas-making-time-fly-2021.md) shows that secondary activities during waiting are prior art. Extend the [previous distinction](2026-12-12-rq1-perceived-vs-productive-wait.md) by distinguishing a distraction, a platform-benefiting microtask and an independently valuable user task. The primary task may also be delayed by returning from the secondary task. A fair future comparison holds agent, workload backlog, resources, deadlines, quality and network conditions equal, and permits equivalent secondary work on the remote-desktop comparator where feasible. Record accepted primary and secondary outputs separately, rejected/unfinished work, return delay and correction time. Count only independent user work with defined acceptance, not filler clicks or time spent occupied. Report secondary work separately rather than assigning arbitrary monetary/quality weights.
+
+Competing explanation: ordinary microtask filling or the remote desktop's existing multitasking achieves the same net useful output. Disconfirmation candidate: apparent gains vanish when primary delays, review, or unfinished secondary work are accounted for; or arise solely from greater access to additional tasks. No comparator adopted, threshold chosen, or experiment executed. No novelty claim.
