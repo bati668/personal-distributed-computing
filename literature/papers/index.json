@@ -3646,6 +3646,26 @@
       ],
       "screened_on": "2026-12-11",
       "independently_reproduced": false
+    },
+    {
+      "id": "P193",
+      "title": "Efficient At-Most-Once Messages Based on Synchronized Clocks",
+      "year": 1991,
+      "authors_as_recorded": "Barbara Liskov, Liuba Shrira, John Wroclawski",
+      "doi": "10.1145/103720.103722",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p193-scmp-1991.md",
+      "evidence_path": "literature/evidence/2026-12-11-p193-scmp-reclamation-vs-outcome.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://groups.csail.mit.edu/ana/Publications/PubPDFs/Efficient%20At-Most-Once%20Messages%20Based%20on%20Synchronized%20Clocks.pdf",
+        "https://scholarworks.brandeis.edu/esploro/outputs/journalArticle/Efficient-at-most-once-messages-based-on-synchronized/9923957908801921",
+        "https://doi.org/10.1145/103720.103722",
+        "https://dblp.org/rec/journals/tocs/LiskovSW91"
+      ],
+      "screened_on": "2026-12-11",
+      "independently_reproduced": false
     }
   ]
 }
