@@ -3548,6 +3548,26 @@
       ],
       "screened_on": "2026-12-11",
       "independently_reproduced": false
+    },
+    {
+      "id": "P188",
+      "title": "LSTM-based Mobility Prediction for Proactive Service Migration in Vehicular Edge Computing",
+      "year": 2026,
+      "authors_as_recorded": "Paulo J. Araújo, Helena Fernández López, Alexandre Santos",
+      "doi": "10.23919/IFIPNetworking70592.2026.11579216",
+      "doi_verification": "published_full_text",
+      "note_path": "literature/papers/p188-lstm-proactive-migration-2026.md",
+      "evidence_path": "literature/evidence/2026-12-11-p188-prediction-vs-migration-accuracy.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.23919/IFIPNetworking70592.2026.11579216",
+        "https://ieeexplore.ieee.org/abstract/document/11579216",
+        "https://dl.ifip.org/db/conf/networking/networking2026/1571261806.pdf",
+        "https://dl.ifip.org/db/conf/networking/networking2026/index.html"
+      ],
+      "screened_on": "2026-12-11",
+      "independently_reproduced": false
     }
   ]
 }
