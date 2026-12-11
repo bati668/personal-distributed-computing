@@ -3525,6 +3525,29 @@
       ],
       "screened_on": "2026-12-11",
       "independently_reproduced": false
+    },
+    {
+      "id": "P187",
+      "title": "Dynamic Service Placement for Mobile Micro-Clouds with Predicted Future Costs",
+      "year": 2015,
+      "authors_as_recorded": "Shiqiang Wang, Rahul Urgaonkar, Kevin Chan, Ting He, Murtaza Zafer, Kin K. Leung",
+      "doi": "10.1109/ICC.2015.7249199",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p187-predicted-cost-placement-2015.md",
+      "evidence_path": "literature/evidence/2026-12-11-p187-forecast-bound-vs-realized-error.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1109/ICC.2015.7249199",
+        "https://shiqiang.wang/papers/WS_ICC2015.pdf",
+        "https://pure.psu.edu/en/publications/dynamic-service-placement-for-mobile-micro-clouds-with-predicted--2/",
+        "https://doi.org/10.1109/TPDS.2016.2604814",
+        "https://research.ibm.com/publications/dynamic-service-placement-for-mobile-micro-clouds-with-predicted-future-costs",
+        "https://spiral.imperial.ac.uk/entities/publication/d3d3f68f-5713-4afc-b700-9f0b9dd89763",
+        "https://arxiv.org/abs/1503.02735"
+      ],
+      "screened_on": "2026-12-11",
+      "independently_reproduced": false
     }
   ]
 }

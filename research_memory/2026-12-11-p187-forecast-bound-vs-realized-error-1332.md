@@ -1,0 +1,13 @@
+# Iteration — P187 forecast-bound versus realized error
+
+Date: 2026-12-11 JST. Milestone ID: 1 (open). Starting revision: `6a67d3997741c876fe9989bc66848d5f3261c830`. Additional spending: JPY 0.
+
+GitHub main accessible, public. Read AGENTS, canonical loop, vision/questions/strategy, constitution, acceptance criteria, milestones, roles, access and promotion policies, index, H1–H3, implementation status, foundation run and historical sandbox probe. Listed proposed hypotheses, research memory, gaps, and four existing experiment run directories. Read previous P186 paper and memory, ISR audit, closure-delta record and migration-abort gap. No holdout access.
+
+Added one distinct screened publication family, [P187](../literature/papers/p187-predicted-cost-placement-2015.md), [evidence](../literature/evidence/2026-12-11-p187-forecast-bound-vs-realized-error.md), and index row. The intended 2017 journal version was inaccessible in full text; the institutional download is the 2015 conference manuscript, confirmed by the author-hosted seven-page copy and institutional ICC metadata. Count once and record author-manuscript evidence depth. The conference taxi-trace replay uses artificially bounded errors and modeled cost, not a measured predictor on independent routes. Algebraic sensitivity of the forecast horizon is not experimental evidence. No new gap file because the existing RQ2 gap is extended by the evidence note.
+
+Post-append index: 187 screened distinct works; 148 nonempty DOI strings; 144 full-text relevant-section and 43 author-manuscript/published-metadata entries; 0 independently reproduced flags. H1–H3 remain unvalidated. Historical infrastructure execution is not scientific evidence; candidate preflight historically failed and no new run attempted. Independent evaluator and private holdout absent per status.
+
+Local /mnt/data has no checkout; git ls-remote failed DNS (exit 128); bwrap not found in PATH. check_repository.py unexecuted; run_checks.py not applicable to documentation-only change. No unsafe fallback or candidate execution. Root listing contains no .github; workflow directory returned 404, no workflow invoked. No paid API, cloud start, protected file change, holdout access, scientific experiment or promotion. Output revision is the commit containing this record. Researcher chose conservative family-level deduplication and analytic sensitivity; no policy change.
+
+Next: examine a modern forecast-aware placement study with observed rather than injected prediction error, or close the fixed-version H3 protocol approval gap. Human decisions remain M1 closure, comparator/protocol/license approval, supported zero-cost isolation and independent evaluator/private holdout provisioning.
