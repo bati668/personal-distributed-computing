@@ -3686,6 +3686,25 @@
       ],
       "screened_on": "2026-12-12",
       "independently_reproduced": false
+    },
+    {
+      "id": "P195",
+      "title": "Understanding User Perceptions of Response Delays in Crowd-Powered Conversational Systems",
+      "year": 2022,
+      "authors_as_recorded": "Tahir Abbas, Ujwal Gadiraju, Vassilis-Javed Khan, Panos Markopoulos",
+      "doi": "10.1145/3555765",
+      "doi_verification": "publisher_version_and_institutional_metadata_confirmed",
+      "note_path": "literature/papers/p195-abbas-crowd-response-delay-2022.md",
+      "evidence_path": "literature/evidence/2026-12-12-p195-perceived-vs-objective-delay.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://pure.tue.nl/ws/portalfiles/portal/315096865/3555765.pdf",
+        "https://doi.org/10.1145/3555765",
+        "https://research.tue.nl/en/publications/understanding-user-perceptions-of-response-delays-in-crowd-powere/"
+      ],
+      "screened_on": "2026-12-12",
+      "independently_reproduced": false
     }
   ]
 }
