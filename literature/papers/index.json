@@ -3764,6 +3764,25 @@
       ],
       "screened_on": "2026-12-12",
       "independently_reproduced": false
+    },
+    {
+      "id": "P199",
+      "title": "Evaluating context-aware user interface migration in multi-device environments",
+      "year": 2015,
+      "authors_as_recorded": "Giuseppe Ghiani, Jussi Polet, Ville Antila, Jani Mäntyjärvi",
+      "doi": "10.1007/s12652-013-0214-7",
+      "doi_verification": "published_pdf_and_institutional_metadata_confirmed",
+      "note_path": "literature/papers/p199-ghiani-context-aware-ui-migration-2015.md",
+      "evidence_path": "literature/evidence/2026-12-12-p199-context-aware-migration.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://giove.isti.cnr.it/attachments/publications/ghiani2013.pdf",
+        "https://cris.vtt.fi/en/publications/evaluating-context-aware-user-interface-migration-in-multi-device/",
+        "https://doi.org/10.1007/s12652-013-0214-7"
+      ],
+      "screened_on": "2026-12-12",
+      "independently_reproduced": false
     }
   ]
 }
