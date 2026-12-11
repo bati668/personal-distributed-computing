@@ -3506,6 +3506,25 @@
       ],
       "screened_on": "2026-12-11",
       "independently_reproduced": false
+    },
+    {
+      "id": "P186",
+      "title": "Multitier Service Migration Framework Based on Mobility Prediction in Mobile Edge Computing",
+      "year": 2021,
+      "authors_as_recorded": "Run Yang, Hui He, Weizhe Zhang",
+      "doi": "10.1155/2021/6638730",
+      "doi_verification": "published_full_text",
+      "note_path": "literature/papers/p186-msmf-mobility-2021.md",
+      "evidence_path": "literature/evidence/2026-12-11-p186-migration-completion-denominator.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1155/2021/6638730",
+        "https://onlinelibrary.wiley.com/doi/10.1155/2021/6638730",
+        "https://arxiv.org/abs/2402.13529"
+      ],
+      "screened_on": "2026-12-11",
+      "independently_reproduced": false
     }
   ]
 }
