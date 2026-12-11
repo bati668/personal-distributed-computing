@@ -3627,6 +3627,25 @@
       ],
       "screened_on": "2026-12-11",
       "independently_reproduced": false
+    },
+    {
+      "id": "P192",
+      "title": "Doing More with Less: Orchestrating Serverless Applications without an Orchestrator",
+      "year": 2023,
+      "authors_as_recorded": "David H. Liu, Amit Levy, Shadi Noghabi, Sebastian Burckhardt",
+      "doi": null,
+      "doi_verification": "not_listed_in_official_proceedings_or_dblp",
+      "note_path": "literature/papers/p192-unum-2023.md",
+      "evidence_path": "literature/evidence/2026-12-11-p192-unum-dependency-local-gc.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/nsdi23/presentation/liu-david",
+        "https://www.usenix.org/system/files/nsdi23-liu-david.pdf",
+        "https://dblp.org/rec/conf/nsdi/LiuLNB23"
+      ],
+      "screened_on": "2026-12-11",
+      "independently_reproduced": false
     }
   ]
 }
