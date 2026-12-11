@@ -3587,6 +3587,26 @@
       ],
       "screened_on": "2026-12-11",
       "independently_reproduced": false
+    },
+    {
+      "id": "P190",
+      "title": "Implementation of the Zero-Downtime Service Migration System for Mobile Edge Computing Based on Containerization",
+      "year": 2022,
+      "authors_as_recorded": "Taewoon Kim",
+      "doi": "10.7840/kics.2022.47.4.690",
+      "doi_verification": "published_full_text",
+      "note_path": "literature/papers/p190-container-replay-migration-2022.md",
+      "evidence_path": "literature/evidence/2026-12-11-p190-cache-and-replay-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.7840/kics.2022.47.4.690",
+        "https://journal.kics.or.kr/digital-library/manuscript/file/37695/NODE11056617.pdf#page=1",
+        "https://engjournal.kics.or.kr/digital-library/37695",
+        "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?artiId=ART002831746"
+      ],
+      "screened_on": "2026-12-11",
+      "independently_reproduced": false
     }
   ]
 }
