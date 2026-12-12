@@ -1,0 +1,11 @@
+# Source inspection — cross-device disengagement
+
+Date: 2026-12-12 JST. Starting revision: 383e4a16dae84a246b84fb726a6dc07c500970e7. Milestone 1.
+
+Search strings: `XDBrowser user controlled cross device browser synchronization 2016 Nebeling PDF 10.1145/2858036.2858048`; `XDBrowser user defined cross device web browsing CHI 2016 pdf`; `Michael Nebeling XDBrowser pdf nebeling 2016 site:umich.edu OR site:cmu.edu OR site:michael-nebeling.de`; `"cross-device" "taxonomy" Brudy 2019 pdf cross-device interaction`; `Brudy cross-device taxonomy 510 papers pdf Microsoft research cross device taxonomy`. Targeted search, not exhaustive; total hits and exclusion count unknown. Include distinct relevant conference/journal works with accessible methods; exclude abstract-only leads from new registrations for this iteration.
+
+## 1. P201
+Sources: https://3dvar.com/Brudy2019Cross.pdf ; https://fbrudy.net/projects/cross-device-taxonomy ; https://doi.org/10.1145/3290605.3300792. Inspected proceedings-format text sections 1–2, 7–9 (selected passages), and page images 2 and 12 (printed page numbers). Author-hosted PDF direct open failed; a mirror of the proceedings-format paper was accessible. No byte comparison with publisher download. The May 2018 ACM DL search combined device/surface/monitor/display with cross-/multi- prefixes and distributed UI terms; citation/expert discovery contributed 48 additional articles. 738 unique records became 510 included papers after filtering; iterative qualitative coding and visualization, not a pooled causal effect estimate. Section 7 describes termination as relatively underexplored; section 9 also highlights shared-device privacy, user control, and limited field deployment. Corpus-level evidence, not 510 new PDC papers. No claim of present-day absence of solutions; no dataset or implementation reproduction.
+
+## 2. Deferred lead
+Nebeling and Dey, XDBrowser, CHI 2016, DOI https://doi.org/10.1145/2858036.2858048. Official proceedings https://chi2016.acm.org/wp/chi-2016-proceedings/ and author page https://www.michael-nebeling.de/ report 15 participants, 144 designs, five interfaces and two mobile devices. DOI and ACM PDF retrieval failed; author paper link returned homepage. Detailed methods remain unverified. No registration or duplicate count. No payment.

@@ -3802,6 +3802,25 @@
       ],
       "screened_on": "2026-12-12",
       "independently_reproduced": false
+    },
+    {
+      "id": "P201",
+      "title": "Cross-Device Taxonomy: Survey, Opportunities and Challenges of Interactions Spanning Across Multiple Devices",
+      "year": 2019,
+      "authors_as_recorded": "Frederik Brudy, Christian Holz, Roman Rädle, Chi-Jui Wu, Steven Houben, Clemens Nylandsted Klokmose, Nicolai Marquardt",
+      "doi": "10.1145/3290605.3300792",
+      "doi_verification": "printed_proceedings_pdf_and_author_publication_page_confirmed",
+      "note_path": "literature/papers/p201-brudy-cross-device-taxonomy-2019.md",
+      "evidence_path": "literature/evidence/2026-12-12-p201-cross-device-disengagement.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://3dvar.com/Brudy2019Cross.pdf",
+        "https://fbrudy.net/projects/cross-device-taxonomy",
+        "https://doi.org/10.1145/3290605.3300792"
+      ],
+      "screened_on": "2026-12-12",
+      "independently_reproduced": false
     }
   ]
 }

@@ -1,0 +1,5 @@
+# P201 — Cross-Device Taxonomy: Survey, Opportunities and Challenges of Interactions Spanning Across Multiple Devices
+
+Brudy et al., ACM CHI 2019, paper 562, 28 pages. DOI: https://doi.org/10.1145/3290605.3300792. Screened 2026-12-12. Published-format PDF inspected in relevant sections; author publication page corroborates identity.
+
+This survey examines 510 cross-device studies after filtering 738 deduplicated records. It distinguishes device setup, content interaction, and termination of cross-device interaction. The authors identify comparatively limited work on termination and on deployment outside laboratory settings. Relevant to RQ2/RQ3, but it does not test durable task custody, secure host departure, or dedicated-PC nonownership. The corpus predates modern agent workflows; engineering architecture is explicitly outside the survey's primary scope. No PDC reproduction, dataset audit, or software license verification. See [evidence](../evidence/2026-12-12-p201-cross-device-disengagement.md).
