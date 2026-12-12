@@ -1,0 +1,13 @@
+# Iteration — M1 relevance adjudication P021–P030
+
+Date: 2026-12-12 JST. Milestone ID: 1 (open). Starting commit: f7e7ec0e318247daad4a2bc0613aadaacbaa2f62. Additional spending: JPY 0.
+
+Verified repository main; read AGENTS, canonical loop, six governing SSOTs, role/access/promotion policies, H1–H3, complete literature index, recent two adjudication memory records and preceding evidence, ten paper cards and four source-evidence records, implementation status, foundation execution and historical sandbox probe; listed proposed hypotheses, memory and experiment run directories. No holdout access.
+
+Added [P021–P030 provisional adjudication](../literature/evidence/2026-12-12-m1-relevance-adjudication-p021-p030.md), commit fdaa7ba208c63444848928d9c2a6d694231bf91d. Verified saved ten decision rows and sole changed path, parent equals starting revision, zero observed push workflow runs. Ten provisional includes, zero excludes or unresolved relevance decisions; cumulative 30 consecutive IDs in this series. Index unchanged: 202 distinct works, 162 unique populated normalized DOI strings, 157 published-section and 45 author-manuscript-plus-metadata records. Final verified-relevance count unknown.
+
+Fresh targeted source checks: P023 and P024 arXiv v1 HTML, P026 official proceedings, P028 primary PDF (page images 10 and 14, one-based). P023 7B placement advantage narrows under greater than 10 Mbps in the reported testbed; throughput depends on supported batch sizes. P028 recognizes client-state loss and unknown external outcomes despite exactly-once RPC mechanisms. Distinguish request identity, completion evidence and authoritative outcome; not a new criterion or novelty finding. No final published-method upgrade for P023/P024. No new discovery search or paper registration. No PDC scientific experiment, formal proof check or independent reproduction; H1–H3 remain proposed/unvalidated.
+
+Local git ls-remote failed DNS (exit 128); /mnt/data contains no checkout, bwrap not on PATH. check_repository.py not run; no code changes requiring run_checks.py, no new sandbox preflight or candidate execution. Historical public synthetic and bounded-state evidence is not application validation. Independent evaluator credentials/environment and private holdout remain absent per implementation status. Workflow directory returned 404 and collection endpoint was rejected; skip ci used, observed zero push runs for evidence commit. No paid API, cloud start, protected-file change, holdout access or promotion.
+
+Next: P031–P040 relevance adjudication, unless human approves transition. Human decisions: M1 closure, public comparison protocol/comparator/license, zero-cost isolated host and independent evaluation environment. No major publication.
