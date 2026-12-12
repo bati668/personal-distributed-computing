@@ -1,0 +1,11 @@
+# Iteration — M1 storage observer interference
+
+Date: 2026-12-12 JST. Milestone ID: 1 (open). Starting revision: aaefb9dab99c81df28753189747592986d860813. Additional spending JPY 0.
+
+Verified GitHub main; read AGENTS, canonical loop, six SSOTs, access policy, roles, promotion, H1–H3, implementation status, literature index, recent memory and relevant storage/cutoff/manifest/readiness evidence, historical foundation and actual sandbox failure. Listed experiment runs. Index: 202 records, 162 nonempty DOI strings, zero normalized-title and DOI-string duplicates. No new indexed paper, index unchanged. No holdout access.
+
+Added [primary source review](../literature/evidence/2026-12-12-rq3-indexeddb-observer-interference.md) and [provisional observation control](../literature/research_gaps/2026-12-12-rq3-observer-effect.md). Identified a specification-level reason that readonly DevTools polling is not inherently nonintrusive. Recommend retaining unmodified default arms and separating any observer-on diagnostics from the planned minimal matched comparison. This is static source analysis; no observed bias, experiment, independent reproduction, formal verification or H1–H3 validation. No major claim.
+
+Local git ls-remote failed DNS (128); /mnt/data empty, bwrap not in PATH. No local checkout so check_repository.py not executed. run_checks.py not applicable (documentation only). No new isolation preflight or candidate execution. Historic failed sandbox and unprovisioned evaluator/private holdout remain the evidence. Workflow directory query returned 404; skip ci commit marker used and push-run verification intended. No paid API, cloud provisioning, protected path changes, or publication beyond routine research notes. Output revision is the commit containing this record.
+
+Next: bounded M1 method/relevance audit of the recently expanded corpus, rather than additional browser instrumentation design while the application execution contract is blocked. Human decisions remain M1 closure, comparison/protocol/license and application isolation authorization, availability of a pre-existing zero-cost host, and independent evaluator/private holdout. No formal milestone or research direction change.
