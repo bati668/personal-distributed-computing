@@ -1,0 +1,13 @@
+# Iteration — M1 relevance adjudication P011–P020
+
+Date: 2026-12-12 JST. Milestone ID: 1 (open). Starting commit: 3136814214221840f10ba800eeccbcabaf4ad5ab. Additional spending: JPY 0.
+
+Repository access and main verified; read AGENTS, canonical loop, six governing SSOTs, role/access/promotion policies, H1–H3, complete literature index, last iteration and its evidence, implementation status, foundation execution record and historical sandbox failure. Read ten paper cards and three supporting evidence records. No holdout access.
+
+Added [P011–P020 provisional relevance adjudication](../literature/evidence/2026-12-12-m1-relevance-adjudication-p011-p020.md), commit 5dd06ad3f86e525783d1f5ce678531ae48240835. Saved content verified exactly, changed-file list confirmed, zero observed push workflow runs. Ten provisional includes, zero excludes or uncertain relevance decisions; cumulative 20 consecutive IDs in this adjudication series. Index unchanged: 202 works, 162 distinct populated normalized DOI strings, 157 full-text relevant-section and 45 manuscript-plus-metadata records. Global verified-relevance count unknown. No new paper.
+
+Fresh primary HTML checks: P016 confirms exploratory user research, P020 confirms the steady-state/transition cost distinction (VNC 18.9 s remote, 7.4 s steady-state nearby replica, 22.8 s first replica creation; warm cache without microdrive). Carried checkpoint shortens reported replica creation from 27:48 to 6:37, but excludes earlier preparation and retains a home-server dependency. Descriptive arithmetic on published means only. P013/P015 ACM endpoints failed; Fig. 13 no-microdrive warm-cache range appears inconsistent, not used. No new proof, scientific experiment or independent reproduction; H1–H3 remain proposed/unvalidated.
+
+Local git ls-remote failed DNS; /mnt/data had no checkout, bwrap absent from PATH. check_repository.py not executed; no code changes requiring run_checks.py. No new sandbox preflight or candidate execution. Existing synthetic and finite-state run evidence is historical infrastructure, not H1–H3 validation. Independent evaluator credentials/environment and private holdout remain absent per implementation record. Workflow path lookup returned 404; use skip ci and check observed push runs. No paid API, cloud start, protected-file change, criterion change or promotion.
+
+Next: P021–P030 consecutive provisional relevance adjudication. Human decisions remain milestone 1 closure, public comparison protocol/comparator/license and existing zero-cost isolated execution and independent evaluation environment. No milestone closure or major publication.
