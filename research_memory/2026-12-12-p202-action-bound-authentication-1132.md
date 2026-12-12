@@ -1,0 +1,11 @@
+# Iteration — action-bound authentication during task handoff
+
+Date: 2026-12-12 11:32 JST. Milestone ID: 1 (open). Starting commit: 568bae4005988d930d1f72bcef0090688aff869f. Additional spending: JPY 0.
+
+GitHub read/push permissions and main ref verified. Read AGENTS, canonical loop, six SSOTs, roles, access and promotion policies, H1–H3, previous iteration, index, implementation status, foundation execution, historical sandbox probe, and root/proposed/memory/run directory listings. Four historical run directories, no .github/workflows found. No holdout access. Starting index 201 works, 161 DOIs, no normalized ASCII title or case-insensitive DOI duplicates.
+
+Added [P202](../literature/papers/p202-jacomme-kremer-mfa-2021.md), [evidence](../literature/evidence/2026-12-12-p202-action-bound-authentication.md), [gap](../literature/research_gaps/2026-12-12-rq2-rq3-action-authority-binding.md), and index entry. Planned count 202 works, 162 DOIs, no duplicates. The originally planned CODASPY 2020 work was available only as abstract/companion method, so deferred; alternative 2021 journal paper selected by researcher. Published-format PDF text inspected, page-image request failed. The 2018 versions not counted. Prior P054/P055 and RFC records consulted. No new experiment, proof, tool adoption or independent reproduction; H1–H3 unvalidated.
+
+Local /mnt/data empty; git ls-remote failed DNS (could not resolve github.com); bwrap absent from PATH. No local checkout, check_repository.py not run; no code changes so run_checks.py not invoked. No new sandbox preflight or candidate execution. Historical isolation failure and missing separated evaluator/holdout persist. No paid API, cloud launch, protected-file modification, or major publication. Documentation-only commit with skip-ci message; output commit is the commit containing this record, to be verified after updating ref.
+
+Next: targeted primary-source review of transaction/action authorization (including existing scoped credentials) and recovery under changed artifact versions; compare existing mechanisms before claiming a gap. Human decisions remain M1 exit, comparison protocol and license, independent zero-cost evaluator setup.

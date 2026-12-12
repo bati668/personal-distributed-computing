@@ -3821,6 +3821,25 @@
       ],
       "screened_on": "2026-12-12",
       "independently_reproduced": false
+    },
+    {
+      "id": "P202",
+      "title": "An Extensive Formal Analysis of Multi-factor Authentication Protocols",
+      "year": 2021,
+      "authors_as_recorded": "Charlie Jacomme, Steve Kremer",
+      "doi": "10.1145/3440712",
+      "doi_verification": "printed_journal_pdf_and_author_bibliography_confirmed",
+      "note_path": "literature/papers/p202-jacomme-kremer-mfa-2021.md",
+      "evidence_path": "literature/evidence/2026-12-12-p202-action-bound-authentication.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://charlie.jacomme.fr/publication/jacomme-2021-extensive/jacomme-2021-extensive.pdf#page=1",
+        "https://members.loria.fr/SKremer/files/Publications/b2hd-JK-tops21.html",
+        "https://doi.org/10.1145/3440712"
+      ],
+      "screened_on": "2026-12-12",
+      "independently_reproduced": false
     }
   ]
 }

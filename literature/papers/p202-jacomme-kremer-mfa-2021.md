@@ -1,0 +1,5 @@
+# P202 — An Extensive Formal Analysis of Multi-factor Authentication Protocols
+
+Charlie Jacomme and Steve Kremer. ACM Transactions on Privacy and Security 24(2), article 13, January 2021, 34 pages. DOI: https://doi.org/10.1145/3440712. Screened 2026-12-12. Published-format PDF text (selected sections) and author bibliography inspected; page-image retrieval failed. The 2018 CSF paper (10.1109/CSF.2018.00008) and preprint (10.29007/xrx7) are related earlier versions and are not counted separately.
+
+The authors analyze historical Google two-step and USB U2F variants using symbolic protocol verification and limited laboratory checks. Their work distinguishes ordinary login, persistent device trust and subsequent cookie login. They find that authenticating a user is not sufficient to guarantee that the intended operation is the one accepted; action-aware displays help under some modeled assumptions. Relevant to RQ2/RQ3 when work moves onto a borrowed host. Not a measurement of PDC recovery or modern passkey security. No artifact license audit, local reproduction, or PDC validation. See [evidence](../evidence/2026-12-12-p202-action-bound-authentication.md).
