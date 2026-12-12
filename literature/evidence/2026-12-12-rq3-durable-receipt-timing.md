@@ -1,0 +1,21 @@
+# RQ3 — Observable completion times and SQLite commit hooks
+
+Date: 2026-12-12 JST. Milestone ID: 1 (open). Starting revision: 9dfc238c3fb169800d7ff95be9ce02f9e0b4d448. Additional spending JPY 0.
+
+Targeted follow-up to [optimization information boundary](2026-12-12-rq3-optimization-information-boundary.md), [P127/P128 mobile durability](2026-12-06-mobile-durability-and-fsync-failure.md) and [pinned storage restart oracle](2026-12-07-rq3-stable-storage-restart-oracle.md). Queries on 2026-12-12: "site:sqlite.org c3ref wal_hook callback after commit write lock released error returned committed"; "site:sqlite.org c3ref commit_hook callback before commit rollback sqlite"; "site:sqlite.org c3ref atomiccommit fsync journal commit SQLite synchronous WAL"; "W3C High Resolution Time time origin monotonic clock cross context performance now specification clock drift"; "Android SystemClock elapsedRealtime monotonic includes deep sleep official documentation"; "RFC 5905 NTP clock offset delay dispersion four timestamps clock synchronization uncertainty". Include official API contracts relevant to completion timing and clock domains; no new peer-reviewed work screened, no manuals counted. No exhaustive search-hit/exclusion count. All sources below are HTML, no PDF analyzed.
+
+## Completion observables (official contracts, not runtime observations)
+
+- [SQLite commit hook](https://www.sqlite.org/c3ref/commit_hook.html): callback return can convert a commit into rollback; callback invocation alone is not a completed transaction. [WAL hook](https://www.sqlite.org/c3ref/wal_hook.html): invoked following commit and write-lock release; a valid error return may cause the triggering statement to report error although commit occurred. Installing it replaces an existing hook, including automatic checkpoint behavior. Instrumentation can change both semantics and measured overhead; do not modify default comparator behavior silently.
+- [SQLite synchronous](https://www.sqlite.org/pragma.html#pragma_synchronous): WAL NORMAL generally omits a per-transaction sync; FULL adds one. Under functioning storage/VFS assumptions, FULL is intended to provide power-loss durability; NORMAL can lose recent transactions after system/power failure. A WAL callback is a logical-commit marker, not an unconditional physical persistence guarantee, nor proof of correct complete task data on the carried device. P128 already covers ambiguous I/O failures. Neither callback timestamps the exact physical durable instant.
+- Existing pinned Yjs/Automerge evidence above already distinguishes request completion, transaction completion and actual recovery. No new version or license verification in this iteration.
+
+## Clock domains
+
+- [W3C High Resolution Time 3 working draft, 2026-11-04](https://www.w3.org/TR/2026/WD-hr-time-3-20261104/), section 2.1: monotonic clock is not generally comparable across independent user-agent executions; background callback scheduling may be throttled/frozen. Timer resolution can be reduced. A callback timestamp is not necessarily storage completion time.
+- [Android SystemClock](https://developer.android.com/reference/android/os/SystemClock): elapsedRealtime/elapsedRealtimeNanos include deep sleep; uptimeMillis does not. Both are boot-relative, not shared across devices or reboots. Record domain and boot/session identity; use elapsed time for intervals spanning sleep.
+- [RFC 5905](https://www.rfc-editor.org/rfc/rfc5905.html), sections 4 and 8: network clock offset, round-trip delay and dispersion are distinct; clock synchronization estimates have uncertainty. No synchronization service contacted or provisioned here. Clock precision is not cross-host accuracy, and a midpoint offset estimate alone does not establish a hard bound.
+
+## Limits
+
+No actual native Android/SQLite/CRDT instrumentation, device, storage fault, clock offset, or latency measured. API documentation has no PDC experimental conditions or DOI; the W3C item is a draft. Version-specific bindings, actual durability configuration, VFS, instrumentation overhead, callback availability and dependency licenses not verified. No selection of baseline, workload or numerical gate. See [provisional timing note](../research_gaps/2026-12-12-rq3-receipt-observation-bounds.md).
