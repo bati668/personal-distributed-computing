@@ -1,0 +1,35 @@
+# M1 corpus crosswalk extension and boundary audit
+
+Date: 2026-12-12 JST. Milestone ID: 1 (open). Starting revision: cf64873917130ef96159dc6394dad756018304ee. Additional spending: JPY 0. Literature synthesis and limited known-item primary-source reinspection; not a new paper, experiment, independent replication, or accepted gap.
+
+## Index and relevance navigation
+
+Extend the [128-work crosswalk](2026-12-07-rq-paper-relevance-crosswalk.md), retaining its earlier allocations. Read all 202 index rows. Assign P129–P202 once, by title and available research context, to a primary research-use category; these are provisional navigation labels, not fresh relevance certifications or a change to inclusion criteria. Expand inclusive numeric ranges and compare against index IDs. All 74 additional IDs covered, zero missing, extra, or repeated IDs. No index edits.
+
+| Primary category | Additional IDs | Additional | Cumulative (including prior crosswalk) |
+|---|---|---:|---:|
+| RQ1 interaction/AI and attention | P183, P194–P198 | 6 | 37 |
+| RQ2 state, migration and execution/authority continuity | P137–P138, P150–P153, P173–P180, P184, P186–P193, P202 | 24 | 63 |
+| RQ3 offline/local custody and supporting algorithms | P129–P136, P139–P149, P154–P166, P181–P182, P185 | 35 | 59 |
+| Endpoint feasibility | P167, P171–P172, P199–P201 | 6 | 20 |
+| Resource/economic feasibility | P168–P170 | 3 | 23 |
+
+Index audit: 202 distinct IDs; 202 with source URLs; 109 distinct current evidence-path strings (not an existence audit); 162 nonempty DOIs; no duplicate case-normalized DOI or ASCII-alphanumeric normalized title; 157 published relevant-section labels, 45 manuscript relevant-section/published-metadata labels; zero independent-reproduction flags. 159 primary RQ labels and 43 cross-cutting labels. This is NOT a count of independently verified relevant papers, and there is no new narrower exit criterion. In particular P135–P136, P141 and P145–P149 are mathematical/optimization leads, not demonstrations of PC nonownership; P168–P170 are contextual lifecycle evidence, not causal PDC adoption or TCO studies; P202 addresses MFA rather than runtime mobility. Do not pool their effects or count separate papers as independent experimental samples. Historical search denominators remain unavailable; do not represent the review as exhaustive.
+
+## Targeted source reinspection and comparison boundaries
+
+Known-item retrieval, 2026-12-12 JST: direct official URL access for already indexed P014 and P123, page-text searches "public workstations" and "suspend". Include only original proceedings records already in the corpus; no alternate version, landing page or additional citation counted. Other rows below use existing source-extraction records, not fresh primary-source verification. No PDF retrieval or experiment this iteration.
+
+| Question | Existing evidence and methods | What it does NOT establish |
+|---|---|---|
+| RQ1 | [P009/P010](2026-12-03-state-and-interactivity.md): simulated VNC traces across 1/20/66/100 ms RTT and 10/100 Mbps, and interaction-aware VM migration; [P183](2026-12-11-p183-roaming-vs-host-loss.md): six users' terminal traces replayed under network conditions; [P067](2026-12-04-cue-reliability-and-llm-latency.md): latency manipulation with post-randomization exclusions. | None compares quality-equivalent asynchronous AI work and a strong interactive alternative under matched review/correction obligations and network conditions. |
+| RQ2 | [P118](2026-12-06-aura-abc-tasktracer.md): service-level task descriptors across heterogeneous applications, prototype demonstration; [P123](2026-12-06-soulpad-personalraid.md): planned VM suspend/resume on carried storage; [P184](2026-12-11-p184-recovery-dependency-boundary.md): selective DAG recovery with persistent cloud storage. | No common equivalent-task comparison with matched preparation, surviving dependencies and abrupt departure; their separate timings are not comparable PDC treatment effects. |
+| RQ3 | [P014](2026-12-03-offline-state-and-phone-resources.md): about two years of Coda experience and ten selected active workstation traces; [P016](2026-12-03-offline-state-and-phone-resources.md): local-first design/qualitative prototypes; [P123](2026-12-06-soulpad-personalraid.md) carries VM state. | No direct measurement of the specific fixed-version B/C/R application fixture, modern smartphone resource cost or physical-device failure tolerance. |
+
+P014 [official proceedings text](https://www.usenix.org/legacy/publications/library/proceedings/mobile93/full_papers/satyanarayanan.txt), section 5.4.3 rechecked: the authors identify pending dirty cached data, retained authentication tokens, potential cleaning by later users, and cache preparation overhead as obstacles to disconnected public-workstation use. No new DOI or independent reproduction. P123 [official proceedings HTML](https://www.usenix.org/legacy/event/mobisys05/tech/caceres/caceres_html/), sections 3/4.1, Tables 2–5 and section 1 rechecked: the carried state permits use of borrowed compatible hardware without network retrieval, but safe planned departure waits for suspend completion. Table 2 PocketDrive/NetVista USB2: mean 121 s resume and 26 s suspend, at least ten runs per configuration, 256 MB guest RAM and 16 GB virtual disk. The internal reference is 116 s and 10 s. The paper also distinguishes loss of the carried device from ordinary movement. DOI 10.1145/1067170.1067179 is already recorded with its prior verification limitations; no new DOI endpoint verification. These historical measurements are not modern predictions.
+
+Together these are strong counterevidence to novelty based on the broad idea of borrowing compute or offline state mobility. They motivate, but do not prove, the already recorded departure/custody distinction. Do not invent a new gap: refer to [abrupt departure](../research_gaps/2026-12-06-carried-state-abrupt-departure.md) and [storage reachability](../research_gaps/2026-12-11-rq2-rq3-exoflow-storage-boundary.md). A conventional durable replicated journal plus local-first editor may suffice. If so, the current document-level candidate is unnecessary.
+
+## Decision boundary
+
+Keep the [minimal fixed-version fixture](2026-12-10-rq3-minimal-fixed-version-handoff.md) unchanged: M0/M1/M2 are planned cells for R0/L0, not executed observations; no external effects or candidate expansion. The [prior decision brief](../research_gaps/2026-12-07-m1-exit-and-h3-public-protocol-decision.md) still applies. No new hypotheses, baselines, numerical acceptance criteria, milestone changes, formal proofs or scientific experiments. Next: bounded identity/method reinspection of borderline optimization papers, rather than adding further variants to the fixture. Human decision: accept or request targeted verification for M1 exit; approve protocol and licenses separately.
