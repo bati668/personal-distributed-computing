@@ -1,0 +1,13 @@
+# Iteration — M1 relevance adjudication P071–P080
+
+Date: 2026-12-13 JST. Milestone ID: 1 (open). Starting main: `b7e9296d4bc5a03a99541b727fd2845bbf8182bc`. Additional spending: JPY 0.
+
+Verified GitHub access and starting main. Read AGENTS, canonical loop, six governing SSOTs, role/access/promotion policies, H1–H3, full literature index, prior iteration and evidence, ten relevant paper cards and five associated historical evidence records, implementation status, historical foundation and sandbox probe. No holdout access. Selected next consecutive M1 relevance batch, rather than seeking new publications or running experiments.
+
+Added [P071–P080 provisional adjudication](../literature/evidence/2026-12-13-m1-relevance-adjudication-p071-p080.md) in commit `e79ec3549008d5c5c376699db71c5ed41d79a24c`; verified changed filename and zero push-triggered workflow runs returned at inspection. Ten provisional includes; consecutive review reaches 80/202. Formal verified-relevant count unknown. Index unchanged: 202 distinct IDs, 162 distinct populated normalized DOIs, 157 published-section and 45 author-manuscript/metadata records. Zero new works.
+
+Fresh primary inspection of P076 (author PDF, sections 5/7, screenshot page index 7) and P077 (publisher HTML, methods and sensitivity discussion). Wanco's local restoration examples show both faster and slower restoration, with inconsistent printed ratio range and an excluded crash; external network/filesystem state unsupported. Hospital VDI benefit scenarios are projected rather than realized, and the implementation does not replace PCs with thin clients. Remaining eight adjudications rely on existing evidence. These observations do not validate H1–H3 or establish novelty. PMC browser challenge bypassed by accessing publisher HTML, not by evading the challenge.
+
+Local git ls-remote failed DNS (exit 128); /mnt/data had no checkout, bwrap not found on PATH. Repository checker not run; code unchanged, run_checks.py not applicable. No fresh sandbox preflight or candidate execution, no new experiments, proofs or independent reproductions. Historical synthetic simulator and finite-state checks remain infrastructure evidence. Separate evaluator credentials and private holdout are not provisioned per implementation record. .github/workflows listing returned 404; documentation commits request skip ci. No paid APIs or cloud provisioning, protected-path changes, holdout access, promotion or major publication.
+
+Output revision is the commit containing this entry. Next: P081–P090 relevance adjudication, unless M1 transition authorized. Human decisions remain M1 closure, comparator/protocol and licensing approval, zero-cost isolated execution and independent evaluation.
