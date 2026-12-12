@@ -1,0 +1,42 @@
+# M1 provisional relevance adjudication: P041–P050
+
+Date: 2026-12-13 JST. Starting revision: `afc6cf732e40d24ec3751ecd72471eb8bc3706bf`. Milestone ID: 1 (open). Additional spending: JPY 0.
+
+## Method and selection
+
+Continue the consecutive P001–P040 review, rather than collecting more citations. Inspected all ten linked paper cards and the three original evidence records (lifecycle and shared energy, dynamic resource acquisition, intercloud recovery), together with the governing scope and existing RQ1–RQ3. Include a distinct work provisionally if it informs a named PDC design constraint, comparator or cost/availability confounder and has traceable relevant-method evidence. Supporting economic/environmental evidence is not direct H1–H3 validation. This is a researcher adjudication, not a second independent screen or a change to the official exit criterion. No exclusions are inferred from papers not sampled.
+
+Existing search strings and source access details remain in the three original records. Targeted reinspection query on 2026-12-13 JST: "SkyPilot intercloud broker NSDI 2023 Table 5 managed spot recovery checkpoint cost SkyServe EuroSys 2025 serving spot instances". Also opened the registered primary texts directly and inspected the published SkyPilot PDF page 19 (zero-based; printed p.455). Read SkyServe author manuscript v2 HTML sections 5.1 and A.1–A.2. No general discovery search, new citation or final-version upgrade. DOI identities below are from the index; USENIX DOI not located previously.
+
+| ID / linked record | DOI or canonical identity | Decision and relevance | Method and key limitation (existing record unless specified) |
+|---|---|---|---|
+| [P041](../papers/p041-act-2022.md) | 10.1145/3470496.3527408 | Include — lifecycle and local device cost boundary | Architectural carbon model, three-year life and varying fabrication/use electricity; model assumptions rather than a measured PDC footprint. |
+| [P042](../papers/p042-ecofaas-2024.md) | 10.1109/ISCA59077.2024.00042 | Include — energy cost of shared execution | OpenWhisk/Knative cluster frequency experiments; package/DRAM boundary, not entire service or network; author manuscript. |
+| [P043](../papers/p043-faasmeter-2024.md) | 10.1145/3698038.3698531 | Include — shared energy attribution methodology | Server/desktop/Jetson marginal-energy traces, mostly warm starts; similarity is not absolute error and external storage/network omitted. |
+| [P044](../papers/p044-resource-central-2017.md) | 10.1145/3132747.3132772 | Include — resource admission under demand uncertainty | Month-long provider trace simulation, CPU overcommit limited to nonproduction; aggregate utilization and not personal task deadlines. |
+| [P045](../papers/p045-autopilot-2020.md) | 10.1145/3342195.3387524 | Include — elastic allocation comparator context | Production job-day analysis and nonrandomized migration cohort; requested resource slack not billed cost or energy. |
+| [P046](../papers/p046-harvest-vms-2020.md) | [USENIX OSDI](https://www.usenix.org/conference/osdi20/presentation/ambati) | Include — revocable resources and recovery | Azure Hadoop canary plus cost model; population SLO, CPU harvesting and assumed recovery time; not a personal interactive session. |
+| [P047](../papers/p047-online-instance-acquisition-2013.md) | [USENIX ICAC](https://www.usenix.org/conference/icac13/technical-sessions/presentation/wang_wei) | Include — online rent/reserve prior art | Competitive analysis and historical trace-driven demand; homogeneous resources and fixed pricing assumptions, no migration/authority cost. |
+| [P048](../papers/p048-skypilot-2023.md) | [USENIX NSDI](https://www.usenix.org/conference/nsdi23/presentation/yang-zongheng) | Include — cross-provider placement and checkpoint recovery (RQ2/RQ3) | Concurrent training case, persistent checkpoint required; fresh published PDF check below. |
+| [P049](../papers/p049-spotcheck-2015.md) | 10.1145/2741948.2741953 | Include — revocation-aware migration (RQ2) | Nested VM migration measurements plus historical price replay; warning and backup availability assumptions, no continuous six-month measurement. |
+| [P050](../papers/p050-skyserve-2025.md) | 10.1145/3689031.3717459 | Include — correlated revocation and hedged inference availability (RQ1/RQ3 context) | Real AWS serving and separate trace-driven evaluations; request retry not user-state recovery. Fresh author manuscript and artifact metadata inspection below. |
+
+Ten provisional includes, zero excludes, zero pending relevance decisions in this batch; 50 consecutive IDs cumulatively in this series (not an independent or formally certified relevant count).
+
+## Fresh primary-source inspection: P048
+
+[Published PDF](https://www.usenix.org/system/files/nsdi23-yang-zongheng.pdf), Appendix A.2, Figure 11 and Table 5, printed p.455. A single BERT training comparison on V100, 30 epochs, 0.5 GB dataset and 1.5 GB persistent checkpoint, concurrent starts in the same region. Reported total cost / makespan (historical USD/hours): on-demand 61.2/20; single-region spot 21.8/34; AWS/GCP broker 18.4/21. Transfer and checkpoint costs included. Table arithmetic yields 69.9% lower cost and 5% longer makespan than on-demand; 38.2% shorter makespan and 15.6% lower cost than single-region. The paper prose gives about 10% cheaper than single-region; the 15.6% is explicitly derived from the printed rounded table, not a corrected underlying observation. No variance or repeated trial inference. The experiment assumes that the persistent checkpoint can still be retrieved after loss of compute. It does not test loss of storage authority, mobile disconnection or recovery of arbitrary external operations. These are source results, not PDC measurements or present-day prices.
+
+## Fresh P050 artifact feasibility inspection
+
+[Author manuscript v2](https://arxiv.org/html/2411.01438v2), section 5.1: four end-to-end experiments, about 22 hours total and 133k requests, reported total cost USD 4.1k; concurrent AWS systems, Llama-2-70B and OPT-6.7B, respective 100s/20s request timeouts. Retries include failure time. Four experiments do not mean 133k independent failure-domain samples. Final publisher methods not inspected this iteration. Appendix A.1 separates local figure reconstruction from A.2 cloud deployment.
+
+The [author artifact repository](https://github.com/MaoZiming/spothedge_ae/tree/df02263c3c24e598bed93486b79feafdac49bf20) is public and accessible via GitHub metadata. README and requirements inspected. The actual directory listed is [e2e/plot](https://github.com/MaoZiming/spothedge_ae/tree/df02263c3c24e598bed93486b79feafdac49bf20/e2e/plot) (singular), unlike manuscript A.1's e2e/plots; the plural directory returned 404. Three named plotting scripts and a 20,000,535-byte raw-data ZIP are listed. No top-level LICENSE/COPYING in the inspected root; code/data reuse terms not established. Manuscript license does not automatically license the artifact. Dependencies mostly unpinned (including cloud/network-capable packages); no installation, script execution, archive download, or cloud start. README's microbenchmark launch requires cloud; do not run. Figure reconstruction from authors' saved observations, if separately authorized and feasible, is not reproduction of resource preemption experiments or independent PDC validation. Do not adopt artifact or data before licensing, provenance and actual isolation are resolved.
+
+## Interpretation
+
+Compute availability, accessible durable state and authoritative completion are distinct. A provider broker can improve capacity and job makespan in a particular workload, but this is not proof that a person can resume work after losing both an execution resource and its state access. PDC should compare equivalent completed work including staging, retry and recovery costs; this is a candidate measurement consideration, not a new evaluation criterion. No novelty, new hypothesis, baseline selection or experimental claim.
+
+## Status
+
+Index unchanged: 202 screened works, 202 unique normalized titles, 162 distinct populated normalized DOI fields, 157 published-section and 45 author-manuscript-plus-metadata records. Final verified relevant count unknown. H1–H3 unvalidated; zero new experiments, formal proofs and independent reproductions. Next: P051–P060 provisional adjudication unless the human approves milestone transition.
