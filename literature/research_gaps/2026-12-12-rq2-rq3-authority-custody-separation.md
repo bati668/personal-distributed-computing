@@ -1,0 +1,13 @@
+# Provisional gap — separate custody from current authority
+
+Date: 2026-12-12. Starting commit: 908b3c7c318165aada02ed44029f3c50d4bc71aa. Status: untested design and comparison candidate, not a novelty claim or an approved protocol.
+
+Sources: [RFC source inspection](../evidence/2026-12-12-cross-device-authorization-rfcs.md), [P053](../papers/p053-offline-capability-authority-2026.md), [P054](../papers/p054-macaroons-2014.md), [previous disengagement gap](2026-12-12-rq2-rq3-disengagement-custody.md).
+
+Define three separate observations at departure from a borrowed host: (1) durable custody of task inputs/results, (2) ability to reconstruct equivalent execution on another host, (3) current authority for externally visible effects. An intact saved task or an authenticated session does not itself authorize new external effects. Revoking authority does not itself delete copied data.
+
+Conditional reasoning: if an isolated honest verifier has the same local state and receives no fresh information in two histories, one where remote authority revoked a credential and one where it did not, its decision for the same request cannot distinguish those histories (or has the same distribution if randomized). Consequently immediate remote revocation and uninterrupted offline authorization of the same revocable action cannot both be guaranteed under these assumptions. Expiration, reconnecting, an independent trusted channel, or fail-closed policy changes the assumptions or the availability outcome. This is a reasoning sketch, not a checked proof or a claim of novelty; prior work already addresses the trade-off.
+
+Candidate comparison (not a baseline selection): online fresh status checks; cached/expiring credentials; local draft custody with authoritative checks before external effects. Hold workload semantics, failure traces, hardware, review obligations and trust model constant. Record locally recoverable task outcomes separately from externally accepted outcomes, unauthorized effects after revocation, time until authoritative acceptance, and communication/expiry overhead. Include copied data and malicious host as a separate threat case; do not infer deletion or trust from token expiry. A draft-only path must not be credited as equivalent completed external work.
+
+Counterevidence: existing local-first synchronization plus standard OAuth/session controls could achieve equivalent outcomes at equal or lower cost; preparation/reconciliation or restricted actions could erase any gain. No numeric thresholds, workload, implementation, licensing, or formal method adopted; H2/H3 remain unvalidated. No criteria, holdout, baselines or scope changes.
