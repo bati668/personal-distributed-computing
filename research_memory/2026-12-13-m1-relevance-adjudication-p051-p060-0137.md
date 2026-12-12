@@ -1,0 +1,13 @@
+# Iteration — M1 relevance adjudication P051–P060
+
+Date: 2026-12-13 JST. Milestone ID: 1 (open). Starting commit: `66feae6a33e581b78eb3a07c874e5230b7b9ba59`. Additional spending: JPY 0.
+
+Repository access and starting main revision verified through GitHub. Read AGENTS, canonical loop, six governing SSOTs, role/access/promotion policy, three named hypothesis records, full literature index, prior HEAD memory, ten paper cards and associated prior evidence records, implementation status, foundation execution record and historical sandbox probe. Directory enumeration via the file endpoint failed for research_memory, hypotheses/proposed and experiments/runs; known individual records were retrieved instead. No holdout access.
+
+Added [P051–P060 provisional relevance adjudication](../literature/evidence/2026-12-13-m1-relevance-adjudication-p051-p060.md), commit `947f7e518042f55cbe3ad4b350560364316e0307`; checked main and changed filename before recording. Ten provisional includes, 60 consecutive IDs in series; formal verified-relevant count unknown. Index unchanged: 202 unique IDs, 162 unique populated normalized DOI values, 157 full-text relevant-section and 45 author-manuscript plus publication-metadata records. No new works registered.
+
+Fresh official source inspection: P059 USENIX proceedings HTML Section 6–6.2; P060 PVLDB PDF Section 4 and Figure 6, printed pages 189 and 194 visually inspected. Corrected metric interpretation in a new note: P059 normalizes request value, not necessarily transaction count, to the failure-free attainable value. P060 does not include a matched 200-server 2PL run. No source experiment reproduced. Proposed measurement cautions and illustrative stock conflict are not changes to criteria, baselines, or scientific evidence.
+
+Local git ls-remote failed DNS resolution (exit 128); /mnt/data empty, bwrap absent on PATH. No local checkout; check_repository.py not executed. No code changes; run_checks.py not applicable. No fresh sandbox preflight or candidate execution. Prior public synthetic simulator, trace recomputation and bounded-state checks remain infrastructure evidence only; independent evaluator credentials and private holdout unprovisioned per implementation record. .github/workflows returned 404 at start; docs-only commits request skip ci; no cloud provisioning, paid APIs, major publication, protected-path changes or promotion. H1–H3 remain unvalidated; new scientific experiments, independent reproductions and formal proofs: zero.
+
+Output revision is the commit containing this record. Next: P061–P070 adjudication unless M1 transition authorized. Human decisions: M1 closure, comparator/protocol and licensing approval, zero-cost isolated execution and independent evaluation environment.
