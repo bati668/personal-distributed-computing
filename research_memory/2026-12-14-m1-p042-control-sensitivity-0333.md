@@ -1,0 +1,11 @@
+# Iteration — M1 P042 control sensitivity
+
+Date: 2026-12-14 JST. Milestone ID: 1 (open). Starting commit: 306d4a683addb468ea4ecded796146747e5faf52. Additional spending: JPY 0.
+
+Verified public main, read AGENTS, six SSOTs, canonical loop, role/access/promotion policies, full index, H1–H3, latest memory and closure decision note, implementation status, foundation execution and historical sandbox probe. Read P042/P068 cards and prior method records, including the previous P042 comparator audit. No holdout access. Proposed directory and all experiment run listings were not exhaustively enumerated in this iteration.
+
+New [P042 control overhead and sensitivity audit](../literature/evidence/2026-12-14-p042-scheduling-control-sensitivity.md), commit 2b8b178512e32854317909a1c208243b0e586f32, uses a newly located university laboratory copy and rendered pp. 10–13, with new extraction of figures 19–23 and controller overhead. Prior aggregate comparator results not counted as new. P068 MIT bitstream retrieval failed. No index or depth change, no duplicate work registration. Index at start: 202 entries, 162 distinct populated DOI strings, 161 relevant-section full-text labels and 41 manuscript-plus-metadata labels, first 100: 81/19. Uniform verified relevance count unknown; M1 open. H1–H3 unvalidated. Scheduler control overhead is a tentative design caution, not a PDC finding or adopted method.
+
+Local /mnt/data empty; git ls-remote DNS failure (128); bwrap not on PATH. check_repository.py not executed, run_checks.py not applicable to documentation-only changes. No fresh sandbox preflight, candidate execution, new scientific experiment, formal proof or independent reproduction. No code/protected file changes, paid APIs, cloud starts or major publication. Historical sandbox failure and evaluator/credential/holdout gaps remain. Both documentation commit messages request skip ci; no workflow intentionally invoked. Output revision is the commit containing this record.
+
+Next: human review of the existing M1 closure packet; while pending, prioritize finite relevance/provenance verification with new source evidence, not citation growth. Comparator/protocol/licensing and separate evaluation environment remain human decisions. No research direction or criteria change.
