@@ -948,16 +948,20 @@
       "authors_as_recorded": "Ziming Mao, Tian Xia, Zhanghao Wu, Wei-Lin Chiang, Tyler Griggs, Romil Bhardwaj, Zongheng Yang, Scott Shenker, Ion Stoica",
       "doi": "10.1145/3689031.3717459",
       "note_path": "literature/papers/p050-skyserve-2025.md",
-      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "evidence_depth": "full_text_relevant_sections",
       "source_urls": [
         "https://doi.org/10.1145/3689031.3717459",
         "https://arxiv.org/html/2411.01438v2",
-        "https://arxiv.org/abs/2411.01438"
+        "https://arxiv.org/abs/2411.01438",
+        "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2025/Archive/EECS-2025-227.pdf"
       ],
-      "evidence_path": "literature/evidence/2026-12-03-intercloud-recovery.md",
-      "evidence_entry": 3,
+      "evidence_path": "literature/evidence/2026-12-13-p050-proceedings-and-artifact-audit.md",
+      "evidence_entry": 1,
       "screened_on": "2026-12-03",
-      "independently_reproduced": false
+      "independently_reproduced": false,
+      "prior_evidence_path": "literature/evidence/2026-12-03-intercloud-recovery.md",
+      "prior_evidence_entry": 3,
+      "last_reviewed_on": "2026-12-13"
     },
     {
       "id": "P051",

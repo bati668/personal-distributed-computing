@@ -4,7 +4,7 @@
 - Year: 2025
 - Publication: EuroSys 2025
 - DOI: 10.1145/3689031.3717459
-- Evidence depth: `preprint_full_text_relevant_sections_published_metadata`
+- Evidence depth: `full_text_relevant_sections` (2026-12-13 university-hosted proceedings-formatted copy; previous depth retained in linked historical record)
 - Screened: 2026-12-03
 - Independently reproduced: no
 - Provenance: [review record, entry 3](../evidence/2026-12-03-intercloud-recovery.md)
@@ -16,3 +16,7 @@ Author manuscript v2, section 5: simultaneous AWS experiments compare Llama-2-70
 - [Source 1](https://doi.org/10.1145/3689031.3717459)
 - [Source 2](https://arxiv.org/html/2411.01438v2)
 - [Source 3](https://arxiv.org/abs/2411.01438)
+
+## 2026-12-13 follow-up
+
+[Proceedings-copy and artifact audit](../evidence/2026-12-13-p050-proceedings-and-artifact-audit.md): inspected university-hosted PDF with matching proceedings DOI and pages 159–175; ACM-hosted file equivalence unverified. Earlier final-text access limitation is preserved above as historical provenance. No new work or reproduction.

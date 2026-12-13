@@ -1,0 +1,11 @@
+# Iteration — M1 P050 source remediation
+
+Date: 2026-12-13 JST. Milestone ID: 1 (open). Starting main: `885aba6c95e01fe8bc4eb5a659f44f94024eb23e`. Additional spending: JPY 0.
+
+Verified public repository access and main revision; read AGENTS, loop, vision/questions/strategy, constitution, criteria, milestones, access/promotion/role policies, full literature index, H1–H3, recent memory, prior first-100 audit, closure packet, implementation status, foundation execution and historical sandbox probe. No holdout access.
+
+Added [P050 proceedings and artifact audit](../literature/evidence/2026-12-13-p050-proceedings-and-artifact-audit.md); university archive embeds the 17-page conference-formatted paper; relevant page images examined. Updated P050 card/index depth preserving prior source pointer and identity. New distinct works 0; total 202, populated distinct DOI 162, published relevant-section labels 159 and manuscript/metadata 43 (first 100: 80/20). Prior provisional inclusion adjudications 100; formal verified-relevance count unknown. Figure 9 shows lower-cost but high-failure spot-only alternatives; no causal or general productivity claim. The artifact raw archive is listed, not downloaded; no explicit root LICENSE found. No external code/data adoption or execution.
+
+Local /mnt/data has no checkout; git ls-remote failed DNS (exit 128); bwrap absent from PATH. check_repository.py not run; no code changes, run_checks.py not applicable. No fresh sandbox preflight, candidate execution, scientific experiment, independent reproduction, formal proof or H1–H3 validation. Historical public infrastructure tests are not independent; evaluator separation/private holdout remain absent. No paid API or cloud provisioning, no protected paths modified, no promotion or major publication. Documentation-only commit requests skip ci. Output revision is the commit containing this entry.
+
+Next: target an unremediated central source from the first-100 queue (e.g. P039 or P042) or prepare bounded residual review; avoid repeated identical failed requests. Human review of M1 closure, protocol/comparator/license and independent evaluator environment remains pending. No direction or criteria change.
