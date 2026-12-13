@@ -1,0 +1,11 @@
+# Iteration — M1 P068 runtime-version and file-state boundary
+
+Date: 2026-12-14 JST. Milestone ID: 1 (open). Starting revision: `d00385a31ca8928f6a62f035f1386e86a66e665e`. Additional spending: JPY 0.
+
+Verified main, AGENTS, canonical loop, six SSOTs, role/access/promotion policies, literature index, H1–H3 and proposed directory, recent memory entries and closure packet, P068 paper card and previous participant/version evidence, implementation status, foundation execution, historical sandbox probe, public run directories and v2 manifest. No holdout access. Selected P068 pinned modern artifact inspection rather than repeating failed MIT deposit retrieval. New [evidence note](../literature/evidence/2026-12-14-p068-runtime-version-and-file-boundary.md) records upstream v4.2.0 revision, license and build prerequisites, v4.0.0 image-format incompatibility, and conditional file truncation/overwrite behavior at restart. No source code copied or executed; no publication-version upgrade. Other search leads (EdgeShard, HEXO, Mobisnap) were not pursued after identifying existing reviews.
+
+Index unchanged: 202 entries, 162 distinct populated DOI strings, 161 published relevant-section labels and 41 manuscript-plus-metadata labels; first 100: 81/19. Prior provisional inclusions 100, uniform verified relevance count unknown. No new indexed work or independent reproduction flags. H1–H3 remain unvalidated. No new scientific experiment or formal proof.
+
+Local /mnt/data has no checkout; git ls-remote DNS failure (128); bwrap absent from PATH. check_repository.py not run; documentation-only iteration, run_checks.py not applicable. No fresh sandbox preflight or candidate execution. Historical sandbox failure and missing independent evaluator credentials/environment and private holdout remain. Repository workflow-directory lookup returned 404; documentation commit requests skip ci, no workflow deliberately invoked. No paid API, cloud provisioning, protected-path change, promotion or major publication. Output revision is the commit containing this record.
+
+Next: human review of M1 closure packet; while open, prioritize finite nonredundant relevance/provenance checks. Future protocol/comparator/licensing approval and independent evaluation isolation remain human decisions. No research direction or criteria change.
