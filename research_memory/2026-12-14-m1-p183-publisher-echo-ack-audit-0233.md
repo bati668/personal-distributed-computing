@@ -1,0 +1,11 @@
+# Iteration — M1 P183 publisher evidence reconciliation
+
+Date: 2026-12-14 JST. Milestone ID: 1 (open). Starting revision: 169769d0585dc2102a82161dd5a9e32dcb39fe66. Additional spending: JPY 0.
+
+Read main, AGENTS, canonical loop, six SSOTs, roles/access/promotion policies, full index, H1–H3 and proposed directory, latest memory, first-100 audit, prior closure packet, P183/P177 cards and relevant prior evidence, implementation status, foundation execution and historical sandbox probe, experiment run listing. No holdout access.
+
+Selected P183 because official PDF access was recorded earlier but not reflected in the paper card/index. Added [publisher and echo-ack audit](../literature/evidence/2026-12-14-p183-publisher-echo-ack-audit.md), updated P183 card and index, no new work. New official proceedings-volume source text corroborates the identity; individual publisher PDF images checked. Recorded the post-original-evaluation echo-ack change and the distinction between receipt, observed effect, and durable outcome; also recorded variance limitations. P177 metadata corroborated; no new method-depth evidence. Index: 202 IDs, 162 populated distinct DOI strings; published-section labels 160 -> 161, manuscript-plus-metadata 42 -> 41. First 100 remain 81/19, 100 provisional inclusions. Uniform verified relevance count unknown. H1–H3 remain unvalidated.
+
+Local /mnt/data has no checkout; git ls-remote DNS failed (exit 128), bwrap absent from PATH. check_repository.py not run; no code changes, run_checks.py not applicable. No fresh sandbox preflight or candidate execution. Historical sandbox failure and evaluator/credential/holdout gaps remain. Public synthetic and finite-state checks are infrastructure only. Workflow directory lookup returned 404; documentation commit requests skip ci. No paid API, cloud provisioning, protected-path changes, promotion, or major publication. Output revision is the commit containing this record.
+
+Next: human review of the finite M1 closure packet, or nonredundant primary-source/provenance reconciliation (only new access evidence); later comparator/protocol/licensing approval and independent evaluation environment. No research direction or criteria change.
