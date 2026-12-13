@@ -1,0 +1,24 @@
+# P075 — versioned Chiwawa artifact and recovery-semantics audit
+
+Date: 2026-12-13 JST. Milestone ID: 1 (open). Starting revision: 02552b383292cb375d3ee6073d2f8814b98a4f0a. Additional spending: JPY 0. Follow-up to [P075](../papers/p075-self-hosted-wasm-checkpoint-2025.md) and the [December 10 cost analysis](2026-12-10-rq2-wasm-portability-cost-envelope.md); this audit adds a pinned, more recent artifact documentation check, not another work or a repeat of the cost envelope.
+
+## Sources and selection
+Targeted searches: "Self-Hosted WebAssembly Runtime for Runtime-Neutral Checkpoint/Restore Nakata Matsubara Chiwawa"; "Chiwawa Nakata Matsubara WebAssembly checkpoint restore github release artifact 3778040"; "10.1145/3774898.3778040 pdf". Include existing indexed work and its author-linked software documentation; do not count alternate versions, posters or software documentation as new papers. Not an exhaustive search. 
+- DOI https://doi.org/10.1145/3774898.3778040 ; author's publication listing https://www.chikuwa.it/ identifies the reviewed December 2025 workshop. Direct ACM PDF and official arXiv PDF retrieval failed. Author manuscript mirror https://arxiv.cnoctave.top/pdf/2611.27225 (arXiv:2611.27225v1, displayed six pages), sections 4–7, page images 3–6 (one-based) inspected. The first page explicitly identifies it as an author version, not the version of record. No depth upgrade.
+- Author software https://github.com/oss-fun/chiwawa ; main observed at 8bf562b16908e19d2b3b13b2fa577534c0d5e547 (committer date 2026-12-01 UTC). Read pinned [migration documentation](https://github.com/oss-fun/chiwawa/blob/8bf562b16908e19d2b3b13b2fa577534c0d5e547/doc/migration.md) blob 84ca89ce8acc26757028f8c31d6c0cbf493b8554; [LICENSE](https://github.com/oss-fun/chiwawa/blob/8bf562b16908e19d2b3b13b2fa577534c0d5e547/LICENSE) blob b61972295d6a5a81a39e1718fdf63c08b5570eb6; [Cargo.toml](https://github.com/oss-fun/chiwawa/blob/8bf562b16908e19d2b3b13b2fa577534c0d5e547/Cargo.toml) blob 2ea4684e05e5c464aabb2726e14a120416797449. Top-level MIT license text and manifest agree. Transitive dependency licenses, publication-era revision, build and actual runtime behavior not verified. No adoption.
+
+## Paper and later artifact are different evidence
+The paper uses a Xeon Silver 4208/32 GB/Ubuntu 22.04.4 testbed. Section 6.1 reports 50 repetitions of two CPU benchmarks (nested Wizard as comparator); section 6.2 compares SQLite with direct Wasmtime 32 on 100 entries; section 6.3 instead snapshots after 1,000 inserts. These conditions must not be pooled. Section 7 explicitly leaves OS-resource recovery open. The paper's section 4.3 also delegates isolation to the outer runtime, trading away guest-level checks; it does not establish trustworthy checkpoint contents for untrusted guest applications.
+
+The newer pinned documentation describes reopening files with saved offsets and reconstructing socket descriptors, including multi-threaded state capture. This supersedes the blanket statement that the current artifact does not attempt OS-resource restoration; it does NOT change what the paper demonstrated. Documented remaining limitations (not independently reproduced):
+- Runtime-modified Wasm tables are not serialized.
+- A TCP peer observes a new connection; accepted sockets and queued socket data are not preserved. File paths and preopened directory configuration must correspond.
+- An input completed during snapshot writing can be consumed without its return being preserved. Replay restarts a pending timeout; a polling-only build cannot detect a trigger until a blocking host call returns.
+- Reopening a resource can fail; post-restore hooks are constrained by locks held at the interruption point.
+
+Consequently equal descriptor numbers, an executable restored module, and the same observable application history are distinct claims. No extrapolation from documentation to actual correctness, cross-host latency or security.
+
+## Candidate oracle notes (not a protocol or new criterion)
+For a future bounded H2/H3 comparison, test guest table changes, versioned file identity/content and offset, peer-visible sequence numbers across reconnection, durable application input custody at interruption, and timeout semantics. A result that only resumes execution but loses a previously consumed message is not necessarily a semantically equivalent result. Match the existing H2/H3 requirements and compare ordinary application-level recovery rather than assume a new algorithm is necessary. These are provisional observations, not new thresholds or a selected baseline. The [existing gap](../research_gaps/2026-12-04-portable-runtime-checkpoint-gaps.md) remains provisional.
+
+New distinct works 0. No experimental execution, independent reproduction, proof, hypothesis promotion, major claim, or change to the index/criteria.
