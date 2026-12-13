@@ -99,20 +99,22 @@
       "doi": "10.1109/2.16",
       "doi_verification": "dblp_and_publication_metadata_confirmed",
       "note_path": "literature/papers/p005-sprite-os-1988.md",
-      "evidence_path": "literature/evidence/2026-12-04-amoeba-sprite-method-review.md",
-      "evidence_entry": 3,
-      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "evidence_path": "literature/evidence/2026-12-14-p005-journal-migration-durability-audit.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
       "source_urls": [
         "https://doi.org/10.1109/2.16",
         "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1987/6229.html",
         "https://dblp.org/rec/journals/computer/OusterhoutCDNW88.html",
-        "https://cseweb.ucsd.edu/~voelker/cse221/papers/sprite-ieee-computer88.pdf"
+        "https://cseweb.ucsd.edu/~voelker/cse221/papers/sprite-ieee-computer88.pdf",
+        "https://www.cs.jhu.edu/~huang/cs718/spring20/readings/sprite.pdf",
+        "https://web.stanford.edu/~ouster/cgi-bin/publications.php"
       ],
       "screened_on": "2026-12-03",
       "independently_reproduced": false,
       "prior_evidence_path": "literature/evidence/2026-12-03-state-and-interactivity.md",
       "prior_evidence_entry": 1,
-      "last_reviewed_on": "2026-12-04"
+      "last_reviewed_on": "2026-12-14"
     },
     {
       "id": "P006",
