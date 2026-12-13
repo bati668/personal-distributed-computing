@@ -1,0 +1,13 @@
+# Iteration — M1 P073 migration dependency audit
+
+Date: 2026-12-13 JST. Milestone ID: 1 (open). Starting revision: `04be1a7280cd68d64f3b7f7b3bc3295942754f7e`. Additional spending: JPY 0.
+
+Verified GitHub repository/main and read AGENTS, pinned canonical loop, vision/questions/strategy, constitution, criteria, milestones, access/roles/promotion, index, H1–H3, recent P058/P078 memory, P073 card, original evidence, P071–P080 provisional adjudication, portable-runtime gap, implementation status, experiment listings, foundation execution record, historical sandbox probe and public run manifest. No holdout content read.
+
+Selected P073 as queued in the previous iteration. Added [source audit](../literature/evidence/2026-12-13-p073-migration-dependency-audit.md). Reinspected accepted manuscript pages and figures, distinguishing destination resumption from source release, post-resume costs and workload-dependent migration effects. Recorded counterexample to equating throughput and energy-efficiency improvement (NPB-MG-40itr, three-board configuration). DOI resolver and Manchester PDF direct access failed; no final publisher version confirmed. No new distinct work or index category upgrade.
+
+Starting index: 202 distinct IDs; 162 DOI-populated records; 159 full_text_relevant_sections and 43 preprint_full_text_relevant_sections_published_metadata; first 100: 80/20. Previously recorded 100 provisional adjudications; formal verified relevant count unknown. Index unchanged.
+
+Local /mnt/data has no checkout; git ls-remote failed to resolve github.com (exit 128), bwrap not found on PATH. Repository checker not executed. No code changes; run_checks.py not applicable. No fresh sandbox preflight or candidate execution. Public foundation manifest records 48 workloads and 96 checked policy runs historically, not new samples or scientific H3 validation. No new PDC experiment, independent reproduction, proof, H1–H3 validation or promotion. Independent evaluator and private holdout remain unprovisioned per existing evidence. No protected-path changes, paid API or cloud provisioning. Documentation-only commit requests skip ci; output revision is the commit containing this memory.
+
+Next: P075 runtime-neutral checkpointing or another first-100 unresolved work with a fresh access route; do not repeatedly query the same blocked P073 publisher route. Human decisions remain M1 closure, comparison protocol, licensing and independent evaluation arrangements. No research direction, budget or criteria changed.
