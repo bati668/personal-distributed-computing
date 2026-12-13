@@ -15,3 +15,7 @@ Publisher abstract and 2024 preprint v1 sections 4–5 inspected, not the final 
 
 - [Source 1](https://ieeexplore.ieee.org/abstract/document/11169709)
 - [Source 2](https://arxiv.org/html/2411.02829v1)
+
+## 2026-12-13 version-specific follow-up
+
+The June 2025 author manuscript v2, sections III–IV and Tables I–II, was inspected; publisher text remains inaccessible. See [version and resource audit](../evidence/2026-12-13-p023-p024-version-and-resource-audit.md). The timing comparison uses A100 hardware at both tiers, and standalone BoolQ exact match is lower than cloud-only. The evidence category and work identity remain unchanged.
