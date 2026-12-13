@@ -1,0 +1,11 @@
+# Iteration — M1 relevance adjudication P111–P120
+
+Date: 2026-12-14 JST. Milestone ID: 1 (open). Starting revision: `69dfcef6805c5787ece87bcd0512b1f483ee9789`. Additional spending: JPY 0.
+
+GitHub main access verified. Read AGENTS, canonical loop, all six SSOTs, researcher/access/promotion policies, index, H1–H3, recent memory names and latest record, prior P101–P110 tranche, closure packet, ten cards and six historical method reviews. Read implementation status, foundation execution record, historical sandbox probe and v2 manifest and public run directory names; did not re-read every historical run artifact. No holdout access. Selected next supplemental tranche, no duplicate tranche found.
+
+[New evidence](../literature/evidence/2026-12-14-m1-relevance-adjudication-p111-p120.md): ten provisional relevance judgments, fresh P112 and P115 source checks, and illustrative arithmetic from the P115 analytical model at constant 80% nominal availability. Distinguish fixed demand from redrawn attempt demand; no empirical or simulated results. Eight judgments use existing method reviews. P112 subjective burden and observed performance are different endpoints. Neither result establishes novelty. No indexed work added or depth upgraded; 202 entries, 162 distinct populated DOI strings, 161 published-section labels, 41 manuscript-plus-metadata labels; first 100 81/19. 120 provisional relevance judgments, uniformly verified relevant count unknown. H1–H3 remain unvalidated.
+
+Local /mnt/data empty; git ls-remote failed DNS (exit 128); bwrap absent on PATH. check_repository.py not executed (no checkout); no code changes, run_checks.py not applicable. No new candidate execution or sandbox preflight; historical host failure, unseparated evaluator credentials and missing private holdout unchanged. .github/workflows lookup at start returned 404; docs commit requests skip ci. No cloud provisioning, paid API, protected path change, promotion or major publication. Output revision is the commit containing this record.
+
+Next: pending human review of M1 closure packet; if still open continue bounded relevance/provenance checks without increasing raw paper counts. Human decisions: M1 closure or remediation, comparator/protocol/license approval, independent isolation. No change in research direction or evaluation criteria.
