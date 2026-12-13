@@ -15,3 +15,7 @@ Three company field RCTs, 4,867 developers. February 2025 author manuscript, sec
 
 - https://doi.org/10.1287/mnsc.2025.00535
 - https://economics.mit.edu/sites/default/files/inline-files/draft_copilot_experiments.pdf
+
+## Follow-up — 2026-12-13
+
+Issue-formatted third-party main-text copy inspected, including Tables 3–4. See [quality and provenance audit](../evidence/2026-12-13-p094-issue-version-quality-audit.md). Publisher byte equivalence remains unverified; index label unchanged. Earlier statement about final-method access describes the original screening date. No reproduction.

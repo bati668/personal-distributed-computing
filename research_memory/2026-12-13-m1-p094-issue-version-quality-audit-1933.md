@@ -1,0 +1,13 @@
+# Iteration — M1 P094 issue-version quality audit
+
+Date: 2026-12-13 JST. Milestone ID: 1 (open). Starting revision: b3c940a850473cd710d5c7cf8b8d5e1d6e6cd401. Additional spending: JPY 0.
+
+Verified main and read AGENTS, canonical loop, governing SSOTs, roles/access/promotion, full index, H1–H3, recent memory, M1 closure packet, P072/P094 paper cards and relevant prior evidence, implementation status, foundation execution, public experiment listings and historical sandbox probe. No holdout access.
+
+Attempted a local HEAD request to the P072 Zenodo experiment archive, failed DNS; no bytes retrieved. Selected the available alternative P094 source under M1 rather than repeating the earlier artifact metadata audit. Added [issue-version quality audit](../literature/evidence/2026-12-13-p094-issue-version-quality-audit.md) and appended a dated cross-reference to P094's card. Newly found issue-formatted third-party PDF, printed pages 9408, 9414 and 9415 visually checked; publisher metadata agrees but byte identity and hosting provenance unresolved. The main text distinguishes increased PR production from mixed quality outcomes and missing quality measurements in zero-PR weeks. No evidence-depth upgrade or new distinct work; existing index remains intact. Source results and descriptive interval calculation are not a PDC experiment.
+
+Recounted index: 202 distinct IDs, 162 distinct populated DOIs, 159 full-text-section labels and 43 manuscript-plus-metadata labels; first 100: 80 full-text-section labels. Prior provisional adjudications: 100; formal verified-relevance count unknown. H1–H3 remain unvalidated.
+
+Local /mnt/data has no checkout; git ls-remote failed DNS; bwrap absent on PATH. check_repository.py not executed; no infrastructure code change, run_checks.py not applicable. No new actual sandbox probe, candidate execution, scientific experiment, independent reproduction or formal proof. Existing synthetic execution and finite-state checks remain infrastructure evidence only. Independent evaluator environment/credentials and private holdout unprovisioned per status record. Workflow directory query returned 404; documentation commit requests skip ci. No paid API, cloud provisioning, protected-path changes, promotion or major publication.
+
+Output revision is the commit containing this entry. Next: another unresolved first-100 source with a viable new access route (P092/P093 or P061 after checking earlier evidence), rather than repeated failed archive requests. Human decisions remain M1 closure, comparator/protocol/licensing and independent evaluation environment. No criteria, scope or milestone changes.
