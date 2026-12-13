@@ -1,0 +1,11 @@
+# Iteration — M1 P076 artifact selection audit
+
+Date: 2026-12-13 JST. Milestone ID: 1 (open). Starting revision: `ded69c75d89413228b1445e4b2837256ff4b2f6e`. Additional spending: JPY 0.
+
+Verified repository and main revision, read AGENTS, canonical research loop, six SSOTs, roles, access/promotion policies, full literature index, H1–H3, proposed directory, recent memory/evidence listings, latest memory, prior first-100 traceability audit, P076 card and original review/adjudication, implementation status, foundation execution and historical sandbox probe. No holdout access.
+
+Selected a bounded P076 artifact audit because the remaining manuscript-depth queue includes this work and the prior notes did not establish upstream artifact licensing or failure-selection semantics. [Evidence](../literature/evidence/2026-12-13-p076-wanco-artifact-selection-audit.md) pins the upstream revision, identifies the benchmark license exception and retry-until-success scripts, and records descriptive median checks from two public author CSV files. No upstream code executed or redistributed. Original publisher full-text and exact publication artifact identity remain unavailable; no index upgrade. Recount: 202 unique indexed IDs, 162 distinct populated DOIs as recorded; 159 full-text relevant-section labels and 43 manuscript-plus-metadata labels; first 100: 80 and 20. New registered works 0; formal verified-relevance count unknown; prior 100 provisional includes.
+
+Local /mnt/data has no checkout; git ls-remote failed DNS (128); bwrap absent from PATH. check_repository.py not run; no code changes, run_checks.py not applicable. No fresh sandbox probe or candidate execution. Historical public simulator, trace, descriptive stats and finite checks are infrastructure evidence only. Independent evaluator and credentials separation, private holdout not provisioned per status. Workflow directory returned 404; commit requests skip ci. No paid APIs, cloud startup, protected edits, promotion or major publication.
+
+Output revision is the commit containing this entry. Next: finite outstanding-evidence summary for human M1 decision, or remaining central comparator with a genuinely new source path (P001/P005). Human decisions: M1 closure, comparison protocol, licensing and independent evaluation setup. No scope, criteria or milestone changes.
