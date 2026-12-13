@@ -1,0 +1,17 @@
+# P042 — Scheduling control overhead and sensitivity
+
+Date: 2026-12-14 JST. Milestone ID: 1. Starting revision: 306d4a683addb468ea4ecded796146747e5faf52. Additional spending: JPY 0.
+
+## Search and provenance
+
+Queries: "EcoFaaS Rethinking the Design of Serverless Environments for Energy Efficiency ISCA 2024 PDF publication IEEE energy idle"; "DMTCP transparent checkpointing cluster computations desktop 2009 published version MIT open access pdf". Existing identities only; zero new works. Targeted remediation, not an exhaustive search. [P042 card](../papers/p042-ecofaas-2024.md), DOI 10.1109/ISCA59077.2024.00042; [institutional metadata](https://experts.illinois.edu/en/publications/ecofaas-rethinking-the-design-of-serverless-environments-for-ener/), ISCA 2024, pp. 471–486. [New laboratory-hosted source](https://iacoma.cs.uiuc.edu/iacoma-papers/isca24_2.pdf), 16 pages numbered 1–16; relevant pages 10–13 visually checked. Prior [comparator audit](2026-12-13-p042-comparator-and-energy-boundary.md) already covers aggregate latency/energy and is not a new result here. Laboratory source agrees with those results; it is not verified as publisher-paginated or byte-identical. Keep existing access-depth category. P068 [MIT final-version metadata](https://dspace.mit.edu/entities/publication/4139cf19-6475-4d72-be17-2fef3984a682) exposes an MD5 and a bitstream link, but the download failed; no change to P068 evidence depth or new method claim.
+
+## New extraction: Sections VIII-D and VIII-E (figures 19–23)
+
+The paper reports approximately 10 ms to solve its deadline allocation problem (2–20 functions and 2–10 frequency levels), every 5 s in the background. Its node controller changes frequencies with root privileges. In the 20-server, one-hour medium-load sensitivity study, both very frequent (0.1 s) and stale updates incur additional energy; the authors choose 5 s for delay/power-table refresh and 2 s for pool refresh. These are source-specific tuning choices, not a PDC threshold.
+
+For the workload trace in Fig. 12, the 300 MHz frequency step yields 1–6 core pools on a 20-core node. Relative to that configuration, 50 MHz steps (up to ten pools) increase energy by 9% and tail latency by 6%; 600 MHz steps (up to four pools) increase energy by 16% with similar tail latency. Figure 19's imposed positive execution-time prediction errors are not naturally observed prediction errors: at 80% overprediction, energy increases 22%, 16%, and 8% versus the no-error condition under low, medium, and high load respectively (one-hour runs, 20 servers). Figure 23 varies colocated functions on one server at fixed medium load; energy rises with colocation in the studied configurations. No raw data, variance estimate, controller license or independent reproduction verified.
+
+## Provisional interpretation
+
+A PDC resource scheduler should not assume that more frequent placement decisions or more granular allocation always improve efficiency. Candidate accounting would include observation, planning, control-plane work, movement, and useful-work costs; coarse allocation may waste resources, while finer allocation may fragment capacity. This is an analogy from a homogeneous server CPU-frequency controller, not evidence of the same optimal periods or effects for heterogeneous mobile/edge/cloud placement. User-held devices, WAN, durable state transfer, and human review were not the experimental subjects. No new scientific comparator, evaluation rule, or novelty claim; no code execution or adoption.
