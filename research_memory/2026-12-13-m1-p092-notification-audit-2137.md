@@ -1,0 +1,11 @@
+# Iteration — M1 P092 notification audit
+
+Date: 2026-12-13 JST. Milestone ID: 1 (open). Starting revision: `5cdb40aeb8d09c35cfdc0a874e5d7f575f333749`. Additional spending: JPY 0.
+
+Verified repository access, main, AGENTS, research loop, governing SSOTs (constitution, vision, questions, strategy, criteria, milestones), roles/access/promotion, literature index, H1–H3, latest memory, closure packet, P091–P100 adjudication, P092 card and historical evidence, implementation status, foundation execution record and historical sandbox probe. No holdout access.
+
+Selected P092 as planned: author PDF methods/results and three page images reviewed; publisher copy inaccessible. [Evidence](../literature/evidence/2026-12-13-p092-notification-observation-audit.md), committed as `27eaa85653f54feacbadd48fecd6d00d5f7f5f3c`, records abstract/results discrepancy (63.5 vs 65.3), incomplete viewing-route counts and operational definition of viewing. No raw data or causal estimates. Distinguish remote execution completion, notification delivery, actual attention and verified task completion for RQ1. No new papers or depth upgrades; index recount 202 distinct IDs, 162 distinct nonempty normalized DOIs, 159 full-text relevant-section labels, 43 manuscript-plus-metadata labels; first 100: 80 and 20. Provisional adjudications 100; formally verified relevance unknown.
+
+Local /mnt/data has no checkout; git ls-remote failed DNS (exit 128), bwrap absent from PATH. check_repository.py not run; no code changes, run_checks.py not applicable. No fresh sandbox preflight, candidate execution, new scientific experiment, proof or independent reproduction. H1–H3 remain unvalidated. Public synthetic suite and bounded checks are infrastructure only. Independent evaluator credentials/environment and private holdout unprovisioned according to implementation status. Workflow path returned 404; documentation commits request skip ci. No paid APIs, cloud startup, protected changes or promotion.
+
+Output revision is the commit containing this entry. Next: inspect P093 observation denominator/selection or a different unresolved first-100 source with substantive new evidence rather than repeating inaccessible publisher requests. Human decisions: M1 closure, comparator/protocol/licensing, independent evaluator provisioning. No change to scope or criteria.
