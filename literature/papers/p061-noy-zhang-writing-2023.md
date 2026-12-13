@@ -15,3 +15,7 @@
 
 - [Source 1](https://doi.org/10.1126/science.adh2586)
 - [Source 2](https://shakkednoy.com/Noy%20Zhang%20NBER%20SI.pdf)
+
+## 2026-12-13 follow-up
+
+[Estimand and artifact audit](../evidence/2026-12-13-p061-estimand-and-artifact-audit.md): issue-formatted third-party PDF reveals raw Figure 1 time means 27/17 min, distinct from the reported 11-minute effect; fixed-time arm, clustering and artifact access limits recorded. Existing evidence-depth category retained.
