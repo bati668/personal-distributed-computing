@@ -3934,6 +3934,25 @@
       ],
       "screened_on": "2026-12-15",
       "independently_reproduced": false
+    },
+    {
+      "id": "P207",
+      "title": "The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers",
+      "year": 2025,
+      "authors_as_recorded": "Hao-Ping (Hank) Lee, Advait Sarkar, Lev Tankelevitch, Ian Drosos, Sean Rintel, Richard Banks, Nicholas Wilson",
+      "doi": "10.1145/3706598.3713778",
+      "doi_verification": "institutional_publication_metadata_and_author_pdf",
+      "note_path": "literature/papers/p207-lee-critical-thinking-genai-2025.md",
+      "evidence_path": "literature/evidence/2026-12-15-p207-review-effort-measurement.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1145/3706598.3713778",
+        "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/",
+        "https://www.microsoft.com/en-us/research/wp-content/uploads/2025/01/lee_2025_ai_critical_thinking_survey.pdf"
+      ],
+      "screened_on": "2026-12-15",
+      "independently_reproduced": false
     }
   ]
 }
