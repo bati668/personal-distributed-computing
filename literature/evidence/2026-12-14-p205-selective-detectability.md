@@ -1,0 +1,21 @@
+# P205 — selective detectability and recovery-state identity
+
+Date: 2026-12-14 JST. Milestone ID: 1 (open). Starting revision: `f3b9cd5724edc10ae4daef23edcaefd3a7b2e737`. Additional spending JPY 0.
+
+## Search and inclusion
+
+Targeted queries: "RIFL implementing linearizability at large scale and low latency RPC exactly once Lee Ousterhout SOSP 2015 DOI client lease completion records migration"; "detectable recoverability persistent memory recoverable linearizability operation outcome detectability response lost paper Attiya Ben Baruch Hendler"; "Detectable Sequential Specifications for Recoverable Shared Objects DISC 2021 Dagstuhl DOI Li". RIFL is already P028, and its earlier retention review was read; do not count it or repeat that assessment. Select one new primary conference work relevant to the correctness and cost of outcome recovery. This is known-item/citation discovery, not exhaustive searching or an exclusion ledger. Title/DOI normalization against all 204 existing rows yields no match for P205; no alternate versions added.
+
+## Entry 1 — P205
+
+Li and Golab, DISC 2021, [publisher metadata](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2021.29), [published PDF](https://drops.dagstuhl.de/storage/00lipics/lipics-vol209-disc2021/LIPIcs.DISC.2021.29/LIPIcs.DISC.2021.29.pdf), DOI 10.4230/LIPIcs.DISC.2021.29. Inspected sections 1, 2.1–2.2, 3.3–3.4 and 4; visually checked PDF pages 4, 5 and 12 (zero-based), Figures 1, 2 and 5. Published-paper CC BY 4.0 license is metadata, not a software adoption decision.
+
+The detectable sequential specification (DSS) distinguishes intent declaration, effect execution and outcome inspection. The latter reads the most recently prepared operation for a process, rather than forcing the operation to complete. Repeating identical operations can make the returned context ambiguous; section 2.1 discusses adding a disambiguating argument and a restricted parity example. Theorem 1 states strict linearizability and lock-freedom for the DSS queue; the detailed analysis is omitted from the paper. No proof independently checked.
+
+Section 4: 20-core 2.1 GHz Xeon, Optane DCPMM App Direct, Ubuntu 20.04, g++ 9.3.0, PMDK 1.8, O0 compilation, turbo disabled. Initial queue 16 nodes; up to 20 threads alternate enqueue/dequeue for 30 seconds, 10 runs per plotted point, sample SD under 2% of the mean. Figure 5a: non-detectable DSS throughput nearly three times detectable at low parallelism; curves approach each other at 20 threads. Runs deliberately exclude failures and do not invoke outcome resolution. Figure 5b compares detectable implementations, with authors acknowledging room for optimizing their log comparator. These are source results, not PDC measurements.
+
+## Bounded implication (reasoning only)
+
+A worker that prepares operation A, executes it and departs before its result is durably observed may be replaced by a worker using the same logical process context. If the latter prepares B before recovering A, the abstract DSS slot for that process is overwritten. Therefore latest-operation detectability is not an arbitrary historical receipt lookup. This follows from Figure 1's preparation transition; it does not imply a defect in DSS under its intended client protocol. Repeated indistinguishable operations also require disambiguation, explicitly addressed in the source. Compare with [P028 retention and identity](2026-12-08-rq2-rq3-rifl-retention.md) and [stale retry gap](../research_gaps/2026-12-11-rq2-rq3-stale-retry-outcome-boundary.md).
+
+Possible competing explanation: serializing unresolved operations per logical client, using stable operation identifiers, or retaining multiple receipts in an ordinary durable store suffices. Optional detectability is already prior art. A PDC evaluation would have to distinguish an operation whose effect survived from one whose response remains discoverable and report preparation/retention overhead, including the loss of parallelism from serialization. No new acceptance criterion, selected baseline or hypothesis status change. Shared memory and surviving persistent media are not equivalent to loss of a borrowed host or a WAN partition. No code downloaded or executed; no independent reproduction or formal verification.

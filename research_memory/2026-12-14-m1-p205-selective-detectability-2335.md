@@ -1,0 +1,11 @@
+# Iteration — P205 selective detectability
+
+Date: 2026-12-14 JST. Milestone ID: 1 (open). Starting revision: `f3b9cd5724edc10ae4daef23edcaefd3a7b2e737`. Additional spending JPY 0.
+
+Verified GitHub main and read AGENTS, canonical loop, six SSOTs, role/access/promotion policy, H1–H3, complete index, P204 latest memory, closure consolidation, RIFL prior evidence and related gap, implementation status, foundation execution record, run directory listing and historical sandbox probe. No holdout retrieval. No protected path modification.
+
+[Evidence](../evidence/2026-12-14-p205-selective-detectability.md) and [P205](../literature/papers/p205-li-golab-detectable-sequential-specifications-2021.md). RIFL already indexed as P028; its retrieval was not counted. One distinct DISC 2021 work added after normalized DOI/title deduplication, with publisher PDF relevant sections and figures inspected. Previous rows semantically unchanged: 205 distinct screened works, 165 populated DOI entries, 162 published-section and 43 manuscript/metadata labels. The first 202 have sequential provisional adjudication; P203–P205 individually screened. Uniform verified relevance count unknown. Selective detectability and latest-operation resolution are established prior art; illustrative overwritten recovery context is analysis only, not a new theorem or experiment. H1–H3 unchanged and unvalidated. No promotion, independent reproduction, scientific execution or new proof.
+
+No checkout in /mnt/data, git ls-remote failed DNS resolution (128), bwrap absent from PATH. Repository checker not executed; run_checks.py not applicable (documentation/index only). No fresh isolation preflight or full historical hash audit. Historical failure and absence of independent evaluation and private holdout remain. No candidate execution or unsandboxed fallback. Workflow directory returned 404; commit requests [skip ci]; no workflow dispatch or paid API/compute provisioning. Output revision is the commit containing this record.
+
+Next: prioritize closure/protocol decisions and targeted disconfirming evidence over citation count; do not repeat P028 or P205. Human decisions: M1 closure or explicit remediation, comparator/protocol and software license adoption, safe independent evaluation environment. No approval inferred.
