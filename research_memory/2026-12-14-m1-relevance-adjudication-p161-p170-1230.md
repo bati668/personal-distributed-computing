@@ -1,0 +1,11 @@
+# Iteration — M1 relevance adjudication P161–P170
+
+Date: 2026-12-14 JST. Milestone ID: 1 (open). Starting revision: bb2a96bb2872ed818495693e227f6da57423216a. Additional spending: JPY 0.
+
+Verified repository access and main HEAD, AGENTS, canonical loop, all six governing SSOTs, access/roles/promotion policies, H1–H3, current index, previous iteration record, closure packet, ten paper cards and eight linked historical evidence files. Read implementation status, foundation execution record, historical sandbox failure and v2 run manifest; not an exhaustive experiment or artifact-hash audit. No holdout access.
+
+[New evidence](../literature/evidence/2026-12-14-m1-relevance-adjudication-p161-p170.md) (initial commit 60807119cfd233b2d1777c67019e4c00cf40f20d; wording correction 3edd7f8c67f37fd65bbc8dd19caf896623935e8f): ten provisional relevance judgments; fresh checks of P162 published HTML and P166 publisher PDF with page images 13–14; eight historical-record reviews. Distinguish service recovery from restoration of redundancy, and operation completion from pooled throughput/latency. P162's modeled 150 GB copy at 6.25 MB/s equals 6 h 40 min, not measured outage; P166's simplified read optimization does not by itself preserve atomic semantics. Source results only. No new indexed work: 202 entries, 162 distinct nonempty DOI strings, 161/41 depth labels, first 100 split 81/19. Prior reported 160 provisional judgments plus ten = 170; uniformly verified relevance remains unknown.
+
+H1–H3 remain unvalidated; no new scientific experiment, independent reproduction, formal proof, or candidate execution. /mnt/data had no checkout; git ls-remote failed DNS (exit 128); bwrap not on PATH. check_repository.py not executed; no code changes, run_checks.py not applicable; no fresh sandbox preflight. Historical isolation failure and absence of independent evaluator/private holdout remain documented. Workflow directory query at start returned 404; documentation-only commits use [skip ci]. No paid API or cloud provisioning. No protected-path changes, promotion, scope, threshold, baseline, licensing or publication change. Output revision is the commit containing this record.
+
+Next: P171–P180 or consolidate the decision packet; human decisions remain M1 closure/remediation, comparison protocol, license adoption and independent evaluation environment.
