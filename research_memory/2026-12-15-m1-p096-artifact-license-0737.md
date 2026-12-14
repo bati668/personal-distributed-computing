@@ -1,0 +1,13 @@
+# Iteration — P096 artifact license and execution-readiness follow-up
+
+Date: 2026-12-15 JST. Milestone ID: 1 (open). Starting revision: `44f0aa1fe68df9006411fd68239e8379374c0985`. Additional spending JPY 0.
+
+Read AGENTS, canonical loop, six SSOTs, role/access/promotion policies, H1–H3, literature index, most recent P096 iteration and evidence, M1 closure consolidation, implementation status, historical foundation and sandbox probe records at the starting revision. Current main verified. No holdout retrieval. Full directory inventories and all historical hashes not rechecked.
+
+[Evidence](../literature/evidence/2026-12-15-p096-artifact-license-readiness.md), committed as `af078930ebcf88ca6c61c1e10d0361126911ab0a`. Targeted remediation of the immediately preceding open source question. Direct Zenodo v1 page now accessible; explicitly lists CC BY 4.0 International for the dataset record. Archive license coverage, bytes/checksum and offline execution remain unverified; REST record endpoint unavailable via web retrieval. Secondary indexed workshop catalog suggests missing README and GitHub-token requirement, not independently corroborated by the direct dynamic page or archive. No archive download, credential use, candidate execution, or artifact adoption.
+
+Index: 208 distinct screened entries, 168 distinct nonempty DOI strings, 163 published relevant-section labels and 45 manuscript/metadata labels. Uniform verified-relevant count unknown. No new paper, gap, index change, formal proof, scientific experiment, or independent reproduction. H1–H3 remain unvalidated. Existing executed synthetic infrastructure evidence is distinct from real application/device validation.
+
+Local /mnt/data has no checkout; git ls-remote returned exit 128 (could not resolve github.com); bwrap absent from PATH. check_repository.py not executed; run_checks.py not applicable (documentation only). No new sandbox preflight or unsafe fallback. Independent evaluator credentials and private holdout remain unprovisioned on existing evidence. .github/workflows lookup returned 404; commit messages request [skip ci]. No paid API, cloud provisioning, protected-path changes, holdout access, or major publication. Output revision is the commit containing this entry.
+
+Next: targeted evidence-quality remediation while M1 remains open; later, inspect public archive offline only if safe access is available, then assess processed-data-only reproduction without tokens. Human decisions: M1 closure, comparison protocol, comparator/license adoption and safe independent evaluation environment. No approval inferred.
