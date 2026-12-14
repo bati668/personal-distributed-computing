@@ -3874,6 +3874,26 @@
       ],
       "screened_on": "2026-12-14",
       "independently_reproduced": false
+    },
+    {
+      "id": "P204",
+      "title": "Durable Functions: Semantics for Stateful Serverless",
+      "year": 2021,
+      "authors_as_recorded": "Sebastian Burckhardt, Chris Gillum, David Justo, Konstantinos Kallas, Connor McMahon, Christopher S. Meiklejohn",
+      "doi": "10.1145/3485510",
+      "doi_verification": "printed_paper_and_official_conference_metadata_confirmed",
+      "note_path": "literature/papers/p204-burckhardt-durable-functions-2021.md",
+      "evidence_path": "literature/evidence/2026-12-14-p204-durable-orchestration-identity.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1145/3485510",
+        "https://2021.splashcon.org/details/splash-2021-oopsla/37/Durable-Functions-Semantics-for-Stateful-Serverless",
+        "https://angelhof.github.io/files/papers/durable-functions-2021-oopsla.pdf",
+        "https://www.microsoft.com/en-us/research/publication/durable-functions-semantics-for-stateful-serverless/"
+      ],
+      "screened_on": "2026-12-14",
+      "independently_reproduced": false
     }
   ]
 }
