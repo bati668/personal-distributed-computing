@@ -1,0 +1,5 @@
+# Temporal session grouping versus semantic task identity
+
+Date: 2026-12-14 JST. Milestone ID: 1. Provisional measurement gap, not a novelty claim. [P203 evidence](../evidence/2026-12-14-p203-session-versus-task-identity.md), complementing the [device substitution gap](2026-12-05-device-substitution-gaps.md).
+
+Cross-device foreground intervals can be grouped without establishing that they concern one task. A same-task and unrelated-task trace can have identical interval logs. A future approved evaluation could use task-scoped identifiers, output lineage and quality checks plus separate human-active, elapsed and device time. Existing workflow identifiers and logging may suffice, and instrumented task labels may themselves change behavior. Do not equate grouped session duration with useful work or interpret absence of logging as task failure. This is a measurement limitation for H1–H3, not a new acceptance rule, hypothesis status, architecture or selected baseline. Counterevidence would be a comparator that already provides reliable task-level identity and quality-checked continuation; no comparison executed.
