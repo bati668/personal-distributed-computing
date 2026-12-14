@@ -3913,6 +3913,27 @@
       ],
       "screened_on": "2026-12-14",
       "independently_reproduced": false
+    },
+    {
+      "id": "P206",
+      "title": "Highly Available Transactions: Virtues and Limitations",
+      "year": 2013,
+      "authors_as_recorded": "Peter Bailis, Aaron Davidson, Alan Fekete, Ali Ghodsi, Joseph M. Hellerstein, Ion Stoica",
+      "doi": "10.14778/2732232.2732237",
+      "doi_verification": "dblp_and_publication_metadata_confirmed",
+      "note_path": "literature/papers/p206-bailis-highly-available-transactions-2013.md",
+      "evidence_path": "literature/evidence/2026-12-15-p206-sticky-availability-and-mav.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.14778/2732232.2732237",
+        "https://www.vldb.org/pvldb/vol7/p181-bailis.pdf",
+        "https://amplab.cs.berkeley.edu/publication/highly-available-transactions-virtues-and-limitations/",
+        "https://dblp.org/rec/journals/pvldb/BailisDFGHS13.html",
+        "https://vldb.org/2014/program/lib/FullProgram.html"
+      ],
+      "screened_on": "2026-12-15",
+      "independently_reproduced": false
     }
   ]
 }
