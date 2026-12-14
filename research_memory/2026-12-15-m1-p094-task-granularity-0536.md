@@ -1,0 +1,11 @@
+# Iteration — P094 artifact granularity and review burden
+
+Date: 2026-12-15 JST. Milestone ID: 1 (open). Starting revision: `b1ffb10110a23677a9d086173e783e724f71e539`. Additional spending JPY 0.
+
+Verified GitHub main and read AGENTS, canonical loop, six SSOTs, role/access/promotion policies, H1–H3, full literature index, recent P207/P208 records, M1 closure consolidation, review-surface gap, P094 note and prior audits, implementation status, foundation execution and historical sandbox probe; listed experiment run directories. No holdout retrieval.
+
+[Evidence](../literature/evidence/2026-12-15-p094-task-granularity-review-bound.md). P094 targeted publisher appendix D.2–D.4 follow-up and arithmetic sensitivity analysis; earlier issue-copy and assignment/adoption audits are not counted again. Under a hypothetical 26.08% artifact-count increase, a greater than 20.69% reduction in additive useful work per artifact reverses aggregate work improvement. Equal per-artifact reviewer labor would imply 26.08% more total reviewer labor under the simplified model. Neither change is measured in the paper. Cross-company PR counts and workflow contexts differ; no causal attribution. No new paper, gap, index change, experiment, independent reproduction, formal proof or promotion. Index at start: 208 screened works, 168 populated distinct DOI strings, 163 full-text relevant-section labels, 45 manuscript/metadata labels, zero indexed independent reproductions; uniformly verified relevant count unknown. H1–H3 remain unvalidated.
+
+Local /mnt/data has no checkout; git ls-remote DNS failure (exit 128); bwrap absent from PATH. check_repository.py not executed; run_checks.py not applicable (documentation only). No new isolation preflight, candidate execution or complete historical artifact hash audit. Independent evaluator credentials/environment and private holdout remain unprovisioned on available evidence. .github/workflows at start returned 404; commit requests [skip ci]. No workflow dispatch, paid API, cloud provisioning, protected-path change or major publication. Output revision is the commit containing this record.
+
+Next: targeted evidence-quality follow-up or human decision on M1 closure/remediation. Human decisions remain M1 closure, comparison protocol, comparator/license and safe independent evaluation environment. No approval inferred.
