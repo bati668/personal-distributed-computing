@@ -3953,6 +3953,25 @@
       ],
       "screened_on": "2026-12-15",
       "independently_reproduced": false
+    },
+    {
+      "id": "P208",
+      "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making",
+      "year": 2021,
+      "authors_as_recorded": "Zana Buçinca, Maja Barbara Malaya, Krzysztof Z. Gajos",
+      "doi": "10.1145/3449287",
+      "doi_verification": "institutional_publication_metadata_and_author_pdf",
+      "note_path": "literature/papers/p208-bucinca-cognitive-forcing-2021.md",
+      "evidence_path": "literature/evidence/2026-12-15-p208-conditional-review-quality.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1145/3449287",
+        "https://www.iis.seas.harvard.edu/papers/2021/bucinca2021trust.shtml",
+        "https://www.eecs.harvard.edu/~kgajos/papers/2021/bucinca21trust.pdf"
+      ],
+      "screened_on": "2026-12-15",
+      "independently_reproduced": false
     }
   ]
 }

@@ -1,0 +1,5 @@
+# P208 — To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making
+
+Buçinca, Malaya and Gajos, PACM HCI 5(CSCW1), article 188, April 2021. DOI: [10.1145/3449287](https://doi.org/10.1145/3449287). [Institutional metadata](https://www.iis.seas.harvard.edu/papers/2021/bucinca2021trust.shtml); [author version](https://www.eecs.harvard.edu/~kgajos/papers/2021/bucinca21trust.pdf). Sections 3–4.1 and Table 1 inspected on 2026-12-15 JST. ACM landing page inaccessible; publisher-byte identity unconfirmed. Provisional inclusion for RQ1 conditional review correctness, not PDC performance.
+
+Mixed-design experiment, 199 retained participants, simulated recommendations. Deliberation interventions improved performance on incorrect-advice trials relative to immediately presented explanations, but no significant overall improvement between these two categories was reported. No measured PDC latency or device comparison. See [evidence](../evidence/2026-12-15-p208-conditional-review-quality.md).
