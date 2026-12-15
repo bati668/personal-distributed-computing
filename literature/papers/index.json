@@ -4029,6 +4029,24 @@
       ],
       "screened_on": "2026-12-15",
       "independently_reproduced": false
+    },
+    {
+      "id": "P212",
+      "title": "enCloud: Aspect-oriented trusted service migration on SGX-enabled cloud VM",
+      "year": 2024,
+      "authors_as_recorded": "Seehwan Yoo, Youngpil Kim, Hyunchan Park, Jaehyun Hwang, Kitak Kim",
+      "doi": "10.1002/spe.3357",
+      "doi_verification": "publisher_metadata_confirmed",
+      "note_path": "literature/papers/p212-encloud-trusted-service-migration-2024.md",
+      "evidence_path": "literature/evidence/2026-12-15-p212-encloud-trusted-key-custody.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1002/spe.3357",
+        "https://doi.org/10.1002/spe.3357"
+      ],
+      "screened_on": "2026-12-15",
+      "independently_reproduced": false
     }
   ]
 }
