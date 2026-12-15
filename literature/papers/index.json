@@ -3972,6 +3972,26 @@
       ],
       "screened_on": "2026-12-15",
       "independently_reproduced": false
+    },
+    {
+      "id": "P209",
+      "title": "Exploiting Weak Connectivity for Mobile File Access",
+      "year": 1995,
+      "authors_as_recorded": "Lily B. Mummert, Maria R. Ebling, M. Satyanarayanan",
+      "doi": "10.1145/224056.224068",
+      "doi_verification": "reported_not_publisher_verified",
+      "note_path": "literature/papers/p209-coda-weak-connectivity-1995.md",
+      "evidence_path": "literature/evidence/2026-12-15-p209-foreground-vs-reintegration-debt.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.cs.cmu.edu/~coda/docdir/s15.pdf",
+        "https://www.cs.cmu.edu/~coda/docs-coda.html",
+        "https://doi.org/10.1145/224056.224068",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4916333/"
+      ],
+      "screened_on": "2026-12-15",
+      "independently_reproduced": false
     }
   ]
 }
