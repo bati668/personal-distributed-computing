@@ -4047,6 +4047,25 @@
       ],
       "screened_on": "2026-12-15",
       "independently_reproduced": false
+    },
+    {
+      "id": "P213",
+      "title": "ROTE: Rollback Protection for Trusted Execution",
+      "year": 2017,
+      "authors_as_recorded": "Sinisa Matetic, Mansoor Ahmed, Kari Kostiainen, Aritra Dhar, David Sommer, Arthur Gervais, Ari Juels, Srdjan Capkun",
+      "doi": null,
+      "doi_verification": "not_listed_in_usenix_publication_metadata",
+      "note_path": "literature/papers/p213-rote-rollback-protection-2017.md",
+      "evidence_path": "literature/evidence/2026-12-16-p213-rote-restart-availability.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/matetic",
+        "https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-matetic.pdf",
+        "https://eprint.iacr.org/2017/048"
+      ],
+      "screened_on": "2026-12-16",
+      "independently_reproduced": false
     }
   ]
 }
