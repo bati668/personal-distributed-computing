@@ -4123,6 +4123,24 @@
       ],
       "screened_on": "2026-12-16",
       "independently_reproduced": false
+    },
+    {
+      "id": "P217",
+      "title": "Secure Untrusted Data Repository (SUNDR)",
+      "year": 2004,
+      "authors_as_recorded": "Jinyuan Li, Maxwell Krohn, David Mazières, Dennis Shasha",
+      "doi": null,
+      "doi_verification": "not_listed_in_usenix_publication_metadata",
+      "note_path": "literature/papers/p217-sundr-fork-consistency-2004.md",
+      "evidence_path": "literature/evidence/2026-12-16-p217-sundr-client-replacement.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/osdi-04/secure-untrusted-data-repository-sundr",
+        "https://www.usenix.org/legacy/publications/library/proceedings/osdi04/tech/full_papers/li_j/li_j.pdf"
+      ],
+      "screened_on": "2026-12-16",
+      "independently_reproduced": false
     }
   ]
 }

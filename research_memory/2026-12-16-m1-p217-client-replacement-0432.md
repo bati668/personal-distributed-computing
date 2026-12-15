@@ -1,0 +1,13 @@
+# Iteration — client replacement and fork-consistent history
+
+Date: 2026-12-16 JST. Milestone ID: 1 (open). Starting revision: `3ff7d3b3ba81d620a4a46b13e8bf712736343339`. Additional spending JPY 0.
+
+Verified public repository access, main revision, read AGENTS, canonical loop, constitution, vision, questions, strategy, criteria, milestones, access and promotion policies, roles, H1–H3, pinned index, recent memory and P216 evidence, freshness gap, M1 closure evidence, implementation status, foundation execution and prior sandbox probe. Listed memory, gap, proposed and run directories. Selected SUNDR as targeted prior-art counterevidence to client-carried history novelty, following P216. Added [P217](../literature/papers/p217-sundr-fork-consistency-2004.md) and [source extraction](../literature/evidence/2026-12-16-p217-sundr-client-replacement.md). Index starts 216 works / 172 populated DOI strings / 169 published relevant-section labels / 47 manuscript labels; expected 217 / 172 / 170 / 47. Uniform verified relevance remains unknown. Published proceedings and official metadata checked; no proceedings DOI verified. No new gap file because the existing freshness-authority gap covers this boundary.
+
+Credential recovery is not equivalent to history recovery; per-device identities do not make hidden offline updates globally visible. Source-reported CVS measurements differ in security/durability assumptions, not a matched PDC comparison. H1–H3 remain unvalidated; no experiment, independent reproduction, proof, new implementation, comparator/license adoption or promotion.
+
+Local /mnt/data empty; git ls-remote failed DNS (128); bwrap not on PATH. No local checkout, so check_repository.py not executed. run_checks.py not applicable (documentation only). No new isolation probe or candidate execution, no unsandboxed fallback. Prior public synthetic runs and finite-state checks are not application evidence. No full-history deduplication or artifact hash audit. Independent evaluator credentials/environment and private holdout remain absent according to checked records. Workflow directory lookup returned 404; documentation commit uses [skip ci]. No holdout access, protected-path edits, paid APIs, cloud startup or major claim. Output revision is the commit containing this record.
+
+Next: targeted review of trusted timestamp/witness recovery for multiple intermittently connected devices, or M1 closure if human authorization arrives. Human decisions: M1 closure, comparison protocol, comparator/license adoption, independent evaluation environment.
+
+Paper record: [P217](../literature/papers/p217-sundr-fork-consistency-2004.md).
