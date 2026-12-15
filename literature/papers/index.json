@@ -4011,6 +4011,24 @@
       ],
       "screened_on": "2026-12-15",
       "independently_reproduced": false
+    },
+    {
+      "id": "P211",
+      "title": "Starlight: Fast Container Provisioning on the Edge and over the WAN",
+      "year": 2022,
+      "authors_as_recorded": "Jun Lin Chen, Daniyal Liaqat, Moshe Gabel, Eyal de Lara",
+      "doi": null,
+      "doi_verification": "not_listed_in_usenix_publication_metadata",
+      "note_path": "literature/papers/p211-starlight-edge-container-provisioning-2022.md",
+      "evidence_path": "literature/evidence/2026-12-15-p211-early-start-vs-offline-dependency-closure.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/nsdi22/presentation/chen-jun-lin",
+        "https://www.usenix.org/system/files/nsdi22-paper-chen_jun_lin.pdf"
+      ],
+      "screened_on": "2026-12-15",
+      "independently_reproduced": false
     }
   ]
 }
