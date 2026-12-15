@@ -4160,6 +4160,26 @@
       ],
       "screened_on": "2026-12-16",
       "independently_reproduced": false
+    },
+    {
+      "id": "P219",
+      "title": "Keeping Authorities \"Honest or Bust\" with Decentralized Witness Cosigning",
+      "year": 2016,
+      "authors_as_recorded": "Ewa Syta, Iulia Tamas, Dylan Visher, David Isaac Wolinsky, Philipp Jovanovic, Linus Gasser, Nicolas Gailly, Ismail Khoffi, Bryan Ford",
+      "doi": "10.1109/SP.2016.38",
+      "doi_verification": "publisher_metadata_confirmed",
+      "note_path": "literature/papers/p219-cosi-witness-cosigning-2016.md",
+      "evidence_path": "literature/evidence/2026-12-16-p219-cosi-offline-verification-vs-freshness.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://ieeexplore.ieee.org/abstract/document/7546521/",
+        "https://dedis.cs.yale.edu/dissent/papers/witness.pdf",
+        "https://discovery.ucl.ac.uk/id/eprint/10116629/",
+        "https://doi.org/10.1109/SP.2016.38"
+      ],
+      "screened_on": "2026-12-16",
+      "independently_reproduced": false
     }
   ]
 }
