@@ -4066,6 +4066,25 @@
       ],
       "screened_on": "2026-12-16",
       "independently_reproduced": false
+    },
+    {
+      "id": "P214",
+      "title": "Migrating SGX Enclaves with Persistent State",
+      "year": 2018,
+      "authors_as_recorded": "Fritz Alder, Arseny Kurnikov, Andrew Paverd, N. Asokan",
+      "doi": "10.1109/DSN.2018.00031",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p214-sgx-persistent-state-migration-2018.md",
+      "evidence_path": "literature/evidence/2026-12-16-p214-sgx-counter-retirement-and-source-loss.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://research.aalto.fi/en/publications/migrating-sgx-enclaves-with-persistent-state/",
+        "https://arxiv.org/pdf/1803.11021",
+        "https://doi.org/10.1109/DSN.2018.00031"
+      ],
+      "screened_on": "2026-12-16",
+      "independently_reproduced": false
     }
   ]
 }
