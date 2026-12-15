@@ -4104,6 +4104,25 @@
       ],
       "screened_on": "2026-12-16",
       "independently_reproduced": false
+    },
+    {
+      "id": "P216",
+      "title": "Rollback and Forking Detection for Trusted Execution Environments Using Lightweight Collective Memory",
+      "year": 2017,
+      "authors_as_recorded": "Marcus Brandenburger, Christian Cachin, Matthias Lorenz, Rüdiger Kapitza",
+      "doi": "10.1109/DSN.2017.45",
+      "doi_verification": "publisher_metadata_verified",
+      "note_path": "literature/papers/p216-lcm-rollback-forking-2017.md",
+      "evidence_path": "literature/evidence/2026-12-16-p216-lcm-client-history-and-recovery.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://ieeexplore.ieee.org/document/8023119/",
+        "https://www.ibr.cs.tu-bs.de/users/brandenb/papers/brandenburger_17_dsn.pdf",
+        "https://research.ibm.com/publications/rollback-and-forking-detection-for-trusted-execution-environments-using-lightweight-collective-memory"
+      ],
+      "screened_on": "2026-12-16",
+      "independently_reproduced": false
     }
   ]
 }
