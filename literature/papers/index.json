@@ -4141,6 +4141,25 @@
       ],
       "screened_on": "2026-12-16",
       "independently_reproduced": false
+    },
+    {
+      "id": "P218",
+      "title": "Offline Untrusted Storage with Immediate Detection of Forking and Replay Attacks",
+      "year": 2007,
+      "authors_as_recorded": "Marten van Dijk, Jonathan Rhodes, Luis F. G. Sarmenta, Srinivas Devadas",
+      "doi": "10.1145/1314354.1314364",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p218-offline-untrusted-storage-2007.md",
+      "evidence_path": "literature/evidence/2026-12-16-p218-timestamp-log-gap-recovery.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://research.vu.nl/en/publications/offline-untrusted-storage-with-immediate-detection-of-forking-and/",
+        "https://people.csail.mit.edu/devadas/pubs/ccs-stc07.pdf",
+        "https://doi.org/10.1145/1314354.1314364"
+      ],
+      "screened_on": "2026-12-16",
+      "independently_reproduced": false
     }
   ]
 }
