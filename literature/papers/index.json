@@ -4180,6 +4180,25 @@
       ],
       "screened_on": "2026-12-16",
       "independently_reproduced": false
+    },
+    {
+      "id": "P220",
+      "title": "Evaluation of RTT as an estimation of interactivity time for QoE evaluation in remote desktop environments",
+      "year": 2023,
+      "authors_as_recorded": "Jesus Arellano-Uson, Eduardo Magaña, Daniel Morató, Mikel Izal",
+      "doi": "10.1109/ITNAC59571.2023.10368539",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p220-rtt-interactivity-enterprise-2023.md",
+      "evidence_path": "literature/evidence/2026-12-16-p220-rtt-proxy-method-review.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://academica-e.unavarra.es/entities/publication/320a39f8-64c3-48ab-9afd-eb44231bb326/full",
+        "https://academica-e.unavarra.es/bitstreams/094bb570-bb2b-4d91-ae7e-9c4a6afa3445/download#page=1",
+        "https://doi.org/10.1109/ITNAC59571.2023.10368539"
+      ],
+      "screened_on": "2026-12-16",
+      "independently_reproduced": false
     }
   ]
 }
