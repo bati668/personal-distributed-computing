@@ -1,0 +1,13 @@
+# Iteration — P071 segment preparation and version lineage
+
+Date: 2026-12-17 JST. Milestone ID: 1 (open). Starting revision: `d3661b6fa49498d053638a07ffc37bcd742400ee`. Additional spending: JPY 0.
+
+Pinned main access verified. Read AGENTS, research loop, constitution, vision/questions/strategy, acceptance criteria, milestones, role/access/promotion policies, H1–H3, implementation status, full index, latest memory, M1 closure, foundation execution and historical sandbox probe. Listed evidence, memory, proposed hypotheses, experiments/runs and provisional gaps. Read P071 card, initial method review, version audit and adjudication; selected a different bounded source question. Relevant records checked, not exhaustive semantic deduplication.
+
+Added [P071 segment preparation and version lineage](../literature/evidence/2026-12-17-p071-segment-preparation-and-version-boundary.md). Primary accepted manuscript images 1, 8, 9 inspected. Single prepared edge segment and vertical migration deferred; journal extension explicitly adds experiments and live migration/Docker relative to VEE predecessor. Preserve one work identity without treating all version experiments as identical. Publisher final text and direct tutorial wiki unavailable. No implementation/third-party license verification or adoption. Proposed preparation/control-plane distinctions only; no protocol or evaluation criteria change.
+
+Index blob at start: `2b740c53674df73110b79205e4c7fb60ba95b004`; 221 records, 176 distinct populated normalized DOI strings, 171 relevant-section and 50 manuscript-plus-metadata depth labels. First 100 split 81/19 per index and previous verified memory; uniformly verified-relevant count unknown. Zero new registered papers, scientific experiments, independent reproductions, formal proofs. H1–H3 unvalidated; historical simulator, trace/statistical and finite-state executions are infrastructure evidence. Historical sandbox preflight failed; independent credentials and private holdout absent.
+
+Local /mnt/data has no checkout, git ls-remote failed DNS resolution, bwrap absent from PATH. check_repository.py not executed; no code change so run_checks not applicable. No new sandbox preflight or candidate execution. No full artifact hash revalidation. Pinned workflow directory request returned 404; commit uses skip-ci marker. Output revision is the commit containing this record; verify push runs separately where possible. No holdout access, protected changes, paid API or cloud provisioning.
+
+Next if M1 remains open: targeted first-100 evidence-quality work on a different unresolved source question, not increasing paper counts. Human decisions remain M1 closure, protocol/comparator/license and safe independent execution environment.
