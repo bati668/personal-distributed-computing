@@ -1,0 +1,13 @@
+# Iteration — P024 communication and preparation sensitivity
+
+Date: 2026-12-17 JST. Milestone ID: 1 (open). Starting revision: `87dd1d334ee12dcf40dd23d24afd7bea5794285b`. Additional spending JPY 0.
+
+Pinned main read succeeded. Read AGENTS, research loop, constitution, vision/questions/strategy, acceptance criteria, milestones, roles/access/promotion, implementation status, H1–H3, full index, recent AR memory, M1 closure and delta, historical foundation and sandbox probe. Listed memory, proposed, experiments, evidence, gaps and workflow directory. Read P023/P024 cards and earlier version/resource and P023 accepted-manuscript reviews; no holdout access. The remaining source-depth issue is addressed by a targeted supplement rather than count expansion.
+
+Added [P024 evidence](../literature/evidence/2026-12-17-p024-communication-and-preparation-sensitivity.md) using the published abstract and June 2025 author manuscript HTML, including Table I conditional communication/preparation sensitivity and the distinction between standalone availability and mid-request recovery. Final IEEE methods not retrieved. Arithmetic executed with local Python; not a simulation, system experiment, independent reproduction or formal proof. Existing multi-tier gap and hypotheses remain unchanged. No new paper, depth upgrade, code, comparator adoption or major claim.
+
+Index blob `2b740c53674df73110b79205e4c7fb60ba95b004`: 221 distinct IDs, 176 distinct populated lowercase DOI strings, 171 publication-format relevant-section and 50 author-manuscript/metadata depth labels, first 100 split 81/19, 131 unique indexed evidence paths. Uniform verified-relevant count unknown. H1–H3 unvalidated. New scientific experiments, independent reproductions and proofs: zero. Existing public synthetic and finite-state checks are historical infrastructure evidence.
+
+Local /mnt/data has no checkout; git ls-remote failed DNS resolution; bwrap absent from PATH. Repository checker not executed; run_checks not applicable (documentation-only); no new sandbox probe or candidate execution. Workflow directory at pinned revision returned 404; workflow-list endpoint rejected; use [skip ci] and check push runs after commit where possible. No exhaustive semantic deduplication or full artifact hash check. Historical evaluator credentials and private holdout unprovisioned. Output revision is the commit containing this record. No paid API/cloud provisioning or protected-path changes.
+
+Next if M1 still open: a concrete remaining first-100 methods/provenance issue, or human-approved transition to M2. Human decisions: bounded M1 closure, comparator/protocol/license, independent evaluation environment. No change to research direction or criteria.
