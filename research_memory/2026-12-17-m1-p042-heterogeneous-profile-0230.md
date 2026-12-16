@@ -1,0 +1,13 @@
+# Iteration — P042 heterogeneous-host profiling amortization
+
+Date: 2026-12-17 JST. Milestone ID: 1 (open). Starting revision: `cc0959956868191c3d36c94eed3ed225b9967b48`. Additional spending JPY 0.
+
+Pinned GitHub main read succeeded. Read AGENTS, research loop, constitution, vision/questions/strategy, acceptance criteria, milestones, roles/access/promotion, H1–H3, implementation status, full index, M1 closure, recent memory, historical foundation and sandbox probe. Listed proposed, memory, evidence and experiment directories; examined existing P042/P078 cards and source reviews, including prior P042 comparator, scheduling and shared-energy records. Targeted repository search for EcoFaaS 93.1 returned no hits; not exhaustive semantic deduplication. No holdout access.
+
+Added [P042 heterogeneous profiling supplement](../literature/evidence/2026-12-17-p042-heterogeneous-profile-amortization.md) after checking author manuscript page images and institutional publication metadata. New extraction focuses on source-specific per-server-type profile construction and cross-type regression, with a conditional algebraic amortization example for short-lived resource access. DOI resolver/publisher edition not retrieved; no access-depth upgrade. No newly indexed work or code, no comparator adopted, no scientific experiment or proof. H1–H3 remain unvalidated. Historical public simulator/trace/statistics/finite checks executed as infrastructure; candidate sandbox historical preflight failed, no independent evaluator credentials or private holdout.
+
+Index blob 2b740c53674df73110b79205e4c7fb60ba95b004: 221 records, 176 distinct populated DOI strings, 171 full-text-relevant-sections labels and 50 manuscript-plus-metadata labels; first 100 split 81/19, 131 unique indexed evidence paths. Uniform verified-relevant count unknown. New scientific experiments, independent reproductions and formal proofs: zero.
+
+Local /mnt/data has no checkout; git ls-remote failed to resolve github.com; bubblewrap not found on PATH. Repository checker not executed; run_checks not applicable (documentation-only); no new sandbox probe or candidate execution. Pinned .github/workflows path returned 404. Use skip-ci commit message and verify push runs where possible. No exhaustive artifact-hash verification. Output revision is the commit containing this record. No protected-path changes, paid APIs or cloud provisioning.
+
+Next if M1 remains open: a specific unresolved first-100 source-quality question; avoid count expansion or repeat review. Human decisions remain bounded M1 closure, comparator/protocol/license and independent evaluation environment. No new research direction or criteria.
