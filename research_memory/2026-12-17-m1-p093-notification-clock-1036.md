@@ -1,0 +1,13 @@
+# Iteration — P093 notification clock and forced-response boundary
+
+Date: 2026-12-17 JST. Milestone ID: 1 (open). Starting revision: `38e9194bc34bd04c2d7cfe9793d7895e50b21dbf`. Evidence commit: `4cbbd8dfcd2721a8044271eaf8e8feabd08c2ad0`. Additional spending: JPY 0.
+
+Read AGENTS, canonical loop, six governing SSOTs, access/role/promotion policies, implementation status, H1–H3, full index, closure consolidation, foundation execution, historical sandbox probe and public v2 manifest at start. Listed memory, evidence, gaps, proposed hypotheses and experiment/run directories; read the previous two iteration records and targeted P092/P093 evidence/card and related RQ1 gap records. Targeted duplicate check, not exhaustive semantic review. No holdout access.
+
+Added [P093 evidence](../literature/evidence/2026-12-17-p093-notification-clock-and-forced-response.md): author manuscript text and three page images, DOI, search strings, clock proxy and presentation comparison. Distinguish forced notification handling from useful asynchronous progress, proxy viewing delay from actual observation, and conditional denominators from all arrivals. The numerical clock example is algebra, not an experiment. Publisher PDF unavailable. No index, hypothesis, baseline, protocol, code, proof, threshold or promotion changes. No new independent reproduction or scientific experiment.
+
+Index blob at start `2b740c53674df73110b79205e4c7fb60ba95b004`: 221 screened works, 176 populated DOI fields, 171 relevant full-text and 50 manuscript/metadata labels; uniform verified-relevant count unknown. H1–H3 unvalidated. Historical 48 toy workloads/96 policy runs are not real application evaluation.
+
+GitHub connector available; local /mnt/data contains no checkout; git ls-remote failed exit 128 (DNS resolution); bwrap absent from PATH. Repository checker not executed. No code change, run_checks not applicable. No new sandbox preflight, candidate execution, unsafe fallback or artifact rehash. Independent evaluation credentials and private holdout remain unprovisioned according to implementation status. Workflow-directory lookup returned 404 and workflows collection lookup was rejected; skip-ci documentation commit messages used. No paid API, cloud provisioning, protected-path modification or major publication. Output revision is the commit containing this memory.
+
+Next: specific first-100 unresolved evidence or comparator follow-up while M1 remains open; no expansion merely to increase counts. Human decisions: bounded M1 closure, protocol/comparator/license approval and safe independent evaluation. No approval inferred.
