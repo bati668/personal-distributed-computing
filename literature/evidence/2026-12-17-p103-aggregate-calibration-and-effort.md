@@ -1,0 +1,23 @@
+# P103 — aggregate calibration and authentication effort boundary
+
+Date: 2026-12-17 JST. Milestone ID: 1 (open). Starting revision: `7c6ac6b90d4d95e5e491015b28a4f297b662599f`. Additional spending: JPY 0. Targeted follow-up of an existing paper, not a new work or independent reproduction.
+
+## Search and selection
+
+Exact query: `Bao Poo? "Smart Phone Use by Non-Mobile Business Users" mobile 2011 study work tasks smartphone PC diary`. Known-item follow-up, not a systematic discovery pass. Identity: Bao, Pierce, Whittaker and Zhai, MobileHCI 2011, pp. 445–454, DOI 10.1145/2037373.2037440. Existing [P103 card](../papers/p103-business-smartphone-use-2011.md), [review](2026-12-05-workspace-cost-and-input.md), [adjudication](2026-12-14-m1-relevance-adjudication-p101-p110.md) and [gap](../research_gaps/2026-12-05-workspace-cost-and-input-gaps.md) inspected. Existing gap already separates input modality and execution placement. New focus: group-average time prediction versus individual calibration, and effort per unit time rather than typing throughput.
+
+Sources accessed 2026-12-17: author-hosted ACM-formatted [PDF](https://collablab.northwestern.edu/patti/pubs/MobileHCI2011-BaoEtAl_SmartPhoneUse.pdf), [IBM publication metadata](https://research.ibm.com/publications/smart-phone-use-by-non-mobile-business-users), [Google Research publication metadata](https://research.google/pubs/smart-phone-use-by-non-mobile-business-users/). DOI landing page inaccessible in this pass. PDF pages 3–6 (one-based) visually inspected; Method, Study 1, Figure 5, and Study 2 password discussion inspected. Publisher byte equivalence not checked.
+
+## Methods and source observations
+
+Study 1: 32 recruited, 30 analyzed; one exclusion for connection failure, another for refusal, two short-phone transcription times mean-imputed after refusal. Within-subject tasks on personal phones and primary work computers; counterbalanced transcription device and length; reading comprehension checked with brief questions. Estimated effort collected before execution on the 0–150 scale. A separate same-company survey had 214 respondents; not a distinct-person sum. See historical record for reading and transcription throughput.
+
+Figure 5 (PDF p. 6) reports R-squared 0.9897 for **task-condition means** of estimated and observed duration. Reported overall means are 65.93 and 77.54 seconds, respectively. The descriptive difference is 11.61 s (14.97% of observed mean). This is a ratio of reported means, not mean individual percentage error. An association of condition means does not identify person-level predictive accuracy, calibration, or tail errors. Figure 3 separately shows task-type-dependent estimation differences. A pooled regression or its R-squared cannot substitute for individual paired residuals.
+
+The same page reports mean subjective effort per unit completion time of 2.24 for password entry and 0.16 for short email transcription, pooled across devices; ratio of these rounded means is 14. This is a descriptive ratio, not a causal effect, interval estimate, or a measure of physical energy. The paper also reports that short phone sessions make authentication cost salient. Study 2 discussion describes amortization over longer PC sessions, but no PDC experiment or modern authentication comparison exists here.
+
+## Mathematical illustration, not observed data
+
+For two hypothetical users and three task conditions with actual durations 30, 60, 90 s for both users, let their predictions be actual duration plus 20 s and minus 20 s respectively in every condition. The three condition means agree exactly (R-squared = 1 for the three distinct mean points), while every individual prediction has 20 s absolute error. The example does not estimate errors in P103. It demonstrates why aggregate fit cannot establish individual calibration.
+
+For RQ1, retain measured human-blocked time and quality rather than using predicted time as a replacement. If prediction is used for scheduling, retain prediction/observation pairs by user and task, and evaluate errors conditional on task type and endpoint, including missed deadlines. Repeated authentication and review costs may offset short-session benefits even at unchanged network delay; do not silently reduce security obligations. Modern passkeys, external keyboards, voice input or ordinary task batching are competing explanations/solutions, not adopted baselines. Historical 2011 devices, single company, artificial short tasks, missingness and lack of raw individual observations limit transfer. No threshold, comparator, criterion, new hypothesis, or architecture selected. No empirical experiment, independent reproduction, or novelty claim.
