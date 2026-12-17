@@ -1,0 +1,13 @@
+# Iteration — Mobisnap alternative path and retry deadline
+
+Date: 2026-12-17 JST. Milestone ID: 1 (open). Starting revision: `5aba1821c93cbc4250fafa8373e569b0b1709945`. Evidence commit: `bf5990c48cfb87401ffa10f7b9790621ccd33b80`. Additional spending: JPY 0.
+
+Read AGENTS, canonical loop, six governing SSOTs, role/access/promotion policies, implementation status, H1–H3 and full index at the starting revision. Listed memory, evidence, proposed hypotheses, gaps and experiment/run directories; read previous P023 memory, M1 closure consolidation, foundation execution, historical sandbox failure, P058 card and targeted prior audits/gap/adjudication. No holdout access. Duplicate review targeted, not whole-history semantic verification.
+
+Added [P058–P059 evidence](../literature/evidence/2026-12-17-p058-p059-alternative-path-and-deadline.md). Source inspection distinguishes local guaranteed alternative versus preferred server branch and optional server retry cutoff versus reservation expiration. P058 author PDF images 3, 4, 6 and publisher metadata; published body remains gated. P059 official proceedings HTML method/evaluation. No new paper or evidence-depth change; no source code execution or raw-data reanalysis. No new protocol, baseline, acceptance threshold, hypothesis, proof, scientific experiment, independent reproduction or promotion.
+
+Index blob at start: 2b740c53674df73110b79205e4c7fb60ba95b004; 221 screened works, 176 populated DOI entries, 171 publication-format relevant-text labels and 50 manuscript-plus-metadata labels; first 100 split 81/19. Uniform verified-relevant count unknown. H1–H3 remain unvalidated; historical infrastructure evidence is not application validation.
+
+GitHub connector available. Local /mnt/data contains no checkout; git ls-remote failed exit 128 (DNS resolution); bwrap not found on PATH. Full repository checker not executed. No code changed; run_checks not applicable. No new isolation preflight, candidate execution, unsandboxed fallback or full artifact rehash. Independent evaluation/credentials and private holdout remain unprovisioned according to implementation status. Workflow-directory lookup returned 404; documentation commits use skip-ci messages. No paid APIs or cloud provisioning, no protected-path modifications, no major publication. Output revision is the commit containing this memory.
+
+Next: targeted known-item evidence question while M1 remains open, preferably first-100 unresolved source or comparator issue; no count expansion for its own sake. Human decision remains M1 closure as bounded non-exhaustive review, comparison protocol/comparator/license approval and safe independent evaluation. No approval inferred.
