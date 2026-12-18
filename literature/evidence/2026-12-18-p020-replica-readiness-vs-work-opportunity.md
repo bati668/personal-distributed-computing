@@ -1,0 +1,28 @@
+# P020 — Replica readiness versus work completed within an opportunity window
+
+Date: 2026-12-18 JST. Milestone ID: 1 (open). Starting revision: `9de3711578b72faf68520f8a1aa7af2fe052c0ac`. Additional spending: JPY 0. Targeted source follow-up and conditional arithmetic; not an experiment.
+
+## Search, identity and incremental scope
+Queries: "USENIX mobile edge service migration checkpoint replay cold warm cache Slingshot VNC replay log creation failover microdrive output"; "USENIX internet suspend resume cold warm cache hoarding replay portable computing log migration checkpoint empirical". Selected [published proceedings HTML](https://static.usenix.org/events/mobisys05/tech/full_papers/su/su_html/index.html), sections 3.6, 4.2, 5.1–5.6 and Figures 12–13; HTML table/text review, not a PDF inspection. Su and Flinn, MobiSys 2005, DOI 10.1145/1067170.1067180 as recorded in [P020](../papers/p020-slingshot-2005.md), not newly verified at DOI endpoint. No duplicate count. Earlier [December 5 review](2026-12-05-plan9-slingshot-reinspection.md) covers first-replica warm measurements and [December 11 review](2026-12-11-p020-replica-response-vs-verification.md) distinguishes response from verification and failure evidence. The new question is whether the existing active replica changes the value of faster readiness during a bounded visit. This is a known-item follow-up, not an exhaustive systematic search or all-record duplicate audit.
+
+## Source observations
+Historical VNC/Word workload: open, edit, save, close, then pause 10 s; three trials per condition, 128 MB guest RAM, Windows XP/VMware, NISTNet emulated hotspot backhaul 1.5 Mb/s, distant surrogate latency 15 ms and home latency 30 ms as stated. Discovery excluded. The mobile checkpoint may need replay of events since departure and uncached chunks from home. The authors explicitly discuss the checkpoint age/replay tradeoff. Warm means all chunks initially present at the surrogate, not free provisioning. The existing distant replica in the second-replica experiment remains available during preparation; this is not an abrupt departure test.
+
+| VNC condition | No carried checkpoint: readiness / response during creation | With carried checkpoint: readiness / response during creation |
+|---|---|---|
+| First, warm | 27:48 / 22.8 s | 6:37 / 24.1 s |
+| First, cold | 27:58 / 22.2 s | 7:29 / 23.1 s |
+| Second, warm | 31:16 / 9.8 s | 8:59 / 13.8 s |
+| Second, cold | 31:08 / 10.0 s | 8:20 / 14.6 s |
+
+Times from Figures 12–13; remote-only VNC mean 18.9 s; nearby steady-state 7.4 s. Warm second readiness ratio 1876/539=3.48; foreground creation response with carried checkpoint is 13.8/9.8=1.41 times the no-carried value. First warm ratio 1668/397=4.20. The anomalous printed first warm no-microdrive trial range previously noted is not used. Mean response and mean readiness are not a joint trial distribution; no raw traces, build/license or confidence interval for the derived quantities. No measured external-effect commit latency. First visible response, correct recovery and authoritative external acceptance remain distinct.
+
+## Conditional closed-loop opportunity calculation
+Let W be visit length in seconds; for policy i, t_i is new-replica readiness time, L_i is constant foreground work latency during preparation, L*=7.4 seconds thereafter, and p=10 seconds is an assumed fixed inter-iteration pause (matching the scripted workload). The fluid approximation to iterations within the window is
+N_i(W)=min(W,t_i)/(L_i+p)+max(0,W-t_i)/(L*+p).
+This treats the source's reported condition means as constant illustrative phase parameters, ignores discrete start/finish boundaries, startup and switching, assumes comparable completed edits and continuously available old service, and excludes preloading, energy, failures and any external commit. It is not measured throughput, an expectation under stochastic latency, or an empirical estimate of a visit-level effect; in particular the source experiment is closed-loop and phase means and durations may covary. The reciprocal of a mean is not a general instantaneous rate.
+
+For W=600 s, first warm: no-carried 18.29, carried 23.31 fluid iteration equivalents. Second warm: no-carried 30.30, carried 26.15. Thus a faster new replica can coexist with less hypothetical foreground work in the same window when another working replica exists. With t_c<t_n and L_c>L_n>L*, the positive crossing in [t_c,t_n] is t_c + t_c*(1/(p+L_n)-1/(p+L_c))/(1/(p+L*)-1/(p+L_n)), if it lies in that interval. Here first warm 414.10 s, second warm 1195.76 s (both inside interval). These values are arithmetic under the stated stylization, not new observations or optimal deployment thresholds. Different latency traces, overlap/traffic controls, availability, cache age, or cost accounting may reverse the illustrative ranking. No code, simulator or candidate experiment executed; simple arithmetic only.
+
+## Comparison implication
+RQ2/RQ3 should match initial cache/dependency state, presence and survivability of an old execution path, visit duration, replay age, foreground load, and preparation/retention costs. Measure completed correct work, not only readiness; distinguish planned overlap from forced loss and durable/authoritative outcomes. Existing Slingshot-like replay and replica overlap already address the design space; novelty is unresolved. Neither a baseline nor evaluation protocol nor new hypothesis threshold is adopted. No major result or promotion.
