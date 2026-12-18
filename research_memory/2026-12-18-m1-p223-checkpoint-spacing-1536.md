@@ -1,0 +1,11 @@
+# Iteration — P223 TTVM checkpoint spacing
+
+Date: 2026-12-18 JST. Milestone ID: 1 (open). Starting revision: `883c36a7a71099865f40133a28a2b6527149abeb`. Additional spending JPY 0.
+
+GitHub main access verified. Read AGENTS, canonical loop, constitution, vision/questions/strategy, milestones, acceptance criteria, roles, access/promotion, H1–H3, implementation status, foundation record, historical sandbox probe, M1 closure consolidation, full index, most recent P020 evidence/memory; listed memory/evidence directory names. No full historical content or hash audit. No holdout access.
+
+Added [P223](../literature/papers/p223-ttvm-2005.md) and [evidence](../literature/evidence/2026-12-18-p223-ttvm-checkpoint-spacing.md), with index append only. Source: published USENIX HTML and metadata, DOI not located, no extra count for 2004 technical report. Pinned index contained 222 unique IDs/normalized titles and 177 distinct populated normalized DOI strings; after append expected 223 distinct works, 172 published relevant-section labels and 51 manuscript-plus-metadata labels, DOI count unchanged. Uniform verified-relevant count unknown. Analytical illustration distinguishes checkpoint count, spacing and replay tail under stated assumptions. No new experiment, independent reproduction, formal proof, or promotion.
+
+Local /mnt/data contained no checkout; git ls-remote failed DNS (exit 128); bwrap absent from PATH. check_repository.py not executed; run_checks.py not applicable (documentation only). Historical foundation 48 synthetic workloads/96 policy runs and trace checks are not new samples or application validation. No candidate execution, fresh sandbox preflight or unsafe fallback. Workflow directory at starting revision returned 404; no intentional workflow dispatch; use skip-ci commit. No paid APIs/cloud provisioning or protected path changes. Output commit is the commit containing this record.
+
+Next: examine deterministic replay's external-effect boundary and portable availability of the replay log, including ReVirt as a follow-up lead, while M1 closure pending. Human closure recognition or specific remediation, comparator/licensing and confirmatory protocol approval and independent evaluation environment remain pending. H1–H3 unchanged.

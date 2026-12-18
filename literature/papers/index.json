@@ -4239,6 +4239,25 @@
       ],
       "screened_on": "2026-12-18",
       "independently_reproduced": false
+    },
+    {
+      "id": "P223",
+      "title": "Debugging Operating Systems with Time-Traveling Virtual Machines",
+      "year": 2005,
+      "authors_as_recorded": "Samuel T. King, George W. Dunlap, Peter M. Chen",
+      "doi": null,
+      "doi_verification": "not_located_in_reviewed_publication_metadata",
+      "note_path": "literature/papers/p223-ttvm-2005.md",
+      "evidence_path": "literature/evidence/2026-12-18-p223-ttvm-checkpoint-spacing.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/2005-usenix-annual-technical-conference/debugging-operating-systems-time-traveling",
+        "https://static.usenix.org/events/usenix05/tech/general/king/king_html/index.html",
+        "https://static.usenix.org/event/usenix05/tech/general/king.html"
+      ],
+      "screened_on": "2026-12-18",
+      "independently_reproduced": false
     }
   ]
 }
