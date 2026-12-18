@@ -4277,6 +4277,25 @@
       ],
       "screened_on": "2026-12-18",
       "independently_reproduced": false
+    },
+    {
+      "id": "P225",
+      "title": "Replay Debugging for Distributed Applications",
+      "year": 2006,
+      "authors_as_recorded": "Dennis Geels, Gautam Altekar, Scott Shenker, Ion Stoica",
+      "doi": null,
+      "doi_verification": "not_located_in_reviewed_publication_metadata",
+      "note_path": "literature/papers/p225-liblog-2006.md",
+      "evidence_path": "literature/evidence/2026-12-18-p225-liblog-partial-replay-custody.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/2006-usenix-annual-technical-conference/replay-debugging-distributed-applications",
+        "https://usenix.org/legacy/events/usenix06/tech/geels/geels_html/index.html",
+        "https://static.usenix.org/events/usenix06/tech/geels.html"
+      ],
+      "screened_on": "2026-12-18",
+      "independently_reproduced": false
     }
   ]
 }
