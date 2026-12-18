@@ -4220,6 +4220,25 @@
       ],
       "screened_on": "2026-12-16",
       "independently_reproduced": false
+    },
+    {
+      "id": "P222",
+      "title": "V-Recover: Virtual Machine Recovery When Live Migration Fails",
+      "year": 2023,
+      "authors_as_recorded": "Dinuni Fernando, Jonathan Terner, Ping Yang, Kartik Gopalan",
+      "doi": "10.1109/TCC.2023.3282466",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p222-v-recover-2023.md",
+      "evidence_path": "literature/evidence/2026-12-18-p222-migration-recovery-custody.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://researchconnect.suny.edu/en/publications/v-recover-virtual-machine-recovery-when-live-migration-fails/",
+        "https://kartikgopalan.github.io/publications/vrecover.pdf",
+        "https://doi.org/10.1109/TCC.2023.3282466"
+      ],
+      "screened_on": "2026-12-18",
+      "independently_reproduced": false
     }
   ]
 }
