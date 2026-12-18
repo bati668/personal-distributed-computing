@@ -4258,6 +4258,25 @@
       ],
       "screened_on": "2026-12-18",
       "independently_reproduced": false
+    },
+    {
+      "id": "P224",
+      "title": "ReVirt: Enabling Intrusion Analysis Through Virtual-Machine Logging and Replay",
+      "year": 2002,
+      "authors_as_recorded": "George W. Dunlap, Samuel T. King, Sukru Cinar, Murtaza A. Basrai, Peter M. Chen",
+      "doi": null,
+      "doi_verification": "not_located_in_reviewed_publication_metadata",
+      "note_path": "literature/papers/p224-revirt-2002.md",
+      "evidence_path": "literature/evidence/2026-12-18-p224-revirt-cooperative-log-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/osdi-02/revirt-enabling-intrusion-analysis-through-virtual-machine-logging-and-replay",
+        "https://www.usenix.org/legacy/event/osdi02/tech/full_papers/dunlap/dunlap_html/index.html",
+        "https://dblp.org/rec/conf/osdi/DunlapKCBC02"
+      ],
+      "screened_on": "2026-12-18",
+      "independently_reproduced": false
     }
   ]
 }
