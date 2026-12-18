@@ -4316,6 +4316,27 @@
       ],
       "screened_on": "2026-12-18",
       "independently_reproduced": false
+    },
+    {
+      "id": "P227",
+      "title": "Scalable Causal Message Logging for Wide-Area Environments",
+      "year": 2003,
+      "authors_as_recorded": "Karan Bhatia, Keith Marzullo, Lorenzo Alvisi",
+      "doi": "10.1002/cpe.737",
+      "doi_verification": "bibliographic_metadata_corroborated_doi_redirect_unavailable",
+      "note_path": "literature/papers/p227-hcml-2003.md",
+      "evidence_path": "literature/evidence/2026-12-18-p227-hcml-cache-vs-custody.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://www.cs.cornell.edu/lorenzo/papers/ccjournal.pdf",
+        "https://www.cs.utexas.edu/~lorenzo/publications.html",
+        "https://dblp.org/db/journals/concurrency/concurrency15.html",
+        "https://ftp.math.utah.edu/pub/tex/bib/ccpe.html",
+        "https://doi.org/10.1002/cpe.737"
+      ],
+      "screened_on": "2026-12-18",
+      "independently_reproduced": false
     }
   ]
 }
