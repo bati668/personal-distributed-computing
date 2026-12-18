@@ -1,0 +1,31 @@
+# RQ2/RQ3 — Reclamation, reconfiguration, and repair crosswalk
+
+Date: 2026-12-19 JST. Milestone ID: 1 (open). Starting revision: `65cb04a5cf050521271ba7ac3a2fb1ac143fc388`. Additional spending JPY 0. Targeted counterevidence review of existing indexed works, not a new systematic review or an experiment.
+
+## Source inspection and identity
+
+Queries (2026-12-19): `Petersen Bayou flexible update propagation weakly consistent replication server retirement transfer writes 1997`; `RADON repairable atomic data object networks unrestricted crash repair rate impossibility stable majority 2016`; `DynaStore dynamic atomic storage without consensus reconfiguration garbage collection old configurations state transfer`. Select existing indexed peer-reviewed primary works directly addressing the P233 reclamation question. Full index checked: P161, P164 and P165 already present; no new identity or alternate version added.
+
+| Work | Source and model | Specific counterevidence and limit |
+|---|---|---|
+| P161, Petersen et al., SOSP 1997, DOI 10.1145/268998.266711 | [Author paper copy](https://www.scs.stanford.edu/nyu/03sp/sched/bayou.pdf), sections 3.3–3.4 and 4.3; [existing record](2026-12-08-rq3-bayou-dynamic-membership.md) | A retiring replica stops accepting writes and transfers its remaining writes before exit. Truncation of committed log prefixes can force a nonincremental full database transfer for a sufficiently stale replica; unrepresented local writes are retained. Orderly retirement is not survival of an unreplicated result after sudden loss. |
+| P165, Aguilera et al., PODC 2009, DOI 10.1145/1582716.1582726 | [Author PDF](https://iditkeidar.com/wp-content/uploads/files/ftp/podc078-aguilera.pdf), sections 2 and 5.3; [existing record](2026-12-08-rq3-dynastore-reconfiguration.md) | DynaStore transfers register state and uses majority notification before reconfiguration returns. It permits the old configuration's majority to fail after it ceases to be current under its model. RAMBO additionally requires internal reclamation and completion of earlier operations. DynaStore progress assumes responsive required quorums and finite reconfiguration changes as specified in its model; not a wall-clock lease guarantee. |
+| P164, Konwar et al., OPODIS 2016, DOI 10.4230/LIPIcs.OPODIS.2016.28 | [Publisher PDF](https://drops.dagstuhl.de/storage/00lipics/lipics-vol070-opodis2016/LIPIcs.OPODIS.2016.28/LIPIcs.OPODIS.2016.28.pdf), section 1.2, section 3, Table 1; [existing record](2026-12-08-rq3-diskless-recovery.md) | Unrestricted crash/repair timing can prevent an atomic storage service from guaranteeing progress even with at most one node down or repairing at a time. N1/N2 constrain stability during communication; repair preserves node identity. The cost table is analytical, omits metadata, and is not an application benchmark. |
+
+Relevant PDF extracted text inspected for all three. RADON page index 3 image inspected; screenshot attempts on Bayou indices 5/9, DynaStore 2/7 and RADON 5 failed. No independent proof check, artifact execution, license or raw-data verification. Historical Bayou experimental conditions and RADON/DynaStore theoretical scope remain in linked records; no new measured result.
+
+## Specific unresolved question after P233
+
+The [P233 record](2026-12-19-p233-lazy-gc-knowledge-lag.md) identified lag between durable replacement and knowledge of replacement. The three prior works already supply strong competing mechanisms for log truncation, acknowledged membership replacement, and repair under explicit stability assumptions. Do not equate an application-visible completed reconfiguration with unrestricted physical deletion of arbitrary task dependencies. Do not infer that combining these three algorithms preserves their guarantees.
+
+A particularly relevant interaction not isolated in the prior P233 note is truncation-induced handoff cost at a fixed lease deadline. Consider a destination replica stale enough to require missing committed log entries. Assume equivalent recovery semantics, a reachable source with a retained snapshot, no concurrent writes, sequential data transfer followed by confirmation, a fixed effective bandwidth B > 0, confirmation time c, and remaining lease L. If the required incremental delta is retained, let its transfer size be d. If it has been pruned, let F be the total required full-state transfer including any residual updates. In the illustrative region
+
+d/B + c <= L < F/B + c,
+
+only the incremental alternative fits the deadline under these assumptions. For example, d=20 MB, F=200 MB, B=10 MB/s, c=2 s, L=10 s gives 4 s versus 22 s. Retention trades storage against this later handoff cost. These are hypothetical arithmetic values, not a measurement or new theorem. Bayou already explicitly recognizes the storage/network tradeoff; the example only connects it to the PDC lease and departure setting. A prepared destination, compression, alternate source, longer lease, or a different incremental representation can remove the contrast. During unbounded partition neither transfer is assured.
+
+## Implications for existing gaps, not a new claim
+
+Reference [reconfiguration handoff](../research_gaps/2026-12-08-rq3-reconfiguration-handoff.md), [recovery stability](../research_gaps/2026-12-08-rq3-recovery-stability-envelope.md) and [surviving recovery basis](../research_gaps/2026-12-18-rq2-rq3-gc-surviving-recovery-basis.md). Distinguish retained delta availability, snapshot replacement, membership completion, external-effect metadata, and actual host departure. A later approved comparison should account for full snapshot fallbacks and preparation, not only the bytes in successful incremental handoffs. The proposed benefit of a PDC-specific retention mechanism is challenged if an established bounded-log/snapshot policy with explicit reconfiguration and a task log preserves the same useful outcomes at no greater total resource cost. No baseline selected, no numerical threshold added, no new hypothesis or gap identity, no promotion.
+
+Next: examine indexed selective replication and checkpoint/output-commit work for a conventional way to keep pending external-effect state in a compact snapshot without losing deduplication semantics. No novelty established.
