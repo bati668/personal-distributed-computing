@@ -4337,6 +4337,26 @@
       ],
       "screened_on": "2026-12-18",
       "independently_reproduced": false
+    },
+    {
+      "id": "P228",
+      "title": "Support for Recovery in Mobile Systems",
+      "year": 2002,
+      "authors_as_recorded": "Cris Pedregal-Martin, Krithi Ramamritham",
+      "doi": "10.1109/TC.2002.1039847",
+      "doi_verification": "bibliographic_metadata_corroborated_doi_redirect_unavailable",
+      "note_path": "literature/papers/p228-mobile-recovery-guarantees-2002.md",
+      "evidence_path": "literature/evidence/2026-12-18-p228-mobile-recovery-guarantee-handoff.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://ccs.cs.umass.edu/cris/IEEE-TC-recovery-mobile.pdf",
+        "https://dblp.org/rec/journals/tc/Pedregal-MartinR02",
+        "https://www.researchgate.net/publication/3044528_Support_for_recovery_in_mobile_systems",
+        "https://doi.org/10.1109/TC.2002.1039847"
+      ],
+      "screened_on": "2026-12-18",
+      "independently_reproduced": false
     }
   ]
 }
