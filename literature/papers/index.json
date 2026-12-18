@@ -4438,6 +4438,26 @@
       ],
       "screened_on": "2026-12-18",
       "independently_reproduced": false
+    },
+    {
+      "id": "P233",
+      "title": "Garbage Collection in a Causal Message Logging Protocol",
+      "year": 2005,
+      "authors_as_recorded": "Kwang Sik Chung, Heon-Chang Yu, Seongbin Park",
+      "doi": "10.1007/11557654_18",
+      "doi_verification": "publisher_metadata_confirmed",
+      "note_path": "literature/papers/p233-causal-log-garbage-collection-2005.md",
+      "evidence_path": "literature/evidence/2026-12-19-p233-lazy-gc-knowledge-lag.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://link.springer.com/chapter/10.1007/11557654_18",
+        "https://link.springer.com/book/10.1007/11557654",
+        "https://www.nzdr.ru/data/media/biblio/kolxoz/Cs/CsLn/H/High%20Performance%20Computing%20and%20Communications%2C%201%20conf.%2C%20HPCC%202005%28LNCS3726%2C%20Springer%2C%202005%29%28ISBN%203540290311%29%281139s%29.pdf#page=147",
+        "https://ds.korea.ac.kr/publications.html"
+      ],
+      "screened_on": "2026-12-19",
+      "independently_reproduced": false
     }
   ]
 }
