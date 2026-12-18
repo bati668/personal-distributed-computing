@@ -4397,6 +4397,27 @@
       ],
       "screened_on": "2026-12-18",
       "independently_reproduced": false
+    },
+    {
+      "id": "P231",
+      "title": "Message Logging: Pessimistic, Optimistic, Causal, and Optimal",
+      "year": 1998,
+      "authors_as_recorded": "Lorenzo Alvisi, Keith Marzullo",
+      "doi": "10.1109/32.666828",
+      "doi_verification": "institutional_bibliographic_metadata_corroborated_publisher_content_blocked",
+      "note_path": "literature/papers/p231-message-logging-orphan-free-1998.md",
+      "evidence_path": "literature/evidence/2026-12-18-p231-orphan-free-vs-custody.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://csis.pace.edu/~marchese/CS865/Papers/alvisi_e0149.pdf",
+        "https://apice.unibo.it/bin/view/Publication/LoggingTse24",
+        "https://dblp.org/rec/journals/tse/AlvisiM98",
+        "https://www.cs.cornell.edu/lorenzo/publications.html",
+        "https://doi.org/10.1109/32.666828"
+      ],
+      "screened_on": "2026-12-18",
+      "independently_reproduced": false
     }
   ]
 }
