@@ -4357,6 +4357,26 @@
       ],
       "screened_on": "2026-12-18",
       "independently_reproduced": false
+    },
+    {
+      "id": "P229",
+      "title": "Message Logging in Mobile Computing",
+      "year": 1999,
+      "authors_as_recorded": "Bin Yao, Kuo-Feng Ssu, W. Kent Fuchs",
+      "doi": null,
+      "doi_verification": "candidate_unconfirmed_doi_redirect_unavailable",
+      "note_path": "literature/papers/p229-mobile-message-logging-1999.md",
+      "evidence_path": "literature/evidence/2026-12-18-p229-mobile-log-gc-and-stable-infrastructure.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://citeseerx.ist.psu.edu/document?doi=7a61c11c96b1f3ced9fbeb42e0ee11142bf3c6f2&repid=rep1&type=pdf#page=4",
+        "https://dblp.uni-trier.de/db/conf/ftcs/ftcs99.html",
+        "https://dcl.ee.ncku.edu.tw/wordpress/?page_id=69",
+        "https://doi.org/10.1109/FTCS.1999.781064"
+      ],
+      "screened_on": "2026-12-18",
+      "independently_reproduced": false
     }
   ]
 }
