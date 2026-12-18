@@ -4296,6 +4296,26 @@
       ],
       "screened_on": "2026-12-18",
       "independently_reproduced": false
+    },
+    {
+      "id": "P226",
+      "title": "The Cost of Recovery in Message Logging Protocols",
+      "year": 2000,
+      "authors_as_recorded": "Sriram Rao, Lorenzo Alvisi, Harrick M. Vin",
+      "doi": "10.1109/69.842260",
+      "doi_verification": "bibliographic_metadata_corroborated_doi_redirect_unavailable",
+      "note_path": "literature/papers/p226-message-logging-recovery-2000.md",
+      "evidence_path": "literature/evidence/2026-12-18-p226-hybrid-logging-recovery.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.cs.cornell.edu/lorenzo/papers/tkde2000.pdf",
+        "https://www.cs.cornell.edu/lorenzo/publications.html",
+        "https://dblp.org/db/journals/tkde/tkde12.html",
+        "https://doi.org/10.1109/69.842260"
+      ],
+      "screened_on": "2026-12-18",
+      "independently_reproduced": false
     }
   ]
 }

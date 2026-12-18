@@ -1,0 +1,5 @@
+# P226 — The Cost of Recovery in Message Logging Protocols
+
+Rao, Sriram; Alvisi, Lorenzo; Vin, Harrick M. IEEE Transactions on Knowledge and Data Engineering 12(2), 160–173, March/April 2000. DOI: [10.1109/69.842260](https://doi.org/10.1109/69.842260) (bibliographic metadata corroborated; DOI redirect unavailable on access date). Refereed journal publication; [author-hosted IEEE-formatted PDF](https://www.cs.cornell.edu/lorenzo/papers/tkde2000.pdf), [author bibliography](https://www.cs.cornell.edu/lorenzo/publications.html), [DBLP volume](https://dblp.org/db/journals/tkde/tkde12.html).
+
+Screened 2026-12-18; full text relevant sections and tables inspected. Relevant to RQ2/RQ3: hybrid sender/receiver logging with asynchronous durable receiver copies is established prior art. The 1998 conference and technical report versions are not counted separately. No PDC experiment, independent reproduction, implementation/license verification, or approved baseline selection. See [method and limitations](../evidence/2026-12-18-p226-hybrid-logging-recovery.md).
