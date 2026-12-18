@@ -4458,6 +4458,26 @@
       ],
       "screened_on": "2026-12-19",
       "independently_reproduced": false
+    },
+    {
+      "id": "P234",
+      "title": "Scalable Atomic Visibility with RAMP Transactions",
+      "year": 2014,
+      "authors_as_recorded": "Peter Bailis, Alan Fekete, Ali Ghodsi, Joseph M. Hellerstein, Ion Stoica",
+      "doi": "10.1145/2588555.2588562",
+      "doi_verification": "printed_doi_bibliographic_metadata_confirmed",
+      "note_path": "literature/papers/p234-ramp-atomic-visibility-2014.md",
+      "evidence_path": "literature/evidence/2026-12-19-p234-ramp-read-repair-retention.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.bailis.org/papers/ramp-sigmod2014.pdf",
+        "https://amplab.cs.berkeley.edu/publication/scalable-atomic-visibility-with-ramp-transactions/",
+        "https://dblp.org/rec/conf/sigmod/BailisFHGS14.html",
+        "https://cir.nii.ac.jp/crid/1360579817548894848"
+      ],
+      "screened_on": "2026-12-19",
+      "independently_reproduced": false
     }
   ]
 }
