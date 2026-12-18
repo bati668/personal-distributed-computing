@@ -4377,6 +4377,26 @@
       ],
       "screened_on": "2026-12-18",
       "independently_reproduced": false
+    },
+    {
+      "id": "P230",
+      "title": "Adaptive Checkpointing with Storage Management for Mobile Environments",
+      "year": 1999,
+      "authors_as_recorded": "Kuo-Feng Ssu, Bin Yao, W. Kent Fuchs, Nuno Ferreira Neves",
+      "doi": "10.1109/tr.1999.1028747",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p230-adaptive-checkpoint-storage-leases-1999.md",
+      "evidence_path": "literature/evidence/2026-12-18-p230-storage-lease-expiry.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.di.fc.ul.pt/~nuno/PAPERS/TR-ssu.pdf",
+        "https://researchportal.ulisboa.pt/en/publications/adaptive-checkpointing-with-storage-management-for-mobile-environ/",
+        "https://dcl.ee.ncku.edu.tw/wordpress/?page_id=69",
+        "https://doi.org/10.1109/TR.1999.1028747"
+      ],
+      "screened_on": "2026-12-18",
+      "independently_reproduced": false
     }
   ]
 }
