@@ -1,0 +1,11 @@
+# Iteration — HCML cache and durable custody
+
+Date: 2026-12-18 JST. Milestone ID: 1 (open). Starting revision: `4af4148a254328def6f7383298a0c877beb6eb48`. Additional spending JPY 0.
+
+Verified GitHub main and governing AGENTS, loop, vision, questions, strategy, constitution, acceptance criteria, milestones, access/role/promotion rules, H1–H3, implementation status, historical foundation/sandbox evidence, previous P226 memory and evidence, M1 closure packet and starting index. No holdout access. Starting counts 226 distinct IDs and normalized titles, 178 populated distinct DOI strings, 175 published relevant-section and 51 author-manuscript/metadata labels. Screened one distinct archival work, [P227](../literature/papers/p227-hcml-2003.md), with [primary-source evidence and limitations](../literature/evidence/2026-12-18-p227-hcml-cache-vs-custody.md). Expected totals 227/179 and 175/52; same-work 2001 versions and abstract-only mobile GC follow-up not counted. Index update commit `097395f124a12aacf7cc431348a68668eebeb7c2`. Uniform verified-relevant count unknown.
+
+Targeted prior-art result: hierarchical caching of recovery metadata predates PDC; reported 97% reduction is modeled added transmission overhead, not end-to-end latency or recovery time. Cache presence does not establish durable custody under permanent borrowed-host loss. H1–H3 unchanged; no new experiment, formal proof, candidate execution, independent reproduction, promotion or comparator selection. No major claim.
+
+Local Git ls-remote failed DNS (exit 128), /mnt/data empty, bwrap absent from PATH. check_repository.py not executed; run_checks.py not applicable (documentation-only changes). Historical sandbox failure and missing independent credentials/private holdout remain unresolved; no new isolation test. Workflow directory fetch returned 404; no dispatch, all commit messages request skip CI. No paid API or cloud provisioning, protected paths unchanged. No whole-repository hash audit. Output commit contains this record.
+
+Next: inspect 2004 mobile causal logging and log garbage-collection rules under irreversible membership loss, subject to source access. Human recognition of M1 or concrete remediation, protocol/comparator/license decisions and independent evaluator environment remain pending.
