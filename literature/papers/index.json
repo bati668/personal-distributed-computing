@@ -4559,6 +4559,27 @@
       ],
       "screened_on": "2026-12-20",
       "independently_reproduced": false
+    },
+    {
+      "id": "P239",
+      "title": "Fault Tolerant Horizontal Computation Offloading",
+      "year": 2023,
+      "authors_as_recorded": "Alexander Droob, Daniel Morratz, Frederik Langkilde Jakobsen, Jacob Carstensen, Magnus Mathiesen, Rune Bohnstedt, Michele Albano, Sergio Moreschini, Davide Taibi",
+      "doi": "10.1109/EDGE60047.2023.00036",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p239-workrs-fault-tolerant-offloading-2023.md",
+      "evidence_path": "literature/evidence/2026-12-20-p239-workrs-checkpoint-failure-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://vbn.aau.dk/files/755948925/IEEE_Edge_Checkpointing.pdf",
+        "https://vbn.aau.dk/en/publications/fault-tolerant-horizontal-computation-offloading/",
+        "https://researchportal.tuni.fi/en/publications/fault-tolerant-horizontal-computation-offloading/",
+        "https://doi.org/10.1109/EDGE60047.2023.00036",
+        "https://arxiv.org/abs/2305.18219"
+      ],
+      "screened_on": "2026-12-20",
+      "independently_reproduced": false
     }
   ]
 }
