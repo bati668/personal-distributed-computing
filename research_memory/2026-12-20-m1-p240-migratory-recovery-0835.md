@@ -1,0 +1,11 @@
+# Iteration — Context-aware migratory service recovery boundary
+
+Date: 2026-12-20 JST (08:35 iteration). Milestone ID: 1 (open). Starting revision: `afc6738986936c3e9e74b3fb3956867546863180`. Additional spending JPY 0.
+
+Read main, AGENTS, research loop, constitution, vision, questions, strategy, acceptance criteria, milestones, access/promotion policy, roles, H1–H3, proposed directory, index, previous memory, M1 closure and H3 handoff, implementation status and historical foundation/sandbox records; listed evidence (398), memory (401), gaps (118), experiments (4), proposed (4). No holdout read. Prior 239 works, 190 distinct populated normalized DOI strings, 185 publication-format relevant-section labels and 54 manuscript/metadata labels. New P240 is one provisional distinct work; planned index 240/191/186/54 respectively. Uniformly verified relevant count unknown. No complete corpus re-audit.
+
+[Evidence](../literature/evidence/2026-12-20-p240-migratory-service-recovery-boundary.md) and [P240](../literature/papers/p240-riva-context-aware-fault-tolerance-2008.md): selected explicit client backup and recovery timing denominator. Conference-format text and three rendered pages inspected; one screenshot and DOI resolver failed. No source artifact/rights verification or execution. No H1–H3 validation, formal proof, baseline adoption or promotion. No change to criteria, holdout, policies, or research direction.
+
+Local Git ls-remote exited 128 (github.com DNS failure); no checkout in /mnt/data and bwrap absent from PATH. check_repository.py not executed; run_checks.py not applicable (documentation-only). No new sandbox preflight, no unsandboxed execution. Historical isolation failure and absent independent evaluator credentials/private holdout remain. No paid APIs, cloud starts or installations. Four changed documentation/index paths only, with [skip ci] to avoid triggering CI. Output revision is the commit containing this record.
+
+Next: prioritize a concrete existing source deficiency or a human M1 closure decision; if continuing this source, inspect the SRE lead (2015) separately for redundant local/remote execution after deduplication. H3 fixed-version fixture approval, comparator/license and safe execution remain pending; no new fixture requirement.
