@@ -4478,6 +4478,27 @@
       ],
       "screened_on": "2026-12-19",
       "independently_reproduced": false
+    },
+    {
+      "id": "P235",
+      "title": "Just-in-Time Provisioning for Cyber Foraging",
+      "year": 2013,
+      "authors_as_recorded": "Kiryong Ha, Padmanabhan Pillai, Wolfgang Richter, Yoshihisa Abe, Mahadev Satyanarayanan",
+      "doi": "10.1145/2462456.2464451",
+      "doi_verification": "secondary_doi_and_institutional_venue_metadata_publisher_access_failed",
+      "note_path": "literature/papers/p235-jit-provisioning-cyber-foraging-2013.md",
+      "evidence_path": "literature/evidence/2026-12-19-p235-provisioning-preparation-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://istc-cc.cmu.edu/publications/papers/2013/ha-mobisys-vmsynthesis-2013.pdf",
+        "https://www.istc-cc.cmu.edu/publications/papers/2013/ha-mobisys-vmsynthesis-2013_abs.shtml",
+        "https://doi.org/10.1145/2462456.2464451",
+        "https://www.scilit.com/publications/d1e85e64cd5cd859486948f5cc01b48e",
+        "https://dblp.org/pid/01/4626.html"
+      ],
+      "screened_on": "2026-12-19",
+      "independently_reproduced": false
     }
   ]
 }
