@@ -1,0 +1,23 @@
+# P072 — TransProc version declarations and timing provenance
+
+Date: 2026-12-19 JST. Milestone ID: 1 (open). Starting revision: `b6430edbd712be6ad66bac524b1ff5ef29222ac3`. Additional spending JPY 0. Static source and history inspection only; no execution or independent reproduction.
+
+## Search and identity
+
+Known-item searches on 2026-12-19: "UNIFICO Magnified View heterogeneous ISA thread migration TransProc HetCRIU CRIU 3.17.1 Popcorn artifact 2512.24530"; "github systems-nuts TransProc experiments recode timing results CRIU HetCRIU Dapper". Re-read [arXiv v2 HTML](https://arxiv.org/html/2512.24530v2), sections 6.1 and 6.9. Original conference DOI 10.1145/3640537.3641565; extension DOI 10.48550/arXiv.2512.24530 (v2 2026-01-02). Same work P072; no count increment. Follow-up to [prior CSV audit](2026-12-19-p072-transproc-artifact-csv-audit.md).
+
+## Version provenance
+
+At public TransProc commit 6ed08ad518c311dce78805200fc824b8fd76fd77, [Makefile.versions](https://github.com/systems-nuts/TransProc/blob/6ed08ad518c311dce78805200fc824b8fd76fd77/criu-3.15/Makefile.versions) (blob 493ae9ac872f01c291920461015f65db71604779) explicitly declares major 3, minor 15, empty sublevel/extra. [Makefile](https://github.com/systems-nuts/TransProc/blob/6ed08ad518c311dce78805200fc824b8fd76fd77/criu-3.15/Makefile) (blob c33494bec8d153a41986ab72285bab84128812a2) includes that file and generates the version header. Path-specific history returned one commit, [8385478](https://github.com/systems-nuts/TransProc/commit/83854784cbe0303a7b7357c12deb3ac1e61a2af3), 2021-05-13, importing CRIU 3.15. This is stronger than inferring a version from directory naming. Section 6.1 of the extension describes HetCRIU in relation to CRIU 3.17.1 and links TransProc as its extended Dapper implementation. The public source version declaration differs from that description; it does not identify the binary used by the authors, prove the exact upstream ancestry of all modifications, or establish a paper error. Need exact runtime binary version, build provenance and figure-to-revision mapping.
+
+The pinned nested [COPYING](https://github.com/systems-nuts/TransProc/blob/6ed08ad518c311dce78805200fc824b8fd76fd77/criu-3.15/COPYING) (blob b04304ea07273ca57ca9e82c6a92705eed2d6ef3) declares GPLv2 and LGPLv2.1 for lib/ unless otherwise stated. The root MIT notice is not a sufficient component-wide license assessment. No adoption, redistribution or full dependency audit.
+
+## Timing provenance
+
+Path-specific history for [IS B CSV](https://github.com/systems-nuts/TransProc/blob/6ed08ad518c311dce78805200fc824b8fd76fd77/experiments/results/is.O0.B.csv) returned [d1fbb9f](https://github.com/systems-nuts/TransProc/commit/d1fbb9f51a0caaf98b051fbd0e48e2fc9caedbd5), 2025-04-25. [PR 25](https://github.com/systems-nuts/TransProc/pull/25) metadata: merged same day, no description, zero issue/review comments reported. This does not explain the arithmetic discrepancy. The CSV predates the Jan 2026 manuscript version. Exact Figure 18 mapping is still unknown. Do not infer that the reported total or phase sum is the correct elapsed time.
+
+Both pinned IS-B O0 makefiles ([Popcorn](https://github.com/systems-nuts/TransProc/blob/6ed08ad518c311dce78805200fc824b8fd76fd77/experiments/is.popcorn.O0.B/Makefile), [Unifico](https://github.com/systems-nuts/TransProc/blob/6ed08ad518c311dce78805200fc824b8fd76fd77/experiments/is.unifico.O0.B/Makefile)) include common.mk. [common.mk](https://github.com/systems-nuts/TransProc/blob/6ed08ad518c311dce78805200fc824b8fd76fd77/experiments/common.mk) has separate process, tracing, dump, recode, restoration, and SSH/SCP operations. Hyperfine measures selected commands separately; default warmup=5/runs=1, whereas README suggests warmup=3/runs=3 for recoding. No verified single end-to-end timing ledger or trial-level association for the CSV. Section 6.9 explicitly uses O0 for both compilers (Popcorn transformation restriction), despite the general O1 setup statement in 6.1; the O0 CSV naming is therefore consistent with that comparison, not itself a discrepancy. Section 6.9 excludes SSH transfer cost. No new numerical performance claim; previous phase-sum discrepancy remains unexplained.
+
+## Research consequence
+
+For RQ2 retain comparator as literature evidence, not an adopted executable baseline. A future approved reproduction should bind binary versions and hashes to per-attempt events, phase definitions, wall-clock elapsed and transfer bytes. Exact versions of all dependencies, licensing closure, actual repetitions, raw logs, uncertainty and correctness remain unresolved. No code executed, no experiment or proof, no independent evaluation, no new indexed work or depth upgrade. No major result asserted.
