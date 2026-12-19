@@ -4539,6 +4539,26 @@
       ],
       "screened_on": "2026-12-19",
       "independently_reproduced": false
+    },
+    {
+      "id": "P238",
+      "title": "Energy-aware adaptive offloading of soft real-time jobs in mobile edge clouds",
+      "year": 2021,
+      "authors_as_recorded": "Joaquim Silva, Eduardo R. B. Marques, Luís M. B. Lopes, Fernando Silva",
+      "doi": "10.1186/s13677-021-00251-9",
+      "doi_verification": "publisher_version_of_record_doi_confirmed",
+      "note_path": "literature/papers/p238-jay-energy-aware-offloading-2021.md",
+      "evidence_path": "literature/evidence/2026-12-20-p238-jay-energy-deadline-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://link.springer.com/article/10.1186/s13677-021-00251-9",
+        "https://doi.org/10.1186/s13677-021-00251-9",
+        "https://arxiv.org/abs/2102.05504",
+        "https://github.com/jqmmes/Jay/tree/2a11ecb0241a2aad6ecd8f905e8942630c9b1a27"
+      ],
+      "screened_on": "2026-12-20",
+      "independently_reproduced": false
     }
   ]
 }
