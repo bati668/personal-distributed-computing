@@ -4661,6 +4661,27 @@
       ],
       "screened_on": "2026-12-21",
       "independently_reproduced": false
+    },
+    {
+      "id": "P244",
+      "title": "Scheduling Speculative Tasks in a Compute Farm",
+      "year": 2005,
+      "authors_as_recorded": "David Petrou, Garth A. Gibson, Gregory R. Ganger",
+      "doi": "10.1109/SC.2005.62",
+      "doi_verification": "dblp_publication_metadata_confirmed_publisher_resolution_failed",
+      "note_path": "literature/papers/p244-batchactive-scheduling-2005.md",
+      "evidence_path": "literature/evidence/2026-12-21-p244-batchactive-non-ai-comparator.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.pdl.cmu.edu/ftp/Scheduling/sc05.pdf",
+        "https://pdl.cmu.edu/PDL-FTP/Scheduling/sc05_abs.shtml",
+        "https://dblp.uni-trier.de/rec/conf/sc/PetrouGG05.html",
+        "https://pdl.cmu.edu/batchactive/index.shtml",
+        "https://doi.org/10.1109/SC.2005.62"
+      ],
+      "screened_on": "2026-12-21",
+      "independently_reproduced": false
     }
   ]
 }
