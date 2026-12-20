@@ -1,0 +1,7 @@
+# RQ3 — Provisional remote-log versus carried-device custody boundary (Tango)
+
+2026-12-20. Starting revision `6090da08e57604babddb6377b2aee50ba3d108df`. Unvalidated gap candidate; not a new hypothesis version, comparator adoption or acceptance gate.
+
+[P241 evidence](../evidence/2026-12-20-p241-tango-remote-log-custody.md) documents deterministic client/server co-execution and output gated by a nearby backup log. Its recovery mechanism presupposes access to the backup after a server stop. Existing [Workrs evidence](../evidence/2026-12-20-p239-workrs-control-data-ack-boundary.md) and [migratory-service evidence](../evidence/2026-12-20-p240-migratory-service-recovery-boundary.md) already distinguish custody from recoverability.
+
+Conditional case: a result is visible, the remote log contains an event required for equivalent continuation, the carried replica has not obtained it, and all remote resources become unreachable. If neither the event nor an equivalent reconstruction is available locally, the local replica cannot guarantee the same continuation. Counterevidence would be a locally complete log/state, an equivalent deterministic reconstruction, or a reachable approved recovery source (the last changes the failure condition). Ordinary local-first methods may already solve the relevant workload; novelty is unknown. This note does not impose additional requirements on the existing fixed-version H3 fixture. No execution or formal validation.

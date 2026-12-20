@@ -4600,6 +4600,26 @@
       ],
       "screened_on": "2026-12-20",
       "independently_reproduced": false
+    },
+    {
+      "id": "P241",
+      "title": "Accelerating Mobile Applications through Flip-Flop Replication",
+      "year": 2015,
+      "authors_as_recorded": "Mark S. Gordon, David Ke Hong, Peter M. Chen, Jason Flinn, Scott Mahlke, Zhuoqing Morley Mao",
+      "doi": "10.1145/2742647.2742649",
+      "doi_verification": "conference_format_pdf_imprint_corroborated_by_university_copies",
+      "note_path": "literature/papers/p241-tango-flip-flop-replication-2015.md",
+      "evidence_path": "literature/evidence/2026-12-20-p241-tango-remote-log-custody.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://web.eecs.umich.edu/~pmchen/Rio/papers/gordon15.pdf",
+        "https://web.eecs.umich.edu/~zmao/Papers/Tango.pdf",
+        "https://www.cse.umich.edu/awards/pdfs/mobisys15.pdf",
+        "https://doi.org/10.1145/2742647.2742649"
+      ],
+      "screened_on": "2026-12-20",
+      "independently_reproduced": false
     }
   ]
 }
