@@ -4620,6 +4620,26 @@
       ],
       "screened_on": "2026-12-20",
       "independently_reproduced": false
+    },
+    {
+      "id": "P242",
+      "title": "AsyncTool: Evaluating the Asynchronous Function Calling Capability under Multi-Task Scenarios",
+      "year": 2026,
+      "authors_as_recorded": "Kou Shi, Ziao Zhang, Shiting Huang, Avery Nie, Zhen Fang, Qiuchen Wang, Lin Chen, Huaian Chen, Zehui Chen, Feng Zhao",
+      "doi": "10.18653/2026.findings-emnlp.982",
+      "doi_verification": "acl_anthology_publication_metadata_confirmed",
+      "note_path": "literature/papers/p242-asynctool-2026.md",
+      "evidence_path": "literature/evidence/2026-12-21-p242-asynctool-clock-and-quality.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://aclanthology.org/2026.findings-emnlp.982/",
+        "https://aclanthology.org/2026.findings-emnlp.982.pdf",
+        "https://arxiv.org/abs/2605.27995",
+        "https://github.com/StoKou/repo-asynctool/tree/0177f26aa05a6a2c887d4e68382b235ca97ddce0"
+      ],
+      "screened_on": "2026-12-21",
+      "independently_reproduced": false
     }
   ]
 }
