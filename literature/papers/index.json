@@ -4682,6 +4682,27 @@
       ],
       "screened_on": "2026-12-21",
       "independently_reproduced": false
+    },
+    {
+      "id": "P245",
+      "title": "Soylent: A Word Processor with a Crowd Inside",
+      "year": 2010,
+      "authors_as_recorded": "Michael S. Bernstein, Greg Little, Robert C. Miller, Björn Hartmann, Mark S. Ackerman, David R. Karger, David Crowell, Katrina Panovich",
+      "doi": "10.1145/1866029.1866078",
+      "doi_verification": "dblp_and_institutional_publication_metadata_doi_resolver_failed",
+      "note_path": "literature/papers/p245-soylent-crowd-editing-2010.md",
+      "evidence_path": "literature/evidence/2026-12-21-p245-soylent-quality-and-delivery-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://people.csail.mit.edu/msbernst/papers/soylent-uist2010.pdf",
+        "https://hci.cs.stanford.edu/publications/paper.php?id=224",
+        "https://dblp.uni-trier.de/rec/conf/uist/BernsteinLMHAKCP10.html",
+        "https://doi.org/10.1145/1866029.1866078",
+        "https://code.google.com/archive/p/soylent"
+      ],
+      "screened_on": "2026-12-21",
+      "independently_reproduced": false
     }
   ]
 }
