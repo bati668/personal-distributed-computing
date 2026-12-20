@@ -1,0 +1,11 @@
+# Iteration — P184 ExoFlow local-storage artifact provenance
+
+Date: 2026-12-20 JST (13:36 iteration). Milestone ID: 1 (open). Starting revision: `5200cdbc5946214096444bd15e86246adbcb115e`. Additional spending JPY 0.
+
+GitHub read and push permission verified. Read pinned AGENTS, canonical loop, vision/questions/strategy, constitution, criteria, milestones, roles, access/promotion policies, H1–H3, implementation status, historical foundation and sandbox probe, closure consolidation, H3 fixed-version handoff and latest DBOS memory. Listed evidence (403), memory (406), proposed (4), experiment and run directories (4 each). Starting index: 241 distinct IDs, 192 distinct populated DOI strings, 187 full-text relevant-section and 54 manuscript-plus-metadata labels; uniform verified-relevant count unknown. No index change.
+
+Selected targeted P184 follow-up because the earlier record left artifact license and local feasibility unresolved. See [evidence](../literature/evidence/2026-12-20-p184-exoflow-local-storage-artifact.md). Fixed artifact revision obtained, local Ray storage route and patched KV behavior inspected, root Apache-2.0 versus MIT package classifier discrepancy recorded, missing example import target noted. Paper architecture and AWS evaluation pages inspected visually. No new work counted, no scientific test, formal proof, reproduction, adopted comparator or milestone promotion. H1–H3 remain proposed/unvalidated.
+
+Local git ls-remote failed DNS (exit 128); /mnt/data has no checkout and bwrap is absent on PATH. Repository checker not executed; run_checks not applicable to documentation-only change. Historical isolation preflight failed; no new candidate execution. Independent credentials/environment and private holdout remain unprovisioned. Workflow directory lookup 404; request CI skip. No holdout access, protected path change, paid API, cloud provisioning, package installation or major publication. Output revision is the commit containing this record.
+
+Next: prioritize human M1 closure and concrete evidence deficiencies rather than expanding counts; no additional prerequisite for the existing H3 fixture. Protocol/comparator/license approval and supported isolation remain pending.
