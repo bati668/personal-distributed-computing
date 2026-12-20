@@ -4724,6 +4724,28 @@
       ],
       "screened_on": "2026-12-21",
       "independently_reproduced": false
+    },
+    {
+      "id": "P247",
+      "title": "MyriadHub: Efficiently Scaling Personalized Email Conversations with Valet Crowdsourcing",
+      "year": 2017,
+      "authors_as_recorded": "Nicolas Kokkalis, Chengdiao Fan, Johannes Roith, Michael S. Bernstein, Scott R. Klemmer",
+      "doi": "10.1145/3025453.3025954",
+      "doi_verification": "proceedings_pdf_and_dblp_metadata_doi_resolver_failed",
+      "note_path": "literature/papers/p247-myriadhub-conversation-recycling-2017.md",
+      "evidence_path": "literature/evidence/2026-12-21-p247-myriadhub-delegated-work-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://d.ucsd.edu/srk/papers/2017/MyriadHub-CHI2017.pdf",
+        "https://hci.stanford.edu/publications/paper.php?id=336",
+        "https://dblp.uni-trier.de/rec/conf/chi/KokkalisFRBK17.html",
+        "https://chi2017.acm.org/proceedings.html",
+        "https://doi.org/10.1145/3025453.3025954",
+        "https://hci.stanford.edu/research/myriad/"
+      ],
+      "screened_on": "2026-12-21",
+      "independently_reproduced": false
     }
   ]
 }
