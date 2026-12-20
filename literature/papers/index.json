@@ -4640,6 +4640,27 @@
       ],
       "screened_on": "2026-12-21",
       "independently_reproduced": false
+    },
+    {
+      "id": "P243",
+      "title": "Your LLM Agents are Temporally Blind: The Misalignment Between Tool Use Decisions and Human Time Perception",
+      "year": 2026,
+      "authors_as_recorded": "Yize Cheng, Arshia Soltani Moakhar, Chenrui Fan, Parsa Hosseini, Kazem Faghih, Zahra Sodagar, Wenxiao Wang, Soheil Feizi",
+      "doi": "10.18653/v1/2026.findings-acl.1848",
+      "doi_verification": "acl_anthology_publication_metadata_confirmed",
+      "note_path": "literature/papers/p243-tictoc-temporal-blindness-2026.md",
+      "evidence_path": "literature/evidence/2026-12-21-p243-tictoc-clock-and-scoring-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://aclanthology.org/2026.findings-acl.1848/",
+        "https://aclanthology.org/2026.findings-acl.1848.pdf",
+        "https://arxiv.org/abs/2510.23853",
+        "https://github.com/chengez/TicToc/tree/db6352b548c505c322fe8c1b7d7b2a37fca43bd9",
+        "https://huggingface.co/datasets/yizecheng/TicToc"
+      ],
+      "screened_on": "2026-12-21",
+      "independently_reproduced": false
     }
   ]
 }
