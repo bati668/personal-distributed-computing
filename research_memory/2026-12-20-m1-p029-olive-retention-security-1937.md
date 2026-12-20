@@ -1,0 +1,11 @@
+# Iteration — P029 Olive retention and security-domain boundary
+
+Date: 2026-12-20 JST. Milestone ID: 1 (open). Starting revision: `9868f9b851a36e03b2900dd5b186c1c6de99f2e9`. Additional spending JPY 0.
+
+Read pinned AGENTS, canonical loop, vision/questions/strategy, constitution, criteria, milestones, access/promotion/roles, H1–H3, implementation status, foundation execution and recorded sandbox probe, M1 closure, H3 fixed-version handoff, latest P028 memory, P029 note and earlier reviews. Listed memory/evidence and experiment runs; no holdout content read. Index: 241 unique IDs, 192 distinct populated DOI strings, 187 published relevant-section and 54 manuscript-plus-metadata labels; uniformly verified relevant count unknown.
+
+Selected bounded M1 follow-up [P029 evidence](../literature/evidence/2026-12-20-p029-olive-retention-security-boundary.md) as planned in prior memory. Primary paper relevant sections and images checked; targeted artifact search did not establish implementation availability or license. The delta is explicit epoch retention and equivalent-security-domain assumptions plus transient storage overhead, not a new paper, new scientific result, or adopted comparator. Index unchanged; no H1–H3 transition, new experiment, independent reproduction, or formal proof.
+
+Local Git ls-remote failed DNS (exit 128), /mnt/data no checkout, Python present, bwrap absent on PATH. Repository checker not executed; run_checks not applicable to documentation-only iteration. No new sandbox preflight or candidate execution; historical failed preflight, missing evaluator credential separation and private holdout remain unresolved. No protected changes, cloud provisioning, paid API, or workflow requested. Output revision is commit containing this record.
+
+Next: prioritize a concrete remaining gap in existing prior art (e.g., cross-domain credential delegation evidence for state migration, checking existing records first) without expanding H3 fixture requirements. M1 closure, H3 protocol/comparator/license and supported isolated evaluation remain human decisions. No change to research scope, budget, criteria, or publication status.
