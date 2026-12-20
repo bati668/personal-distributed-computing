@@ -4703,6 +4703,27 @@
       ],
       "screened_on": "2026-12-21",
       "independently_reproduced": false
+    },
+    {
+      "id": "P246",
+      "title": "WingIt: Efficient Refinement of Unclear Task Instructions",
+      "year": 2018,
+      "authors_as_recorded": "V. K. Chaithanya Manam, Alexander J. Quinn",
+      "doi": "10.1609/hcomp.v6i1.13338",
+      "doi_verification": "secondary_metadata_and_citing_publication_doi_resolver_failed",
+      "note_path": "literature/papers/p246-wingit-instruction-refinement-2018.md",
+      "evidence_path": "literature/evidence/2026-12-21-p246-wingit-clarification-quality-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://ojs.aaai.org/index.php/HCOMP/article/download/13338/13186",
+        "https://aq.gs/papers/wingit.pdf",
+        "https://dblp1.uni-trier.de/db/conf/hcomp/hcomp2018.html",
+        "https://doi.org/10.1609/hcomp.v6i1.13338",
+        "https://bishtref.com/articles/10.1609/hcomp.v6i1.13338"
+      ],
+      "screened_on": "2026-12-21",
+      "independently_reproduced": false
     }
   ]
 }
