@@ -1,0 +1,11 @@
+# Iteration — P025 Beldi artifact and cloud boundary
+
+Date: 2026-12-20 JST (14:37 iteration). Milestone ID: 1 (open). Starting revision: `0674ab3d72f67582cb7be69f89c332d2ffd7eca3`. Additional spending JPY 0.
+
+Verified repository access and push permission, starting main revision; inspected pinned AGENTS, loop, vision/questions/strategy, constitution, criteria, milestone registry, roles, access and promotion policies, H1–H3, recent research memory, implementation status, foundation execution and historical sandbox probe, closure consolidation and fixed-version H3 handoff. Inspected repository path inventory without retrieving holdout contents. Index: 241 distinct IDs, 192 distinct nonempty DOI strings, 187 full-text relevant-section and 54 manuscript-plus-metadata depth labels. Uniform verified-relevant count remains unknown. No index modification.
+
+Selected concrete unresolved P025 artifact question from the December 8 review. [Evidence](../literature/evidence/2026-12-20-p025-beldi-artifact-cloud-boundary.md) records fixed upstream revision, MIT root license, cloud-dependent reproduction scripts, default SDK clients, retention implementation and limits. No new paper, experiment, proof, independent reproduction, comparator adoption or promotion. H1–H3 remain proposed/unvalidated.
+
+Current local git ls-remote failed DNS (exit 128); /mnt/data contained no checkout, bubblewrap not on PATH; Go executable present but no candidate build or execution. Repository checker not run because no local checkout; run_checks not applicable to documentation-only change. Historical isolation failure remains the last verified preflight; no fresh candidate probe. Independent credentials/environment and private holdout unprovisioned per pinned status. No workflow files in starting tree; request CI skip. No holdout content access, protected changes, paid APIs, cloud provisioning, package installation, major publication or expense. Output revision is the commit containing this record.
+
+Next: M1 closure decision remains the critical path; only address concrete unresolved evidence while pending. Existing H3 fixed-version protocol/comparator/license and supported isolation decisions remain pending; no additional prerequisite introduced.

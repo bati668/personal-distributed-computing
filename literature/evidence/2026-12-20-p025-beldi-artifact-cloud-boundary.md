@@ -1,0 +1,26 @@
+# P025 — Beldi artifact deployment and retention boundary
+
+Date: 2026-12-20 JST. Milestone ID: 1 (open). Starting revision: 0674ab3d72f67582cb7be69f89c332d2ffd7eca3. Additional spending JPY 0.
+
+## Selection and source provenance
+
+The [2026-12-08 Beldi/Olive review](2026-12-08-rq2-rq3-beldi-olive-custody.md) explicitly left artifact revision, license and local deployability unaudited. This follow-up addresses those specific deficiencies, not another paper or a new H3 fixture requirement. Searches: `USENIX OSDI 2020 Fault-tolerant and Transactional Stateful Serverless Workflows Beldi artifact github transaction log garbage collection external services exactly once`; `Beldi serverless workflows OSDI 2020 DOI DBLP artifact Beldi source code AWS local`. Include official proceedings, the matching paper copy and author artifact; exclude secondary summaries and duplicate extended version. [P025](../papers/p025-beldi-2020.md) already indexed; DOI not supplied by [official proceedings](https://www.usenix.org/conference/osdi20/presentation/zhang-haoran), OSDI 2020 pp. 1187–1204. The official PDF URL failed; [alternate paper copy](https://snowchord.com/papers/beldi-osdi20.pdf) visually inspected PDF pages 9 and 11 (one-based), Sections 5 and 7; [extended version](https://arxiv.org/abs/2010.06706) same work. No new DOI or paper.
+
+## Fixed artifact and feasibility
+
+Author repository [eniac/Beldi, revision 91280e1cfcadb5343c8d9320e0942414c06ce706](https://github.com/eniac/Beldi/tree/91280e1cfcadb5343c8d9320e0942414c06ce706), master head at inspection, commit date 2023-01-18 UTC. Not established as exact 2020 experiment revision.
+
+- [Root LICENSE](https://github.com/eniac/Beldi/blob/91280e1cfcadb5343c8d9320e0942414c06ce706/LICENSE) MIT. [go.mod](https://github.com/eniac/Beldi/blob/91280e1cfcadb5343c8d9320e0942414c06ce706/go.mod) declares Go 1.14, seven listed dependencies (one explicitly indirect), including AWS SDK Go v1.34.6 and Lambda Go v1.19.1. No transitive licensing/security or build verification.
+- [scripts/README.md](https://github.com/eniac/Beldi/blob/91280e1cfcadb5343c8d9320e0942414c06ce706/scripts/README.md) says the container is for configuration, deployment and plotting; actual runtime is AWS Lambda. It warns full application experiments cost hundreds of US dollars and persistent collectors can incur costs after experiments. This is an upstream historical warning, not a current quote. Fast mode is not a no-cloud mode or full reproduction.
+- [common.go](https://github.com/eniac/Beldi/blob/91280e1cfcadb5343c8d9320e0942414c06ce706/pkg/beldilib/common.go#L10-L32) initializes AWS shared configuration and Lambda/DynamoDB clients. A custom DynamoDB endpoint example is commented out. This is not a working local backend; changing an endpoint alone would not establish local Lambda invocation, recovery or equivalent database behavior.
+- [single-operation script](https://github.com/eniac/Beldi/blob/91280e1cfcadb5343c8d9320e0942414c06ce706/scripts/singleop/run.sh) cleans cloud logs, initializes tables, deploys via Serverless and requests HTTP gateway URLs. Do not execute it in the zero-budget research environment. No scripts, packages, containers or cloud services started.
+
+## Retention implementation boundary
+
+[common.go](https://github.com/eniac/Beldi/blob/91280e1cfcadb5343c8d9320e0942414c06ce706/pkg/beldilib/common.go#L23-L32) initializes T to 60 seconds; [controlflow.go](https://github.com/eniac/Beldi/blob/91280e1cfcadb5343c8d9320e0942414c06ce706/pkg/beldilib/controlflow.go#L400-L409) sets completion and timestamp; [gc.go](https://github.com/eniac/Beldi/blob/91280e1cfcadb5343c8d9320e0942414c06ce706/pkg/beldilib/gc.go) selects completed intents older than T, clears records and later clears dangling rows. [collector.go](https://github.com/eniac/Beldi/blob/91280e1cfcadb5343c8d9320e0942414c06ce706/pkg/beldilib/collector.go) selects old unfinished asynchronous intents. T is a source default, not measured retention, not a PDC threshold, and not necessarily the paper deployment setting. Actual collection depends on scheduling and configuration. Section 5 assumes a bounded execution lifetime. Delayed retries from a disconnected carried device would need a separately established identity/retention contract; no proof of indefinite disconnected retry, no confirmed defect, no new mechanism claimed.
+
+Original conditions from prior review: Lambda 1 GB, DynamoDB strongly consistent reads, collector interval one minute, account limit 1,000 concurrent functions; primitive tests 1 request/s for ten minutes; source-reported latency roughly 2–4x against a weaker semantic comparator. No new quantitative measurements. A hypothetical local port would not reproduce original cloud performance. No formal adoption of Beldi or alteration of baseline.
+
+## Interpretation
+
+The unresolved artifact question is narrower: fixed source and root license confirmed; supplied reproduction procedure incompatible with no cloud and zero budget; local port feasibility remains unknown. This qualifies existing H2/H3 prior-art evidence, not a validation or a new gate for the fixed-version local-first fixture. Preserve the existing human approval requirements.
