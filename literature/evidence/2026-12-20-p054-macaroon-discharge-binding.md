@@ -1,0 +1,36 @@
+# P054 — Macaroon discharge binding and verifier dependency boundary
+
+Date: 2026-12-20 JST. Milestone ID: 1 (open). Starting revision: `9382aeaa805ad5766abf403eb71eda683cb7376f`. Additional spending: JPY 0. Documentary follow-up only, no new paper or experimental result.
+
+## Selection and source provenance
+
+Follow the [WAVE review](2026-12-20-p055-wave-proof-portability-freshness.md) and [existing P054 record](../papers/p054-macaroons-2014.md). The [delegation and escrow review](2026-12-04-delegation-and-escrow.md) already records attenuation, discharge credentials, expiry and the image-sharing prototype. The [credential handoff review](2026-12-09-credential-reissuance-handoff.md) already distinguishes transferability from sender constraint. The concrete remaining question is whether carrying a pre-acquired third-party discharge suffices for a modified authorizing credential, and whether library signature verification evaluates the conditions. Checked the existing card, related records and evidence/memory filenames; this is not an exhaustive duplicate-content audit. No index entry added.
+
+Targeted queries (accessed 2026-12-20): "Macaroons NDSS 2014 third party discharge offline cached bind prepare for request paper Macaroons cookies contextual caveats"; "go macaroons github macaroon verify discharge bind third party caveat test license"; "Macaroons Cookies with Contextual Caveats NDSS 2014 Birgisson discharge binding cached discharge pdf". Include the original research and a pinned implementation with inspectable verification logic, tests and license. This is known-item follow-up, not exhaustive screening.
+
+- Birgisson et al., Macaroons: Cookies with Contextual Caveats for Decentralized Authorization in the Cloud, NDSS 2014, DOI [10.14722/ndss.2014.23212](https://doi.org/10.14722/ndss.2014.23212), [conference record](https://www.ndss-symposium.org/ndss2014/ndss-2014-programme/macaroons-cookies-contextual-caveats-decentralized-authorization-cloud/), [institutional copy with DOI cover](https://research.chalmers.se/publication/539211/file/539211_Fulltext.pdf), [author-hosted copy](https://theory.stanford.edu/~ataly/Papers/macaroons.pdf). Inspected the latter's pp. 7–8, Sections IV.B–C (including Figure 8) by text and page image; author-hosted copy has a placeholder DOI, so identity uses conference and institutional metadata. Google-hosted PDF direct open failed; Google publication metadata was accessible.
+- Go implementation release v2.1.0, pinned to [1679699b0b723e05f9f16c45b4c6cbd46adb2c78](https://github.com/go-macaroon/macaroon/tree/1679699b0b723e05f9f16c45b4c6cbd46adb2c78), commit date 2018-08-22. Not established as the paper's prototype. Retrieved source, tests, module manifest and license; root license text corresponds to BSD-3-Clause. Three direct requirements in go.mod (quicktest, go-cmp, x/crypto); dependency closure, advisory disposition, compatibility with current toolchains and execution unverified. No adoption.
+
+## Documentary extraction
+
+The paper's request preparation binds the third-party discharge to the final authorizing credential before submission. Discharge collection may be recursive. The target checks the resulting set and its own first-party predicates before dispatching an authorized operation. An already prepared discharge set is therefore not interchangeable with an unbound set for a changed parent signature. The Go library concretely mutates the discharge signature in Bind; AddFirstPartyCaveat changes the primary credential through the caveat chain, and verification recomputes bindings against the supplied primary signature. Carrying only a bound copy should not be treated as sufficient for later attenuation. This is a conditional source-derived interpretation, not a new cryptographic theorem, attack finding or executed rebinding test.
+
+In the pinned [macaroon.go lines 193–277](https://github.com/go-macaroon/macaroon/blob/1679699b0b723e05f9f16c45b4c6cbd46adb2c78/macaroon.go#L193-L277), Verify accepts a root key, caller-supplied predicate callback, and supplied discharges. VerifySignature collects the first-party predicates without deciding their truth. [Lines 311–383](https://github.com/go-macaroon/macaroon/blob/1679699b0b723e05f9f16c45b4c6cbd46adb2c78/macaroon.go#L311-L383) show recursive local verification using the supplied discharges, rejection if missing or unused, and a guard against using one discharge twice in a verification. No network fetch or trusted-clock service is performed by this recursive path itself; the callback and root-key lookup may have external dependencies. This is not a guarantee that a complete application authorizes offline, nor that a disconnected verifier learns new revocations.
+
+## Test evidence and limits
+
+Pinned [macaroon_test.go lines 250–324](https://github.com/go-macaroon/macaroon/blob/1679699b0b723e05f9f16c45b4c6cbd46adb2c78/macaroon_test.go#L250-L324), [608–641](https://github.com/go-macaroon/macaroon/blob/1679699b0b723e05f9f16c45b4c6cbd46adb2c78/macaroon_test.go#L608-L641), [706–734](https://github.com/go-macaroon/macaroon/blob/1679699b0b723e05f9f16c45b4c6cbd46adb2c78/macaroon_test.go#L706-L734):
+
+| Fixture | Expected assertion (not observed) |
+|---|---|
+| Required discharge absent, local predicate true | Verification error |
+| Matching prepared discharge, predicate true | Success |
+| Matching prepared discharge, predicate false | Verification error |
+| Discharge signed with mismatching root key | Signature mismatch |
+| VerifySignature with valid credential set | Returns four predicate strings without checking their truth |
+
+These are upstream in-process unit test expectations, with synthetic credential keys, supplied discharges and a map-backed condition callback. No WAN partition, device migration, clock rollback, revocation propagation, latency or resource measurements in these selected tests. The existing original paper's local-network Node.js experiment is already recorded in P054 (four conditions, about 470 microseconds additional average verification time); no new performance extraction claimed. No code was executed, no experiment or independent reproduction counted. Root/license sources: [LICENSE](https://github.com/go-macaroon/macaroon/blob/1679699b0b723e05f9f16c45b4c6cbd46adb2c78/LICENSE), [go.mod](https://github.com/go-macaroon/macaroon/blob/1679699b0b723e05f9f16c45b4c6cbd46adb2c78/go.mod).
+
+## PDC interpretation
+
+For RQ2, distinguish serialization of already bound credential material from preservation of authority to prepare a future request after the primary credential is attenuated. Also distinguish signature validity, condition satisfaction (possibly needing fresh context), and acceptance of an external action. A local task-state copy does not transfer the target service's root-key authority. A prepared discharge is not evidence that an action was accepted or that authority has not been revoked. If credentials are carried, their exposure and scope need explicit treatment; do not export root keys merely to make a borrowed execution host self-contained. This is prior-art boundary clarification, not novelty or a new requirement for the minimal H3 fixed-version fixture. No threshold, baseline, proposed hypothesis, or milestone status changed.
