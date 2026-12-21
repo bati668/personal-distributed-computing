@@ -1,0 +1,11 @@
+# Iteration — P248 matched migration cost and retained-run denominator
+
+Date: 2026-12-21 JST. Milestone ID: 1 (open). Starting revision: `219e5bc4a9b93397757245950632cce20bf38404`. Additional spending JPY 0.
+
+Pinned main, read AGENTS, loop, constitution, vision, questions, strategy, criteria, milestones, role/access/promotion policies, H1–H3, implementation status, foundation and historical sandbox probe, recent memory, M1 closure, H3 handoff and prior P068 evidence. Listed relevant evidence, gaps, proposed hypotheses, memory and public experiment runs. No holdout contents accessed. Index blob c2aeec4abff2bb12648d66ef4cdb14d4142bf557: 247 distinct IDs, 198 distinct populated DOI strings, depth 193/54. New P248 appended after title/DOI deduplication; planned post-commit counts 248 IDs, 199 DOI strings, depth 194/54. Uniform verified-relevant count unknown. No new version counted twice.
+
+See [P248 evidence](../literature/evidence/2026-12-21-p248-kubernetes-migration-matched-cost-and-denominator.md) and [paper record](../literature/papers/p248-containers-on-the-move-2025.md). Fresh primary-source search and rendered table review, pinned upstream script and CSV inspection, retained-row arithmetic. Similar image sizes but different migration times; stage buckets include non-network work. 1030 retained Redis rows recomputed, 543 reported exclusions; conditional descriptive numbers only. No upstream execution, new scientific experiment, independent reproduction, formal proof or H1–H3 validation. No licensing approval or new H3 requirement.
+
+Local /mnt/data search found no checkout, git ls-remote failed DNS (exit 128), bwrap/criu/kubectl not found on PATH; Python 3.13.5. Historical isolation failure unchanged; no new preflight or candidate execution. check_repository.py not executed (no checkout); run_checks.py not applicable (documentation/index only). No paid API, cloud/workflow launch, package installation, protected-path modification, holdout or major publication. Output revision is the commit containing this record.
+
+Next bounded M1 task: review source-backed recovery endpoint equivalence or exact transferred bytes only if not already documented; prioritize approval of M1 and H3 public protocol, comparator/licensing and supported execution boundary. Independent credentials/private holdout remain pending.

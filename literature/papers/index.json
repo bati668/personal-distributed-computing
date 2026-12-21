@@ -4746,6 +4746,27 @@
       ],
       "screened_on": "2026-12-21",
       "independently_reproduced": false
+    },
+    {
+      "id": "P248",
+      "title": "Containers on the Move: An Experimental Analysis of Container Migration in Kubernetes",
+      "year": 2025,
+      "authors_as_recorded": "Rinchen Kolodziejczyk, Anthony Mamaril, Wissem Soussi, Gürkan Gür",
+      "doi": "10.1109/icc52391.2025.11161983",
+      "doi_verification": "publication_format_pdf_and_institutional_peer_review_metadata_and_dblp",
+      "note_path": "literature/papers/p248-containers-on-the-move-2025.md",
+      "evidence_path": "literature/evidence/2026-12-21-p248-kubernetes-migration-matched-cost-and-denominator.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://digitalcollection.zhaw.ch/server/api/core/bitstreams/0a215d62-b3cc-4221-b58b-165c1b31358e/content",
+        "https://digitalcollection.zhaw.ch/items/9811d5b7-17d2-4158-93c5-ac54b7341f7d",
+        "https://dblp.dagstuhl.de/rec/conf/icc/KolodziejczykMSG25.html",
+        "https://doi.org/10.1109/icc52391.2025.11161983",
+        "https://github.com/RinchenKolo/ContMigration/tree/cc57abba94954a350cfa80fa9b38246133b46c32"
+      ],
+      "screened_on": "2026-12-21",
+      "independently_reproduced": false
     }
   ]
 }
