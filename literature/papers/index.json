@@ -4874,6 +4874,26 @@
       ],
       "screened_on": "2026-12-22",
       "independently_reproduced": false
+    },
+    {
+      "id": "P254",
+      "title": "Reading Between the Lines: Modeling User Behavior and Costs in AI-Assisted Programming",
+      "year": 2024,
+      "authors_as_recorded": "Mozannar, Bansal, Fourney, Horvitz",
+      "doi": "10.1145/3613904.3641936",
+      "doi_verification": "institutional final published version metadata and proceedings-format PDF confirmed",
+      "note_path": "literature/papers/p254-cups-programming-costs-2024.md",
+      "evidence_path": "literature/evidence/2026-12-22-p254-cups-post-acceptance-verification.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/3613904.3641936",
+        "https://dspace.mit.edu/entities/publication/b07fa80a-16c5-459c-8e1b-1dbab6e168a2",
+        "https://www.erichorvitz.com/Reading_between_the_lines_CHI_2024.pdf",
+        "https://github.com/microsoft/coderec_programming_states"
+      ],
+      "screened_on": "2026-12-22",
+      "independently_reproduced": false
     }
   ]
 }
