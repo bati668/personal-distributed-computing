@@ -1,0 +1,34 @@
+# P248 — Restore identity and service-routing endpoint audit
+
+Date: 2026-12-21 JST. Milestone ID: 1 (open). Starting revision: `b30a86643875d3101b09394e35728b96d5f9a240`. Additional spending JPY 0. Static source and specification review only. P248 DOI 10.1109/ICC52391.2025.11161983 is already indexed; no new work or alternate version counted.
+
+## Selection and provenance
+
+Follow the [previous P248 evidence](2026-12-21-p248-kubernetes-migration-matched-cost-and-denominator.md), which identified the Running endpoint, retained-run denominator and manual state checks in the publication, and the [earlier continuation endpoint review](2026-12-10-rq2-migration-continuation-endpoints.md). The new question is whether the *available deployment manifests* bind the restored Pod to the intended checkpoint identity and existing service route. This is not a new general endpoint concept. Search strings: "Kubernetes pod phase Running not ready readiness probe checkpoint restore CRIU container checkpoint API Kubernetes docs"; "Containers on the Move experimental analysis container migration Kubernetes Kolodziejczyk manual validation Redis MongoDB checkpoint readiness 2025"; "Kubernetes container checkpoint restore CRI-O checkpointed container pod readiness probe application data verification official documentation"; "site:kubernetes.io/docs/concepts/services-networking/service selector labels service endpoints Kubernetes"; "site:kubernetes.io/docs/concepts/containers/images imagePullPolicy Always digest tag mutable Kubernetes". Retrieved the official [Pod lifecycle](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/), [probe specification](https://kubernetes.io/docs/concepts/workloads/pods/probes/), [Service specification](https://kubernetes.io/docs/concepts/services-networking/service/), and [image specification](https://kubernetes.io/docs/concepts/containers/images/) on this date. Current docs, not an assertion of the exact historical cluster version. No new primary paper PDF extraction; previous experimental conditions remain in the linked record. Targeted selection, not an exhaustive literature search.
+
+## Fixed artifact observations
+
+Upstream revision [cc57abb](https://github.com/RinchenKolo/ContMigration/tree/cc57abba94954a350cfa80fa9b38246133b46c32), the same revision as prior evidence, not confirmed to be the exact paper experiment revision. Read the three complete restore manifests and two complete Service manifests:
+
+| Workload | Restore manifest (blob) | Pod app label | Readiness probe / digest reference |
+|---|---|---|---|
+| Redis | [restore_redis-0.yaml](https://github.com/RinchenKolo/ContMigration/blob/cc57abba94954a350cfa80fa9b38246133b46c32/migration/yaml/restore_redis-0.yaml) 005a7528c2e9ab4fcbdc768dc963aba71f1accbf | redis-restore | absent / absent |
+| MongoDB | [restore_mongo-0.yaml](https://github.com/RinchenKolo/ContMigration/blob/cc57abba94954a350cfa80fa9b38246133b46c32/migration/yaml/restore_mongo-0.yaml) c2d493c8ed3e780d9db45bc27078940915ec8aaf | mongo-restore | absent / absent |
+| CPU | [restore_cpu-0.yaml](https://github.com/RinchenKolo/ContMigration/blob/cc57abba94954a350cfa80fa9b38246133b46c32/migration/yaml/restore_cpu-0.yaml) 4e7044c7b06b41d3d9aa04b8ba045629c5216e54 | cpu-restore | absent / absent |
+
+All three specify the mutable checkpoint tag and Always pull policy; none declares readinessGates. This does not establish the actual deployed configuration (admission or out-of-band operations could change it).
+
+| Existing Service manifest | Selector | Match against inspected restored template |
+|---|---|---|
+| [Redis service](https://github.com/RinchenKolo/ContMigration/blob/cc57abba94954a350cfa80fa9b38246133b46c32/mem_intensive/yaml/svc.yaml) 7ebf8d4e1574627b21fe0b09f0a87849d94b31bc | app=redis | no |
+| [Mongo service](https://github.com/RinchenKolo/ContMigration/blob/cc57abba94954a350cfa80fa9b38246133b46c32/disk_rw_intensive/yaml/svc.yaml) 208777d7c87ec8830c9e1befdf0c5ba5d9f27e6d | app=mongo | no |
+
+Source StatefulSet templates use app=redis and app=mongo, respectively. Mongo restore StatefulSet's serviceName refers to mongo-service, which does not itself change the Service's selector. Under the inspected declarations, assuming no extra labels, selector changes, alternate routing or cluster/namespace proxy, neither of these two existing selectors matches its corresponding restored Pod. Cross-cluster routing is a separate problem. This is a static comparison of two label pairs, not observed unreachability or a rate over migration attempts.
+
+[Migration script](https://github.com/RinchenKolo/ContMigration/blob/cc57abba94954a350cfa80fa9b38246133b46c32/migration/migration.sh#L90-L120), blob 3f51296f09799cbcbf843d4304a9283e1aa9cd97, builds and pushes the checkpoint tag, applies the restore manifest and waits on phase=Running before recording destination-ready and total time. Later deletes the restored StatefulSet (lines 152–154). The inspected main sequence does not record destination image digest, Service endpoint convergence or a fresh client request tied to the destination. The paper's manual checks may have been performed separately. Do not claim that the paper reported failed handoffs or that the registry returned stale data. No artifact or experiment adoption; upstream reuse license and exact paper revision remain unverified.
+
+## Bounded semantic counterexample (deductive, unexecuted)
+
+Let the intended checkpoint have logical version v2 and a prior checkpoint v1, both of which can start the same application. A mutable tag can resolve to either digest if its registry binding changes or an intended publication is not established. Both Pods can report Running, and even an application health check could return the same success. If the client's route still targets the source, a state read might also return the expected value without testing the destination. Thus the observation Running (or Running plus generic health) does not imply intended artifact identity, destination attribution or semantic continuation. A digest binds image content, not logical freshness, authoritativeness, or correctness; it must be linked to the intended checkpoint instance. A Service selector match is not itself proof of client request success.
+
+For a future bounded RQ2 comparison, a public synthetic version marker and deterministic continuation step, checked via the declared client route with destination attribution and source-loss assumptions disclosed, would distinguish these cases. Measure time until the already-required useful continuation, not merely a process start; do not add a new acceptance threshold or expand the fixed H3 M0–M2 fixture. This is a diagnostic proposal within existing endpoint semantics, not an approved experiment, scientific result, formal proof or novelty claim. Existing mechanisms may suffice.
