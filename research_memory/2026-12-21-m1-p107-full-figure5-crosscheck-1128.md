@@ -1,0 +1,11 @@
+# Iteration — P107 full Figure 5 analytic cross-check
+
+Date: 2026-12-21 JST. Milestone ID: 1 (open). Starting revision: `66551517618fbc447331326ed518da449fc4d63a`. Additional spending JPY 0.
+
+Verified repository metadata and main head, AGENTS and research loop, constitution, vision/questions/strategy, acceptance criteria, milestones, roles, access/promotion policy, H1–H3 and proposed directory, recent memory/evidence directories, M1 closure consolidation, prior P107 recurrence/figure/analysis records, implementation status and historical experiment and sandbox evidence. Index blob c2aeec4abff2bb12648d66ef4cdb14d4142bf557: 247 papers, 198 distinct nonempty normalized DOI strings, 193 full-text relevant-section and 54 manuscript/metadata labels, zero indexed independent reproductions; uniformly verified relevant count unknown. No new papers or index change.
+
+[Evidence](../literature/evidence/2026-12-21-p107-full-figure5-analytic-crosscheck.md) extends the earlier three-cell analytic check to all 15 v3 Figure 5 values and all 5 minimizing choices; all match at displayed precision under a specified alternative arithmetic convention, not a verified algorithm implementation or repair process. Fresh source and search queries recorded; v4 HTML header accessible through unversioned HTML, explicit v4 PDF and direct DOI access failed, v3 PDF pages visually checked. No verified software artifact/license. Hand calculations only, no new scientific experiment, formal verification or independent reproduction; H1–H3 unchanged. Offline recurrence computation is feasible in principle but faithful comparator adoption is unresolved.
+
+Local git DNS failure exit 128; no checkout, check_repository.py not executed. bwrap absent; no new preflight or candidate execution. run_checks.py not applicable. No protected changes, holdout access, paid API, cloud launch or promotion. Output revision is the commit containing this record.
+
+Next bounded work: specify a public same-workload event accounting fixture that distinguishes actually retried from merely charged redo actions and separates notification delay from human active time; first check existing records to avoid repetition. Human closure/protocol/comparator/license and independent environment decisions remain pending; no additional H3 prerequisite.
