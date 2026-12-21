@@ -1,0 +1,13 @@
+# Iteration — P252 public failover denominator audit
+
+Date: 2026-12-22 JST. Milestone ID: 1 (open). Starting revision: `0e229a2cf802d6da6f6146adace41c9640c76c38`. Additional spending JPY 0.
+
+Confirmed main HEAD and GitHub read/write permissions; read governing AGENTS, vision, questions, strategy, constitution, criteria, milestones, loop, roles, access and promotion policies, H1–H3, implementation status, pinned index, recent memory listing and P252 records, closure evidence, H3 handoff excerpt, foundation and historical sandbox record. No holdout access. Selected the specific unresolved raw-attempt-denominator question recorded by the preceding iteration.
+
+New [evidence](../literature/evidence/2026-12-22-p252-jointlambda-failover-denominator-artifact-audit.md): publisher data availability statement, arXiv v3 HTML section 6.3, pinned public artifact tree and all 15 notebook JSON sources inspected. 278 blobs; no CSV or other listed raw-data file extensions; zero saved notebook output objects; seven notebooks reference CSV inputs. No matched failure-inclusive Fig. 15 ledger located. Conditional count arithmetic clarifies why the exact reported SLO reduction cannot be recovered from the nominal schedule alone. No claim that author data do not exist; no experiments or code execution.
+
+Index unchanged: 252 distinct IDs and normalized titles, 202 populated distinct DOI strings, 197 published-format relevant-section labels and 55 manuscript-plus-metadata labels. Uniform verified-relevant count unknown. New registrations 0; new scientific experiments 0; independent reproductions 0; machine-checked proofs 0. H1–H3 remain proposed/unvalidated. Public infrastructure evidence historical only.
+
+Local /mnt/data empty at inspection; Python 3.13.5; git ls-remote DNS failure exit 128; bwrap not on PATH. No local checkout; check_repository.py not executed; run_checks.py not applicable (no code changes). No fresh sandbox preflight, candidate execution or unsandboxed fallback. Historical failed preflight, unseparated credentials and unprovisioned private holdout unchanged. .github/workflows contents returned 404 at pinned revision; commit marked [skip ci], no workflow intentionally started. No paid APIs, cloud provisioning, protected changes, or major publication.
+
+Output revision: commit containing this record. Next: prioritize human closure/protocol review; do not repeat the Jointλ artifact search absent new data. If still pending, target only a new concrete evidence-quality issue within M1. Human decisions remain M1 closure, fixed H3 public protocol, comparator/license and approved supported execution boundary.
