@@ -4852,6 +4852,28 @@
       ],
       "screened_on": "2026-12-22",
       "independently_reproduced": false
+    },
+    {
+      "id": "P253",
+      "title": "Investigating the Effects of LLM Use on Critical Thinking Under Time Constraints: Access Timing and Time Availability",
+      "year": 2026,
+      "authors_as_recorded": "Jiayin Zhi, Harsh Kumar, Mina Lee",
+      "doi": "10.1145/3772318.3791796",
+      "doi_verification": "author_manuscript_and_dblp_proceedings_metadata",
+      "note_path": "literature/papers/p253-llm-critical-thinking-time-2026.md",
+      "evidence_path": "literature/evidence/2026-12-22-p253-llm-access-timing-quality-interaction.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1145/3772318.3791796",
+        "https://dblp.org/rec/conf/chi/ZhiKL26",
+        "https://hcirxiv.org/2026.chi.1483/",
+        "https://arxiv.org/abs/2603.08849",
+        "https://arxiv.org/html/2603.08849v1",
+        "https://criticalthinking-ai.app/"
+      ],
+      "screened_on": "2026-12-22",
+      "independently_reproduced": false
     }
   ]
 }
