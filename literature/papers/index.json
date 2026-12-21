@@ -4830,6 +4830,28 @@
       ],
       "screened_on": "2026-12-22",
       "independently_reproduced": false
+    },
+    {
+      "id": "P252",
+      "title": "Jointλ: Orchestrating Serverless Workflows on Jointcloud FaaS Systems",
+      "year": 2026,
+      "authors_as_recorded": "Rui Li, Jianfei Liu, Zhilin Yang, Peichang Shi, Guodong Yi, Huaimin Wang",
+      "doi": "10.1002/spe.70084",
+      "doi_verification": "official_publisher_metadata_confirmed",
+      "note_path": "literature/papers/p252-jointlambda-2026.md",
+      "evidence_path": "literature/evidence/2026-12-22-p252-jointlambda-compute-storage-failure-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1002/spe.70084",
+        "https://doi.org/10.1002/spe.70084",
+        "https://arxiv.org/abs/2505.21899",
+        "https://arxiv.org/pdf/2505.21899v3",
+        "https://github.com/lihuahua123/jointlambda/tree/8af0f3e997bba6609a526686ab0f23ee59d0cdd6",
+        "https://github.com/lihuahua123/jointlambda/blob/8af0f3e997bba6609a526686ab0f23ee59d0cdd6/LICENSE"
+      ],
+      "screened_on": "2026-12-22",
+      "independently_reproduced": false
     }
   ]
 }
