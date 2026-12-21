@@ -4808,6 +4808,28 @@
       ],
       "screened_on": "2026-12-22",
       "independently_reproduced": false
+    },
+    {
+      "id": "P251",
+      "title": "Kappa: A Programming Framework for Serverless Computing",
+      "year": 2020,
+      "authors_as_recorded": "Wen Zhang, Vivian Fang, Aurojit Panda, Scott Shenker",
+      "doi": "10.1145/3419111.3421277",
+      "doi_verification": "publication_format_pdf_and_dblp_proceedings_metadata",
+      "note_path": "literature/papers/p251-kappa-serverless-2020.md",
+      "evidence_path": "literature/evidence/2026-12-22-p251-kappa-restart-control-plane-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://people.eecs.berkeley.edu/~zhangwen/papers/kappa.pdf",
+        "https://dblp.org/db/conf/cloud/socc2020.html",
+        "https://doi.org/10.1145/3419111.3421277",
+        "https://kappa.cs.berkeley.edu/",
+        "https://github.com/NetSys/kappa/tree/de1ab3393d1e6358f66427645c77833d4dc99693",
+        "https://github.com/NetSys/kappa/blob/de1ab3393d1e6358f66427645c77833d4dc99693/LICENSE"
+      ],
+      "screened_on": "2026-12-22",
+      "independently_reproduced": false
     }
   ]
 }
