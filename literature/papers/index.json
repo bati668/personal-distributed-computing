@@ -4767,6 +4767,27 @@
       ],
       "screened_on": "2026-12-21",
       "independently_reproduced": false
+    },
+    {
+      "id": "P249",
+      "title": "Wasm-R3: Record-Reduce-Replay for Realistic and Standalone WebAssembly Benchmarks",
+      "year": 2024,
+      "authors_as_recorded": "Baek, Getz, Sim, Lehmann, Titzer, Ryu, Pradel",
+      "doi": "10.1145/3689787",
+      "doi_verification": "publication_format_pdf_and_institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p249-wasm-r3-2024.md",
+      "evidence_path": "literature/evidence/2026-12-22-p249-wasm-r3-replay-coverage-and-cost.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://dlehmann.eu/publications/Wasm-R3-oopsla2024.pdf",
+        "https://pure.kaist.ac.kr/en/publications/wasm-r3-record-reduce-replay-for-realistic-and-standalone-webasse/",
+        "https://2024.splashcon.org/details/splash-2024-oopsla/130/Wasm-R3-Record-Reduce-Replay-for-Realistic-and-Standalone-WebAssembly-Benchmarks",
+        "https://doi.org/10.1145/3689787",
+        "https://github.com/sola-st/wasm-r3/tree/edf50faf0048a01bd43a55ad2938fa01afa246fc"
+      ],
+      "screened_on": "2026-12-22",
+      "independently_reproduced": false
     }
   ]
 }
