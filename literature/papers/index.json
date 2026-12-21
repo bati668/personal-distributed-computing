@@ -4788,6 +4788,26 @@
       ],
       "screened_on": "2026-12-22",
       "independently_reproduced": false
+    },
+    {
+      "id": "P250",
+      "title": "RRC: Responsive Replicated Containers",
+      "year": 2022,
+      "authors_as_recorded": "Diyu Zhou, Yuval Tamir",
+      "doi": null,
+      "doi_verification": "not_located_in_reviewed_publication_metadata",
+      "note_path": "literature/papers/p250-rrc-responsive-replicated-containers-2022.md",
+      "evidence_path": "literature/evidence/2026-12-22-p250-rrc-replay-latency-and-recovery-rate.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/atc22/presentation/zhou-diyu",
+        "https://www.usenix.org/system/files/atc22-zhou-diyu.pdf",
+        "https://dblp.org/rec/conf/usenix/ZhouT22.html",
+        "https://zhou-diyu.github.io/publications/"
+      ],
+      "screened_on": "2026-12-22",
+      "independently_reproduced": false
     }
   ]
 }
