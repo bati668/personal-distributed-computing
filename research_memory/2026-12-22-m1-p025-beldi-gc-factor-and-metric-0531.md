@@ -1,0 +1,13 @@
+# Iteration — P025 GC experimental factor and metric audit
+
+Date: 2026-12-22 JST. Milestone ID: 1 (open). Starting revision: `ee1a2a95061017e7b326f39df75b12ebb0f7a6c2`. Additional spending JPY 0.
+
+Confirmed main HEAD and read/write permissions. Read AGENTS, governing SSOTs, loop, roles, access and promotion policies, H1–H3, implementation status, pinned index, recent memory and evidence listings, prior P025 records, closure evidence, foundation record and execution-directory listing. No holdout access.
+
+[New evidence](../literature/evidence/2026-12-22-p025-beldi-gc-factor-and-metric-audit.md): reviewed Beldi Figure 16 and Sections 5/7.3/7.5, public fixed-revision configuration and collection/plot scripts, and official Lambda metric definition. Available artifact schedules GC every 1 or 10 minutes while retaining the same source T=60 s and provider timeout; paper describes varying T. Available plot has four arms, no 30-minute GC arm; the transaction-labeled script uses the ordinary build target rather than the distinct txn build target. Duration percentiles exclude cold starts and are not end-to-end completion time; result path has no raw data beyond .gitignore. Exact experiment revision/configuration and raw data unknown; no allegation of a paper error. This audit is distinct from earlier retention/deployment reviews. No new comparator or threshold.
+
+Pinned index: 252 distinct IDs and normalized titles, 202 distinct populated DOI strings, 197 full_text_relevant_sections labels, 55 preprint_full_text_relevant_sections_published_metadata labels. New registered works 0, uniform verified-relevant count unknown. New scientific experiments 0, independent reproductions 0, machine-checked proofs 0. H1–H3 proposed/unvalidated.
+
+Local /mnt/data empty; Python 3.13.5; git ls-remote DNS failure exit 128, bwrap absent. No checkout, check_repository.py not executed; run_checks.py not applicable (documentation only). No fresh sandbox preflight or candidate execution/fallback. Historical public toy suite evidence unchanged; separate evaluator credentials and private holdout remain absent. .github/workflows lookup at starting revision returned 404; use [skip ci], no workflow intentionally started. No paid APIs, cloud provisioning, protected-path changes, or major publication.
+
+Output revision: commit containing this record. Next: prioritize human M1 closure, fixed H3 public protocol, comparator/license and supported isolation. Avoid repeating Beldi or Jointλ artifact work without new source evidence. Pending approval, only specific new evidence-quality issues under the existing M1 scope.
