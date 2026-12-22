@@ -5114,6 +5114,25 @@
       ],
       "screened_on": "2026-12-23",
       "independently_reproduced": false
+    },
+    {
+      "id": "P266",
+      "title": "Local recovery and partial snapshot in distributed stateful stream processing",
+      "year": 2025,
+      "authors_as_recorded": "Takdir, Hiroyuki Kitagawa, Toshiyuki Amagasa",
+      "doi": "10.1007/s10115-025-02509-z",
+      "doi_verification": "publisher_version_of_record_html",
+      "note_path": "literature/papers/p266-takdir-partial-snapshot-2025.md",
+      "evidence_path": "literature/evidence/2026-12-23-p266-recovery-placement-cost-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://link.springer.com/article/10.1007/s10115-025-02509-z",
+        "https://doi.org/10.1007/s10115-025-02509-z",
+        "https://github.com/takdir-rex/regsnap-plus/tree/8501c9dad2e58aea5ef55eebb375f6fa57939018"
+      ],
+      "screened_on": "2026-12-23",
+      "independently_reproduced": false
     }
   ]
 }
