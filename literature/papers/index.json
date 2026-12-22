@@ -4894,6 +4894,26 @@
       ],
       "screened_on": "2026-12-22",
       "independently_reproduced": false
+    },
+    {
+      "id": "P255",
+      "title": "Assistance or Disruption? Exploring and Evaluating the Design and Trade-offs of Proactive AI Programming Support",
+      "year": 2025,
+      "authors_as_recorded": "Kevin Pu, Daniel Lazaro, Ian Arawjo, Haijun Xia, Ziang Xiao, Tovi Grossman, Yan Chen",
+      "doi": "10.1145/3706598.3713357",
+      "doi_verification": "proceedings_format_author_copy_and_dblp_metadata_confirmed",
+      "note_path": "literature/papers/p255-codellaborator-proactive-assistance-2025.md",
+      "evidence_path": "literature/evidence/2026-12-22-p255-codellaborator-interruption-and-denominator.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/3706598.3713357",
+        "https://dblp.org/rec/conf/chi/PuLAXXG025.html",
+        "https://kevinpjk.github.io/assets/pdf/codellaborator_chi_2025.pdf",
+        "https://arxiv.org/abs/2502.18658"
+      ],
+      "screened_on": "2026-12-22",
+      "independently_reproduced": false
     }
   ]
 }
