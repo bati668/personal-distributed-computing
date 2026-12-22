@@ -5093,6 +5093,27 @@
       ],
       "screened_on": "2026-12-23",
       "independently_reproduced": false
+    },
+    {
+      "id": "P265",
+      "title": "Styx: Transactional Stateful Functions on Streaming Dataflows",
+      "year": 2025,
+      "authors_as_recorded": "Kyriakos Psarakis, George Christodoulou, George Siachamis, Marios Fragkoulis, Asterios Katsifodimos",
+      "doi": "10.1145/3725363",
+      "doi_verification": "institutional_publication_metadata_and_acm_format_pdf",
+      "note_path": "literature/papers/p265-psarakis-styx-2025.md",
+      "evidence_path": "literature/evidence/2026-12-23-p265-deterministic-replay-egress-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/3725363",
+        "https://research.tudelft.nl/en/publications/styx-transactional-stateful-functions-on-streaming-dataflows/",
+        "https://2025.sigmod.org/toc-3-3.html",
+        "https://giorgoschristodoulou.github.io/styx_sigmod25.pdf",
+        "https://github.com/delftdata/styx"
+      ],
+      "screened_on": "2026-12-23",
+      "independently_reproduced": false
     }
   ]
 }
