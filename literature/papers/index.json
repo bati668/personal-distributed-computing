@@ -4972,6 +4972,26 @@
       ],
       "screened_on": "2026-12-22",
       "independently_reproduced": false
+    },
+    {
+      "id": "P259",
+      "title": "A Distributed, Decoupled System for Losslessly Streaming Dynamic Light Probes to Thin Clients",
+      "year": 2021,
+      "authors_as_recorded": "Michael Stengel, Zander Majercik, Benjamin Boudaoud, Morgan McGuire",
+      "doi": "10.1145/3458305.3463379",
+      "doi_verification": "ACM_reference_format_in_author_camera_ready_and_ACM_SIGMM_proceedings_listing",
+      "note_path": "literature/papers/p259-light-probe-streaming-2021.md",
+      "evidence_path": "literature/evidence/2026-12-22-p259-split-rendering-resource-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/3458305.3463379",
+        "https://www.sigmm.org/opentoc/MMSys2021-TOC",
+        "https://d1qx31qr3h6wln.cloudfront.net/publications/Lossless_Lightprobe_Streaming_camera_ready.pdf",
+        "https://arxiv.org/abs/2103.05875"
+      ],
+      "screened_on": "2026-12-22",
+      "independently_reproduced": false
     }
   ]
 }
