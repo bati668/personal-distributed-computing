@@ -5133,6 +5133,26 @@
       ],
       "screened_on": "2026-12-23",
       "independently_reproduced": false
+    },
+    {
+      "id": "P267",
+      "title": "Clonos: Consistent Causal Recovery for Highly-Available Streaming Dataflows",
+      "year": 2021,
+      "authors_as_recorded": "Pedro F. Silvestre, Marios Fragkoulis, Diomidis Spinellis, Asterios Katsifodimos",
+      "doi": "10.1145/3448016.3457320",
+      "doi_verification": "institutional_publication_metadata_and_acm_format_pdf",
+      "note_path": "literature/papers/p267-silvestre-clonos-2021.md",
+      "evidence_path": "literature/evidence/2026-12-23-p267-causal-logging-failure-depth.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/3448016.3457320",
+        "https://research.tudelft.nl/en/publications/clonos-consistent-causal-recovery-for-highly-available-streaming-/",
+        "https://asterios.katsifodimos.com/assets/publications/clonos-sigmod2021.pdf",
+        "https://github.com/delftdata/clonos"
+      ],
+      "screened_on": "2026-12-23",
+      "independently_reproduced": false
     }
   ]
 }
