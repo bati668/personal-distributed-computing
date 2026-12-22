@@ -1,0 +1,9 @@
+# Iteration — P260 optical timing and prediction
+
+Date: 2026-12-22 JST. Milestone ID: 1 (open). Starting revision: 5cd2e2f0e7ae41e7c0f834bdcc921792df547eca. Additional spending JPY 0.
+
+Verified main, AGENTS, canonical loop, constitution, vision, questions, strategy, criteria, milestones, roles, access and promotion policies, H1–H3, implementation status, recent memory, evidence directories and prior P082 audits, M1 closure, H3 handoff, foundation and historical probe. No holdout access. P082 already extensively audited; selected a distinct optical reference paper instead. Added [P260](../papers/p260-warburton-motion-to-photon-2023.md) and [evidence](../literature/evidence/2026-12-22-p260-motion-prediction-optical-timing.md), search strings and primary HTML methods/limits. Index 259 to 260, populated distinct DOI strings 209 to 210; 204 full-text-relevant-section and 56 manuscript-plus-metadata labels. Uniform verified-relevant count unknown. No source code execution, data analysis, experiment, proof, replication, or promotion.
+
+Local /mnt/data contains no checkout; git ls-remote failed DNS (exit 128); bwrap absent from PATH. check_repository.py not run; run_checks.py not applicable (documentation only). Workflow list API rejected URL; no workflow explicitly invoked, use [skip ci]. Historical failed isolation probe unchanged, no new candidate execution. Private holdout and independent evaluator separation remain absent per status. No protected-root changes, paid API, cloud provisioning, budget/criteria change, or major-publication approval. Output revision is the commit containing this record.
+
+Next: avoid repeating P082 or P260 without new evidence; targeted artifact verification only if a concrete gap remains, prioritize human decisions on M1 closure and fixed-version H3 public protocol/comparator/license and supported zero-cost application execution boundary. Independent evaluation separately pending. Do not infer approval.

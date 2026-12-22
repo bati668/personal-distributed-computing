@@ -1,0 +1,17 @@
+# P260 — Optical timing, movement prediction and logic feedback
+
+Date: 2026-12-22 JST. Milestone ID: 1 (open). Starting revision: 5cd2e2f0e7ae41e7c0f834bdcc921792df547eca. Additional spending: JPY 0. Literature screening, not a PDC experiment.
+
+## Search and selection
+
+Queries: `"Protocol-agnostic method for monitoring interactivity time in remote desktop services" TeCLA calibration delay error 60 Hz`; `display input latency measurement screen capture photodiode high speed camera DispLagBox end to end latency refresh scanout paper`; `measuring motion to photon latency augmented reality high speed camera photodiode display scanout latency peer reviewed`. P082 calibration, missingness, artifact and regional audits already exist (2026-12-16 and 2026-12-21); avoid duplicating them. Select one distinct methodological comparator from optical timing. DOI and normalized title absent from all 259 indexed entries; no alternate version counted. Non-exhaustive known-topic search.
+
+## 1. P260 — Measuring motion-to-photon latency for sensorimotor experiments with virtual reality systems
+
+Warburton et al., Behavior Research Methods 55, 3658–3678 (2023), online 2022-10-10. DOI 10.3758/s13428-022-01983-5. [Publisher HTML](https://link.springer.com/article/10.3758/s13428-022-01983-5), [PubMed](https://pubmed.ncbi.nlm.nih.gov/36217006/). Inspected Method, Analysis, Results, Discussion and availability statements; no PDF or supplement inspected. Article CC BY 4.0.
+
+A Pixel 4a camera at 240 fps records physical controller motion and color-coded headset frames, aligned with Unity logs. Four headsets, seven refresh configurations (80–144 Hz), 40 movements per trial, local Windows PC, Unity 2019.4 and SteamVR. Mean onset delays 21–42 ms; mid-motion 2–13 ms; prediction settling roughly 25–58 ms depending on definition. Section Unity and SteamVR timings: Update versus Before Render feedback differs by one headset frame in the illustrated test. Fig. 4 analysis excludes 19 onset and two midpoint outliers; frame-alignment failures also lose observations. Individual timing uncertainty reported as ±4.2 ms. Full-trajectory method has an expected positive 2.1 ms bias. Motion is constrained to one axis, not a human knowledge-work study. Observations repeat within recordings; do not interpret them as independent users or devices. [OSF scripts](https://osf.io/emh5z/) advertised by authors; direct access failed today, code/data/license and execution unverified. No equipment acquired.
+
+## Diagnostic implication (not a new acceptance requirement)
+
+A predicted pose can reduce apparent visual tracking delay without advancing the authoritative application state. P082 ([source](https://link.springer.com/article/10.1007/s11042-021-10708-3)) measures software-observed visual responses; it is not an optical reference for AR. Keep input-to-photon, input-to-application-result and task-level quality-checked completion separate. An ideal one-frame offset is 1000/f ms (12.5 at 80 Hz, 11.11 at 90 Hz, 6.94 at 144 Hz); this is arithmetic, not a measured PDC penalty. The camera frame interval alone does not determine the complete accuracy budget. A future matched public diagnostic could compare onset and steady-state motion, visual acknowledgment and semantic completion, with common event IDs and separate timestamps. Prediction can also be used by an existing comparator; no novelty claim or assumption that PDC has lower latency. No baseline, equipment, threshold, protocol, or extra H3 prerequisite adopted. H1–H3 remain unvalidated.
