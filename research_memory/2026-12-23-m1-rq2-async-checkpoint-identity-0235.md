@@ -1,0 +1,11 @@
+# Iteration — RQ2 asynchronous checkpoint identity boundary
+
+Date: 2026-12-23 JST. Milestone ID: 1 (open). Starting revision: c2490239aaa296ec040ba7258fb956ef133a4136. Additional spending JPY 0.
+
+Confirmed GitHub main; read AGENTS, canonical loop, constitution, vision, questions, strategy, acceptance criteria, milestones, roles, access/promotion policies, H1–H3, implementation status, pinned index, recent memory and gap/evidence listings, foundation execution and historical sandbox probe, closure evidence, H3 fixed-version handoff and relevant prior identity/receipt/custody evidence. No holdout access.
+
+Added [source inspection](../literature/evidence/2026-12-23-rq2-async-checkpoint-operation-identity.md) only, plus this memory. Selected the unresolved P265 external release boundary, specifically loss of a nondeterministic operation identity before asynchronous checkpoint confirmation, rather than adding papers or H3 readiness prerequisites. AWS documentation states this version-sensitive boundary; a conditional two-key counterexample is reasoning, not an experiment. No AWS SDK version installed or tested. Opened cache of the step reference and search-returned newer excerpt differ; recorded caveat. No index changes: 265 screened distinct entries, 213 distinct populated DOI strings, 208 published relevant-section labels, 57 manuscript/metadata labels; uniform verified-relevant count unknown. No new experiment, independent reproduction, formal proof, promotion, baseline selection, threshold, scope, or milestone change.
+
+Local git ls-remote failed DNS (exit 128); /mnt/data empty; bwrap absent from PATH. Repository checker not executed; run_checks.py not applicable (documentation only). No new isolation probe or candidate execution. Historical preflight failure and missing independent credentials/environment/private holdout remain unresolved. Workflows directory request at pinned revision returned 404; no workflow invoked. No paid APIs, cloud provisioning, or major publication. Output revision is the commit containing this record.
+
+Next: human M1 closure decision and unchanged H3 fixed-version handoff are the critical path. If approval remains pending, only concrete nonduplicative M1 evidence questions; do not expand H3 fixture.
