@@ -1,0 +1,11 @@
+# Iteration — RQ2 ECT attempt ledger and authority boundary
+
+Date: 2026-12-23 JST. Milestone ID: 1 (open). Starting revision: 928d2a15c4005eac4e03810e0489d784129723d1. Additional spending JPY 0.
+
+Confirmed main and its base tree. Read AGENTS, canonical loop, constitution, vision, questions, strategy, criteria, milestones, roles/access/promotion, H1–H3, index, recent memory and directory listings, implementation status, historical foundation manifest and sandbox probe, M1 closure and H3 handoff. No holdout access. Chose a bounded follow-up to the previous checkpoint identity audit instead of more general literature accumulation or expanding H3 preparation.
+
+Added [source inspection](../literature/evidence/2026-12-23-rq2-ect-attempt-ledger-boundary.md) and this memory. Fixed December 3 ECT -01 individual Internet-Draft and older -00 inspected. New supplementary document lineage, not a registered paper. Signed attempt records and ledger receipts are not external outcome or single-use authority; synchronous inclusion can be an additional availability dependency. The underlying ambiguity was already known; no novelty or empirical result claimed. Index unchanged: 265 screened entries, 265 distinct IDs, 213 distinct populated DOI strings, 208 full-text relevant-section labels, 57 manuscript/metadata labels. Uniform verified-relevant count unknown. No H1–H3 status change, experiments, independent reproduction, formal proof, baseline adoption, milestone transition or promotion.
+
+Local git ls-remote failed DNS (128); /mnt/data empty; bwrap absent from PATH. check_repository.py not executed (no checkout); run_checks.py not applicable (documentation only). Historical failed isolation preflight and absent independent credentials/environment/private holdout still unresolved. No new probe, candidate execution, paid API, cloud provisioning, package installation, artifact adoption, or major publication. Output revision is the commit containing this record.
+
+Next: human M1 closure decision and unchanged H3 fixed-version handoff remain the critical path. While pending, restrict M1 work to concrete new evidence questions; no new H3 prerequisites.
