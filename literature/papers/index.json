@@ -5032,6 +5032,26 @@
       ],
       "screened_on": "2026-12-22",
       "independently_reproduced": false
+    },
+    {
+      "id": "P262",
+      "title": "Delegating or Doing? Understanding User Behavior in Hybrid Human–Agent Interfaces",
+      "year": 2026,
+      "authors_as_recorded": "Gavin Dizon, Tyrone Justin Sta. Maria, Jordan Aiko Deja, Yasuyuki Sumi",
+      "doi": "10.1145/3841580.3841625",
+      "doi_verification": "author_institution_publication_metadata_and_official_conference_award_listing",
+      "note_path": "literature/papers/p262-dizon-delegating-or-doing-2026.md",
+      "evidence_path": "literature/evidence/2026-12-22-p262-delegation-timing-endpoint.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1145/3841580.3841625",
+        "https://arxiv.org/abs/2608.19551",
+        "https://dlsu-hxil.org/papers/delegatingordoing/",
+        "https://hai-conference.net/hai2026/"
+      ],
+      "screened_on": "2026-12-22",
+      "independently_reproduced": false
     }
   ]
 }
