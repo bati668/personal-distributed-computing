@@ -5072,6 +5072,27 @@
       ],
       "screened_on": "2026-12-22",
       "independently_reproduced": false
+    },
+    {
+      "id": "P264",
+      "title": "Pilot Execution: Simulating Failure Recovery In Situ for Production Distributed Systems",
+      "year": 2026,
+      "authors_as_recorded": "Zhenyu Li, Angting Cai, Chang Lou",
+      "doi": null,
+      "doi_verification": "official_proceedings_bibtex_and_dblp_no_doi_listed",
+      "note_path": "literature/papers/p264-li-pilot-execution-2026.md",
+      "evidence_path": "literature/evidence/2026-12-23-p264-recovery-dry-run-detection-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/nsdi26/presentation/li-zhenyu",
+        "https://www.usenix.org/system/files/nsdi26-li-zhenyu.pdf",
+        "https://dblp.org/rec/conf/nsdi/LiCL26",
+        "https://www.usenix.org/conference/nsdi26/call-for-papers",
+        "https://github.com/LiftLab-UVA/PilotExecution"
+      ],
+      "screened_on": "2026-12-23",
+      "independently_reproduced": false
     }
   ]
 }
