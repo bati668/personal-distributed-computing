@@ -1,0 +1,19 @@
+# P268 — Lineage stash: task rate, failure coverage and recovery metric boundary
+
+Date: 2026-12-23 JST. Milestone ID: 1 (open). Starting revision: 632422cac94413d50cbc67b3ab47c299645e86b3. Additional spending JPY 0.
+
+## Search and identity
+
+Queries: `distributed checkpoint recovery causal logging`; `Lineage Stash Fault Tolerance Off the Critical Path DOI SOSP 2019 Wang`; `SOSP 2019 lineage stash Wang conference program 3341301.3359653`. Targeted follow-up to [P267](../papers/p267-silvestre-clonos-2021.md): can asynchronous causal logging itself become a bottleneck? The 267-entry index contained neither normalized title nor DOI match. Evidence and memory filenames screened for lineage/stash/P268; no full historical text audit. [Official SOSP program](https://sigops.org/s/conferences/sosp/2019/program.html) and [ACM-format author PDF](https://stephanie-wang.github.io/pdfs/sosp19-lineage-stash.pdf) identify the conference work, DOI 10.1145/3341301.3359653, October 27–30, 2019. Read relevant methods and evaluation (Sections 4.2–5.2), visually checked PDF pages 9–12 (zero-based 8–11), including Figures 9–13 and Table 2. No claim of identical publisher bytes.
+
+## Methods and experimental conditions
+
+Ray/C++ prototype; EC2 experiments with unreplicated Redis per metadata shard on a separate m5.8xlarge. Section 5.1/Figures 10–11: 64-node ring, no-op tasks, synthetic metadata-store delays; the latency estimate divides token round-trip by ring length. At +5 ms simulated store delay, nondeterministic WriteFirst median 11.07 ms; lineage stash median 4 ms with full forwarding and 0.70 ms with forwarding capped at eight. These configurations do not promise identical concurrent-failure coverage. With 100 ms simulated store delay, forwarded metadata grows rapidly for tasks shorter than about 11 ms; this is a workload-specific observation, not a general threshold. Figure 12a reports 20 trials and standard deviations for allreduce duration; do not extend that replication count to failure traces.
+
+Section 5.2.3/Figure 13: 32 m5.xlarge workers, streaming word count, 30 s checkpoints, normal comparison 400,000 records/s, failure comparison 300,000 records/s with one worker killed and immediately restarted. Flink 1.8.1 versus Ray prototype: normal p50 79 vs 92 ms, p90 125 vs 132 ms. Table 2 failure-period mean 8,869 vs 435 ms, respectively; the text notes comparable maximum per-record latency. Table 2 uses maximum latency for the other application columns, not the same statistic as the streaming column. Do not pool the ratios or interpret the mean reduction as a worst-case guarantee. The non-failure row is labeled mean but its streaming values match the prose p50; use prose quantile labels rather than resolve this silently. Failure-run repetitions, raw data and exact implementation commit unverified. No application/device cost equivalence.
+
+## Implications and counterevidence
+
+Section 4.3 assumes fail-stop behavior and recoverable nondeterministic events. The method combines asynchronous forwarding with eventual durable logging, uses checkpoints to bound replay and requires acknowledged persistence before externally visible output. It does not remove every synchronous persistence dependency or establish arbitrary external API exactly-once effects. Metadata propagation can consume capacity; reducing the forwarding limit changes failure coverage, so a faster low-replication configuration is not an equivalent safety comparison. For H2, the unresolved question is whether portable task state lowers total cost at matched semantics and failure assumptions, including prepositioning and replay. This is a source-specific counterexample to assuming asynchronous logging is free, not a new numerical gate, H3 prerequisite or novelty claim.
+
+Exact historical Ray artifact, dependency licenses and execution feasibility not inspected. No adoption, code execution, paid API or compute provisioning.

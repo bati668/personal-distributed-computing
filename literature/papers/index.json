@@ -5153,6 +5153,25 @@
       ],
       "screened_on": "2026-12-23",
       "independently_reproduced": false
+    },
+    {
+      "id": "P268",
+      "title": "Lineage Stash: Fault Tolerance Off the Critical Path",
+      "year": 2019,
+      "authors_as_recorded": "Stephanie Wang, John Liagouris, Robert Nishihara, Philipp Moritz, Ujval Misra, Alexey Tumanov, Ion Stoica",
+      "doi": "10.1145/3341301.3359653",
+      "doi_verification": "acm_format_author_pdf_and_official_conference_program",
+      "note_path": "literature/papers/p268-wang-lineage-stash-2019.md",
+      "evidence_path": "literature/evidence/2026-12-23-p268-lineage-stash-rate-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/3341301.3359653",
+        "https://stephanie-wang.github.io/pdfs/sosp19-lineage-stash.pdf",
+        "https://sigops.org/s/conferences/sosp/2019/program.html"
+      ],
+      "screened_on": "2026-12-23",
+      "independently_reproduced": false
     }
   ]
 }
