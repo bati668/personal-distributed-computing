@@ -1,0 +1,11 @@
+# Iteration — endpoint charge and AR offload latency boundary
+
+Date: 2026-12-22 JST. Milestone ID: 1 (open). Starting revision: `563b911757c4e426d5ee7d3baf1767724edde6c0`. Additional expenditure JPY 0.
+
+Read pinned main, AGENTS, canonical loop, vision/questions/strategy, constitution, criteria, milestones, roles/access/promotion, proposed H1–H3 and directory, index, recent memory listing and P257 memory, implementation status, experiments/run listings, foundation record, historical sandbox probe, closure packet and H3 fixed-version handoff. No holdout read. No new approval observed in these records.
+
+Selected a bounded endpoint resource question following P257, rather than repeated latency/human-interruption reviews. [P258 evidence](../literature/evidence/2026-12-22-p258-ar-offload-charge-latency-boundary.md) contains search strings, DOI, primary-source methods, charge contrast, confounds, and limitations. Publisher HTML and PDF with selected page images accessed; direct HTML table links failed but PDF supplied table values. One distinct work added; 258 indexed, 208 DOI-populated, 202 full-text relevant-section labels, 56 manuscript-plus-metadata labels. Uniform verified-relevant count remains unknown. Conference precursor not counted separately. H1–H3 remain proposed/unvalidated; scientific experiments, independent reproductions, machine-checked proofs this iteration: 0.
+
+Local /mnt/data empty; git ls-remote failed DNS (exit 128); bwrap not found on PATH. No local checkout, hence repository checker not executed; run_checks not applicable (no code change). No new sandbox preflight or candidate execution, no unsandboxed fallback. Historical toy simulation and trace checks are not application evidence. Independent evaluator environment and private holdout remain unprovisioned in the recorded status. No paid API/cloud provisioning, protected path changes, criteria change, major claim or promotion. Use [skip ci] on documentation commit to avoid intentional compute.
+
+Next: distinct matched-quality endpoint plus infrastructure energy evidence only if M1 remains open. Human decisions remain M1 closure, H3 protocol/comparator/licensing and supported execution boundary. No new H3 start conditions. Output revision: commit containing this record.

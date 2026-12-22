@@ -4952,6 +4952,26 @@
       ],
       "screened_on": "2026-12-22",
       "independently_reproduced": false
+    },
+    {
+      "id": "P258",
+      "title": "An Edge Cloud Based Coordination Platform for Multi-user AR Applications",
+      "year": 2024,
+      "authors_as_recorded": "Balázs Sonkoly, Bálint György Nagy, János Dóka, Zsófia Kecskés-Solymosi, János Czentye, Bence Formanek, Dávid Jocha, Balázs Péter Gerő",
+      "doi": "10.1007/s10922-024-09809-9",
+      "doi_verification": "publisher_version_of_record_html_and_pdf",
+      "note_path": "literature/papers/p258-edge-ar-coordination-slam-2024.md",
+      "evidence_path": "literature/evidence/2026-12-22-p258-ar-offload-charge-latency-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1007/s10922-024-09809-9",
+        "https://link.springer.com/article/10.1007/s10922-024-09809-9",
+        "https://link.springer.com/content/pdf/10.1007/s10922-024-09809-9.pdf",
+        "https://real.mtak.hu/206364/"
+      ],
+      "screened_on": "2026-12-22",
+      "independently_reproduced": false
     }
   ]
 }
