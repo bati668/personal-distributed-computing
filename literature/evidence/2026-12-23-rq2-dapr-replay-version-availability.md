@@ -1,0 +1,21 @@
+# RQ2 — Dapr replay compatibility and executable-version availability
+
+Date: 2026-12-23 JST (12:33 iteration). Milestone ID: 1 (open). Starting revision: 17157d1278a7f8f4a2e61597197771cea32d05a4. Additional spending JPY 0. Documentary source review, not an experiment or a new major finding.
+
+## Search and evidence
+
+Queries: "durable execution portable agent checkpoint"; "site:docs.dapr.io workflow versioning deterministic replay patching workflow"; "site:docs.dapr.io workflow activity at least once execution versioning". Accessed 2026-12-23. The following are primary project documentation, not peer-reviewed publications; DOI, experiment size and performance measurements are not applicable. No paper added. Index titles and targeted repository searches for Dapr, workflow versioning and patching did not identify this specific prior review; full historical text deduplication was not possible.
+
+- [Dapr Workflow versioning](https://docs.dapr.io/developing-applications/building-blocks/workflow/workflow-versioning/), site header v1.19 latest, sections Patching and Named Workflow Versioning: event history reconstructs orchestration state, completed activity outputs substitute for repeat execution during replay, and a compatible orchestration path is required. Old and new replicas can coexist during rollout; a version unavailable on a worker can stall an instance. Named versions must remain available while relevant instances are in flight or dormant. Patches add history and retrieval/parsing overhead (qualitative, not measured here).
+- [JavaScript SDK versioning](https://docs.dapr.io/developing-applications/sdks/js/js-workflow/js-workflow-versioning/), last modified 2026-12-18, docs revision abbreviated f113ad0: named patch API for SDK 3.19.0+ and runtime 1.19+ in examples. Retiring old paths requires accounting for suspended instances, retained histories, child workflows and reruns. Patching does not itself translate incompatible persisted payload schemas.
+- [Workflow protocol — versioning](https://docs.dapr.io/contributing/protocol-reference/workflow-protocol/workflow-protocol-versioning/), last modified 2026-12-18 (f113ad0): OrchestratorStarted contains a version name and applied patch list. Placement changes allow redispatch after a version mismatch; recovery is conditional on a compatible worker completing the task. This is a protocol description rather than a measured recovery guarantee.
+
+No exact runtime source commit, dependency audit, license audit, build, installation or execution. No comparator adoption. The docs revision is not a runtime binary identity.
+
+## Implication for H2 (conditional reasoning)
+
+Prior reviews considered remote file custody, operation identities and owner loss. This review isolates executable compatibility even with complete, accessible history and data and no unresolved external effect. Suppose a workflow instance executed a v1 path A then B, its history records that order, and the original borrowed worker disappears. The destination only has v2, whose first durable action is X rather than A; neither a compatible old branch nor a state conversion exists. A replay requiring the original action sequence cannot safely resume just by copying history. Dapr documents the analogous version-unavailable stall and preserves old executable paths as one remedy. This example is not an observed failure, proof of implementation, or a claim that all workflows fail.
+
+A comparison against full-VM migration should disclose destination runtime compatibility, availability of old versions and serialized data contracts, and charge any required image/dependency preparation or version retrieval to total continuation overhead under the existing H2 interpretation. An already provisioned compatible worker is a legitimate condition, not a free universal assumption. A versioned ordinary durable workflow is a competing explanation, not a newly selected baseline. Do not change the evaluation criteria, H2 or H3 protocol. No numerical threshold, performance estimate, adoption or novelty claim.
+
+Open question: for a future authorized matched workload, is useful continuation still cheaper when compatible execution code is not prepositioned? This is a measurement consideration under existing RQ2, not a new experiment authorization.
