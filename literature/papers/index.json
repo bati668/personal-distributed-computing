@@ -5213,6 +5213,26 @@
       ],
       "screened_on": "2026-12-23",
       "independently_reproduced": false
+    },
+    {
+      "id": "P271",
+      "title": "GhostServe: A Lightweight Checkpointing System in the Shadow for Fault-Tolerant LLM Serving",
+      "year": 2026,
+      "authors_as_recorded": "Shakya Jayakody, Youpeng Zhao, Chinmay Dhanraj Nehate, Jun Wang",
+      "doi": null,
+      "doi_verification": "official_proceedings_listing_doi_unverified_preprint_doi_separate",
+      "note_path": "literature/papers/p271-jayakody-ghostserve-2026.md",
+      "evidence_path": "literature/evidence/2026-12-23-p271-ghostserve-failure-domain.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://proceedings.mlsys.org/paper_files/paper/2026/hash/d99e8e80a6c41e148db686918dd7eab3-Abstract-Conference.html",
+        "https://arxiv.org/abs/2605.00831",
+        "https://arxiv.org/html/2605.00831v1",
+        "https://dblp.org/rec/journals/corr/abs-2605-00831"
+      ],
+      "screened_on": "2026-12-23",
+      "independently_reproduced": false
     }
   ]
 }
