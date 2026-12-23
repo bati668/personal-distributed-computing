@@ -5172,6 +5172,26 @@
       ],
       "screened_on": "2026-12-23",
       "independently_reproduced": false
+    },
+    {
+      "id": "P269",
+      "title": "Llumnix: Dynamic Scheduling for Large Language Model Serving",
+      "year": 2024,
+      "authors_as_recorded": "Biao Sun, Ziming Huang, Hanyu Zhao, Wencong Xiao, Xinyi Zhang, Yong Li, Wei Lin",
+      "doi": null,
+      "doi_verification": "official_proceedings_bibtex_and_dblp_no_doi_listed_preprint_doi_separate",
+      "note_path": "literature/papers/p269-sun-llumnix-2024.md",
+      "evidence_path": "literature/evidence/2026-12-23-p269-llumnix-migration-vs-failure.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/osdi24/presentation/sun-biao",
+        "https://www.usenix.org/system/files/osdi24-sun-biao.pdf",
+        "https://dblp.org/rec/conf/osdi/SunHZXZL024.html",
+        "https://arxiv.org/abs/2406.03243"
+      ],
+      "screened_on": "2026-12-23",
+      "independently_reproduced": false
     }
   ]
 }
