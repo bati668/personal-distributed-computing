@@ -5192,6 +5192,27 @@
       ],
       "screened_on": "2026-12-23",
       "independently_reproduced": false
+    },
+    {
+      "id": "P270",
+      "title": "DéjàVu: KV-cache Streaming for Fast, Fault-tolerant Generative LLM Serving",
+      "year": 2024,
+      "authors_as_recorded": "Foteini Strati, Sara McAllister, Amar Phanishayee, Jakub Tarnawski, Ana Klimovic",
+      "doi": null,
+      "doi_verification": "official_proceedings_bibtex_and_dblp_no_doi_listed_preprint_doi_separate",
+      "note_path": "literature/papers/p270-strati-dejavu-2024.md",
+      "evidence_path": "literature/evidence/2026-12-23-p270-dejavu-replica-failure-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://proceedings.mlr.press/v235/strati24a.html",
+        "https://www.pdl.cmu.edu/ftp/BigLearning/2024-icml-strati.pdf",
+        "https://dblp.org/rec/conf/icml/StratiMPTK24.html",
+        "https://arxiv.org/abs/2403.01876",
+        "https://dblp.org/rec/journals/corr/abs-2403-01876.html"
+      ],
+      "screened_on": "2026-12-23",
+      "independently_reproduced": false
     }
   ]
 }

@@ -1,0 +1,21 @@
+# P270 — DéjàVu: replication and abrupt inference-worker failure
+
+Date: 2026-12-23 JST. Milestone ID: 1 (open). Starting revision: 6d85bf1de048ec240e669a45a63b578a83aa1719. Additional spending JPY 0.
+
+## Search and identity
+
+Targeted counterexample follow-up to [P269 Llumnix](2026-12-23-p269-llumnix-migration-vs-failure.md): can existing inference systems restore in-flight requests after abrupt loss, not merely migrate while the source is alive?
+
+Queries (2026-12-23): "LLM inference fault recovery checkpoint"; "DéjàVu KV cache fault tolerant LLM inference ICML 2024 Strati"; "DejaVu KV cache streaming fault tolerant inference PMLR DOI"; "DBLP Strati DéjàVu 2024 2403.01876 DOI". Search also surfaced LUMEN, Concordia and GhostServe preprints; not screened or counted in this bounded iteration. Chose peer-reviewed ICML 2024 proceedings [PMLR](https://proceedings.mlr.press/v235/strati24a.html), [publication-format PDF at CMU](https://www.pdl.cmu.edu/ftp/BigLearning/2024-icml-strati.pdf), §§4.2.3, 5, 5.2.3 and appendix E relevant text, visually inspected PDF pp. 7 and 9 (zero-based 6, 8). Direct publisher PDF and unanchored CMU URL open failed; indexed CMU PDF copy opened successfully. Publisher BibTeX and [DBLP proceedings record](https://dblp.org/rec/conf/icml/StratiMPTK24.html) do not list a DOI. [arXiv:2403.01876](https://arxiv.org/abs/2403.01876) has preprint DOI 10.48550/arXiv.2403.01876 per [DBLP preprint record](https://dblp.org/rec/journals/corr/abs-2403-01876.html), same work, not a second entry. Starting 269-entry index: accent-insensitive normalized search across records for dejavu, arXiv identifier, publisher and DBLP keys found no match. Directory filenames checked for candidate identifiers; full historical text deduplication not performed. Provisionally relevant to RQ2/RQ3.
+
+## Mechanism, experimental conditions and results
+
+Each pipeline worker asynchronously sends incremental KV-cache updates to its successor; receipt notifications allow a central controller to track the latest replicated step. On failure it stops remaining workers, restores the lost cache and the replica the failed worker held, then coordinates replay from the missing step. See §4.2.3 and appendix E. Replication lag can require replay; it is not zero-loss execution.
+
+Section 5.2.3 and Fig. 10: OPT-66B, four machines/four pipeline stages, microbatch size 8, 500 prompt tokens and 1000 generated tokens per request; fault at token position 1200 as plotted. General §5 setup: two A100 80 GB GPUs per VM, 40 Gbps inter-VM links, half precision; comparator is modified FasterTransformer supporting flexible microbatch scheduling. Authors report failure/no-failure latency ratios 1.91 baseline versus 1.24 DéjàVu (about 1.54x ratio of ratios); repeated injected failures at 600, 1200, 1800 seconds in Fig. 11 yielded 1.16x shorter runtime as described by authors. §5.1 separately reports <=2% streaming slowdown for tested local SSD/remote CPU streaming microbenchmarks; not a universal replication or WAN overhead guarantee. No raw data or uncertainty reanalysis performed. All numbers are author-reported, not PDC measurements.
+
+## Applicability and counterevidence
+
+This is direct counterevidence to novelty based solely on inference recovery after abrupt worker loss. It differs from planned Llumnix migration by pre-positioning redundant state before failure. The protocol relies on surviving peers, controller and compatible restored capacity. The single-successor placement would lose both copies of a worker's cache if that worker and its successor lose memory before repair (deduction from placement, not a tested result). Cluster-wide failures, malicious hosts, phone fallback, external tool effects and whole-workspace continuity are not established by this evaluation. H2 must consider steady-state replication traffic, storage, replay and recovery preparation in comparisons; H3 must distinguish cluster continuity from user-carried recovery. These are explanatory limitations under existing hypotheses, not a new threshold, baseline or claim of novelty. The paper links https://github.com/msr-fiddle/dejavu; fixed revision, license, dependencies and execution feasibility not audited; no adoption or execution.
+
+No PDC experiment, independent reproduction, proof or promotion.
