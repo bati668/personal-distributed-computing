@@ -1,0 +1,19 @@
+# P089 — Distributed speculative execution: fail-restart and compute-bound applicability
+
+Date: 2026-12-23 JST (18:35 iteration). Milestone ID: 1 (open). Starting revision: 1689db7fdfbdad1a0592d9e5172897f9eef0740f. Additional spending JPY 0. Targeted primary-source reinspection, not a new indexed work or an experiment.
+
+## Retrieval and identity
+
+Search string: "distributed computing durable execution checkpoint" (2026-12-23). Read the official [OSDI 2026 proceedings entry](https://www.usenix.org/conference/osdi26/presentation/li-tianyu) and [published paper](https://www.usenix.org/system/files/osdi26-li-tianyu.pdf), especially sections 2.1–2.3 and Table 1; visually inspected PDF page index 3 (printed p. 2029). Li, Chandramouli, Bernstein and Madden, OSDI, July 13–15 2026, pp. 2027–2045. No paper DOI confirmed; archive DOI 10.5281/zenodo.20059348 is not the paper identity. The earlier arXiv version is not a separate work. Existing [P089 card](../papers/p089-distributed-speculative-execution-2026.md) and [method review](2026-12-04-speculation-and-interaction.md) already cover the mechanism and cloud experiments. Repository code search for libDSE, Distributed Speculative Execution, and speculative commit barrier returned existing card, review and adjudication material; no dedicated analysis of the following applicability assumptions among those excerpts. Full historical text deduplication not established.
+
+## Additional applicability extraction
+
+The new specific question is whether the reported latency improvement and recovery semantics are transferable to compute-heavy AI and permanent departure of a borrowed host. Section 2.2 assumes a component restarts within bounded time and can recover its previously persisted state. It allows temporary partitions and multiple incarnations, assumes reliable point-to-point channels and per-component durable storage, and excludes Byzantine failures. Section 2.3 explicitly identifies compute-heavy agentic exploration as a workload for which persistence-latency savings may be negligible. Table 1 describes a barrier that waits for observed dependencies to become non-speculative, or fails on rollback. The system protects external observations by delaying exposure, not by promising that every intermediate result survives.
+
+Prior method review records Azure AKS, ten D8s_v3 nodes with premium SSDs, default 10 ms group commit, 120 s workloads, and a travel-reservation chain at 10 workflows/s in the latency test. These conditions are historical extraction, not a newly executed or independently remeasured benchmark. The authors' reported up-to-order-of-magnitude improvement concerns persistence-bound workloads, not universal AI performance.
+
+## PDC interpretation (conditional, untested)
+
+For RQ1, acceleration of a persistence-heavy workflow is a competing explanation for a latency improvement, but not evidence of an equivalent-quality human task advantage. For RQ2/RQ3, permanent departure with loss of host-local storage is outside the cited fail-restart guarantee unless the same required durable state survives on another accessible resource. An illustrative contrast: loss of RAM with accessible durable storage fits the stated recovery assumptions; permanent loss of the sole durable copy does not. No implication that DSE cannot be extended to the latter case. Remote durable storage could satisfy the storage condition but its availability, authorization, preparation and access costs are separate considerations. The paper's own scope caveats constrain extrapolation; no new general research gap or novelty claim.
+
+No new criteria, H3 prerequisites, baseline adoption, implementation, license audit, artifact run, formal proof or independent reproduction. No index change, holdout access, protected path change, paid API, cloud provisioning or major publication.
