@@ -1,0 +1,13 @@
+# Iteration — Restate streaming and accepted-output boundary
+
+Date: 2026-12-23 JST (15:33 iteration). Milestone ID: 1 (open). Starting revision: 9ac2cdac62ba344b7572ec5b1dbb2cc2179041a8. Additional spending JPY 0.
+
+Verified repository metadata and pinned main, AGENTS, canonical research loop, governing SSOTs, roles and access/promotion policies, H1–H3, implementation status, literature index, latest memory and related evidence, closure and fixed-version H3 handoff, historical foundation manifest and sandbox probe. Inspected evidence/memory/proposed and experiment-run directory listings. No holdout access. Chose one bounded counterexample follow-up concerning streamed model previews versus journaled accepted results while M1 closure is pending.
+
+Added [Restate streaming boundary evidence](../literature/evidence/2026-12-23-rq2-rq1-restate-streamed-output-boundary.md) in the same commit as this record. Three official technical documentation pages inspected with search expressions and limitations recorded. Partial displayed text need not be recoverable; the model call can restart before journal commit and accepted history is a distinct boundary. New evidence is a vendor contract and conditional interpretation only. No complete historical text deduplication or fixed implementation/license/dependency review. No new indexed paper or protocol change.
+
+Index at start: acf73dc6adffa5499a4e39e266f42a2e08c6a766. Recomputed 268 unique IDs and normalized titles (NFKC/lowercase/alphanumeric), 216 populated unique normalized DOI strings, 211 relevant-section full-text labels and 57 preprint relevant-section plus published-metadata labels. Uniform verified-relevant count unknown; indexed independent reproductions 0. H1–H3 remain proposed. Historical synthetic fixture 48 workloads/96 policy runs/96 passed trace checks is infrastructure evidence only. New scientific experiments, independent reproductions and mechanized proofs: 0.
+
+Local /mnt/data empty; git ls-remote failed DNS (exit 128); bwrap absent on PATH. No checkout, check_repository.py not executed; run_checks.py not applicable (documentation only). Historical sandbox preflight failed, no fresh preflight or candidate execution. Independent evaluator credentials/environment and private holdout not provisioned per implementation status. Root listing showed no .github directory; no workflow dispatch, paid API, cloud startup or installation. No protected-path change, holdout access or major publication. Output revision is the commit containing this record.
+
+Next: targeted source questions only until human M1 closure, H3 public protocol/comparator/license and supported execution boundary decisions change. No scope, budget, scientific baseline or acceptance-criteria change.
