@@ -5254,6 +5254,25 @@
       ],
       "screened_on": "2026-12-24",
       "independently_reproduced": false
+    },
+    {
+      "id": "P273",
+      "title": "Effects of Text Input Latency on Performance and Task Load",
+      "year": 2023,
+      "authors_as_recorded": "Andreas Schmid, Michael Bierschneider, Johannes Hoffmann, Yu Liu, Raphael Wimmer",
+      "doi": "10.1145/3626705.3627784",
+      "doi_verification": "institutional_publication_metadata_and_proceedings_text_confirmed",
+      "note_path": "literature/papers/p273-schmid-text-input-latency-2023.md",
+      "evidence_path": "literature/evidence/2026-12-24-p273-text-input-latency-task-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://epub.uni-regensburg.de/55007/",
+        "https://epub.uni-regensburg.de/55007/1/text-input-latency.pdf",
+        "https://doi.org/10.1145/3626705.3627784"
+      ],
+      "screened_on": "2026-12-24",
+      "independently_reproduced": false
     }
   ]
 }
