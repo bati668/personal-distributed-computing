@@ -1,0 +1,14 @@
+# P277 — Deadline violation denominator and aggregation boundary
+
+Date 2026-12-24 JST; Milestone ID 1; starting revision 7b87d52654958af53da26253c6741d2861435649; JPY 0. Documentary screening, not an executed experiment.
+
+## Search and identity
+Search query: "edge computing task deadline misses"; accessed 2026-12-24. Selected [Zhang et al., Electronics 2022](https://www.mdpi.com/2079-9292/11/15/2464) because it explicitly defines deadline failures over submitted tasks, complementing [P276](2026-12-24-p276-direction-migration-deadline-boundary.md) and [P238](2026-12-20-p238-jay-energy-deadline-boundary.md). DOI 10.3390/electronics11152464; publication history and reviewer acknowledgment visible. Publisher HTML relevant sections read, not PDF, figures not digitized. Title and DOI absent in the 276-entry index; relevant directory filenames checked, not full-corpus semantic deduplication. Other search leads not screened to inclusion.
+
+## 1. Method and limits
+Sections 5.1–5.5: simulation adapted from CloudSimPlus; 100 simulated terminals, 10 edge servers, two clouds; 100–1300 submitted jobs in load study, 800 in arrival-frequency study, 500 in deadline-constraint study. Five policies including proposed TSGS/DSOTS, round robin, SAE-CEC and GrandSLAm. Standard deadline 45 ms. Section 5.3 defines SLA violations over all submitted tasks, and section 5.4 assumes smooth connectivity. Section 5.5.3 reports a failure rate of 0.95% for TSGS; raw counts, independent seeds and pooling or averaging method for that value not established. Data available on reasonable request according to publisher; not requested or obtained. No code or license adoption. Not real-device workload, interrupted execution, or semantically checked task-state recovery evidence.
+
+## 2. Conditional arithmetic check
+If a single batch has exactly 500 submitted tasks and each has binary success/failure, the possible failure percentages have spacing 100/500 = 0.2 percentage points. 0.95% would correspond to 4.75 failures and cannot be a single such raw fraction (even rounded to two decimal places). Four and five failures would be 0.8% and 1.0%. Pooled runs, averaged rates, another effective denominator or another aggregation could explain the value; no allegation of error. The paper's stated all-submitted denominator is useful, but exact aggregation cannot be reconstructed from this number alone.
+
+For PDC, distinguish offered task identity from individual attempts, terminal outcome, deadline miss, and evaluator failure. Record all offered tasks and separately identify excluded or unobserved outcomes and repeated runs. Correct useful continuation and retained host dependencies remain separate from placement efficiency. This supplements the prior migration gap, does not set new criteria or claim novelty. No experiment, formal proof, new baseline, or promotion.

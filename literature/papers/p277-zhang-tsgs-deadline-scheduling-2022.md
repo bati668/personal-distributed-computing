@@ -1,0 +1,3 @@
+# P277 — Deadline-Aware Dynamic Task Scheduling in Edge–Cloud Collaborative Computing
+
+Yu Zhang, Bing Tang, Jincheng Luo, Jiaming Zhang. Electronics 11(15), 2464, 8 August 2022. [DOI](https://doi.org/10.3390/electronics11152464); [publisher HTML](https://www.mdpi.com/2079-9292/11/15/2464). RQ2/H2 adjacent placement prior art, not a state-migration benchmark. Published relevant sections 5.1–5.5.3, conclusions and data statement inspected. CloudSimPlus-derived simulated scheduling with explicit submitted-task SLA denominator. Raw outcomes and aggregation not obtained. [Evidence](../evidence/2026-12-24-p277-tsgs-deadline-denominator.md). No PDC execution, comparator adoption or independent reproduction.
