@@ -5315,6 +5315,25 @@
       ],
       "screened_on": "2026-12-24",
       "independently_reproduced": false
+    },
+    {
+      "id": "P276",
+      "title": "Moving direction-based adaptive task migration in MEC",
+      "year": 2022,
+      "authors_as_recorded": "Yang Li, Ziling Wei, Jinshu Su",
+      "doi": "10.1049/cmu2.12455",
+      "doi_verification": "publisher_html_and_bibliographic_metadata_confirmed",
+      "note_path": "literature/papers/p276-li-direction-adaptive-migration-2022.md",
+      "evidence_path": "literature/evidence/2026-12-24-p276-direction-migration-deadline-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/cmu2.12455",
+        "https://doi.org/10.1049/cmu2.12455",
+        "https://dblp.dagstuhl.de/pid/37/4190-52.html"
+      ],
+      "screened_on": "2026-12-24",
+      "independently_reproduced": false
     }
   ]
 }
