@@ -5372,6 +5372,25 @@
       ],
       "screened_on": "2026-12-25",
       "independently_reproduced": false
+    },
+    {
+      "id": "P279",
+      "title": "Making Edge-Computing Resilient",
+      "year": 2020,
+      "authors_as_recorded": "Yotam Harchol, Aisha Mushtaq, Vivian Fang, James McCauley, Aurojit Panda, Scott Shenker",
+      "doi": "10.1145/3419111.3421278",
+      "doi_verification": "printed_conference_paper_confirmed",
+      "note_path": "literature/papers/p279-harchol-cessna-2020.md",
+      "evidence_path": "literature/evidence/2026-12-25-p279-cessna-recovery-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://cs.nyu.edu/~apanda/assets/papers/cessna-socc2020.pdf",
+        "https://doi.org/10.1145/3419111.3421278",
+        "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-9.html"
+      ],
+      "screened_on": "2026-12-25",
+      "independently_reproduced": false
     }
   ]
 }
