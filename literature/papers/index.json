@@ -5233,6 +5233,27 @@
       ],
       "screened_on": "2026-12-23",
       "independently_reproduced": false
+    },
+    {
+      "id": "P272",
+      "title": "Hairpin: Rethinking Packet Loss Recovery in Edge-based Interactive Video Streaming",
+      "year": 2024,
+      "authors_as_recorded": "Zili Meng, Xiao Kong, Jing Chen, Bo Wang, Mingwei Xu, Rui Han, Honghao Liu, Venkat Arun, Hongxin Hu, Xue Wei",
+      "doi": null,
+      "doi_verification": "official_proceedings_bibtex_and_dblp_no_doi_listed",
+      "note_path": "literature/papers/p272-meng-hairpin-2024.md",
+      "evidence_path": "literature/evidence/2026-12-24-p272-hairpin-errata-selection-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/nsdi24/presentation/meng",
+        "https://www.usenix.org/system/files/nsdi24-meng.pdf",
+        "https://www.usenix.org/system/files/nsdi24-errata_meng.pdf",
+        "https://dblp.org/rec/conf/nsdi/MengKC0XHLAHW24",
+        "https://researchportal.hkust.edu.hk/en/publications/hairpin-rethinking-packet-loss-recovery-in-edge-based-interactive/"
+      ],
+      "screened_on": "2026-12-24",
+      "independently_reproduced": false
     }
   ]
 }
