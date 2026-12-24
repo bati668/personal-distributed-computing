@@ -5273,6 +5273,26 @@
       ],
       "screened_on": "2026-12-24",
       "independently_reproduced": false
+    },
+    {
+      "id": "P274",
+      "title": "Quality of Experience in Remote Virtual Desktop Services",
+      "year": 2013,
+      "authors_as_recorded": "Pedro Casas, Michael Seufert, Sebastian Egger, Raimund Schatz",
+      "doi": null,
+      "doi_verification": "ifip_proceedings_and_institutional_metadata_confirmed_doi_not_verified",
+      "note_path": "literature/papers/p274-casas-remote-virtual-desktop-qoe-2013.md",
+      "evidence_path": "literature/evidence/2026-12-24-p274-remote-desktop-task-duration.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://dl.ifip.org/db/conf/im/im2013/CasasSES13.pdf",
+        "https://dl.ifip.org/db/conf/im/im2013/index.html",
+        "https://opus.bibliothek.uni-augsburg.de/opus4/files/107451/107451.pdf",
+        "https://ieeexplore.ieee.org/document/6573191"
+      ],
+      "screened_on": "2026-12-24",
+      "independently_reproduced": false
     }
   ]
 }

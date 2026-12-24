@@ -1,0 +1,5 @@
+# P274 — Quality of Experience in Remote Virtual Desktop Services
+
+Authors: Pedro Casas, Michael Seufert, Sebastian Egger, Raimund Schatz. Year: 2013. Venue: IFIP/IEEE IM 2013 QCMan workshop, pp. 1352–1357. DOI: not verified; IEEE document 6573191. Publication-format [primary PDF](https://dl.ifip.org/db/conf/im/im2013/CasasSES13.pdf). Evidence depth: full text, relevant sections; explicit peer-review procedure not independently confirmed.
+
+RQ1 / H1. Controlled local versus remote desktop user study: 52 participants, four task types and emulated 50–500 ms RTT. Figure 6(b) gives duration for two task types; the reported roughly threefold penalty is bounded to the studied poor-network case, not general office productivity. Human trials varied RTT; bandwidth QoE values are mapped from separate response measurements. Order, missingness and raw output quality not established. Not reproduced or independently validated. [Detailed evidence](../evidence/2026-12-24-p274-remote-desktop-task-duration.md).
