@@ -5352,6 +5352,26 @@
       ],
       "screened_on": "2026-12-24",
       "independently_reproduced": false
+    },
+    {
+      "id": "P278",
+      "title": "Resource-Aware Dynamic Scheduling for Tasks With Deadline Constraints on Edge Computing Systems",
+      "year": 2025,
+      "authors_as_recorded": "Wenbiao Cao, Xiaoyong Tang, Tan Deng, Ronghui Cao, Keqin Li",
+      "doi": "10.1109/TCC.2025.3603782",
+      "doi_verification": "author_hosted_publication_format_and_publisher_metadata_confirmed",
+      "note_path": "literature/papers/p278-cao-ratgs-prewarm-2025.md",
+      "evidence_path": "literature/evidence/2026-12-25-p278-ratgs-prewarm-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://cs.newpaltz.edu/~lik/publications/Wenbiao-Cao-IEEE-TCC-2025",
+        "https://doi.org/10.1109/TCC.2025.3603782",
+        "https://xplorestaging.ieee.org/document/11143954",
+        "https://dblp.org/rec/journals/tcc/CaoTDCL25"
+      ],
+      "screened_on": "2026-12-25",
+      "independently_reproduced": false
     }
   ]
 }

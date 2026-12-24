@@ -1,0 +1,21 @@
+# P278 — deadline accounting and pre-warmed service boundary
+
+Date 2026-12-25 JST. Milestone 1 open. Starting revision `137e7c9e6b4b2fce675463f5dfbe8893cfd409b1`. Additional spending JPY 0.
+
+## Search and source selection
+
+Search strings: `edge scheduling real workload traces deadlines`; `"Resource-Aware Dynamic Scheduling" "Cao" RATGS pdf`; also screened `Edge-RT predictable edge computing scheduling Parmer RTSS 2022 deadlines` as an alternative, not registered. Selected P278 because it includes a physical testbed and trace-derived simulation, following [P277](2026-12-24-p277-tsgs-deadline-denominator.md). Checked normalized title and DOI against all 277 starting entries; no match. No exhaustive search denominator or cross-corpus full-text duplicate check claimed.
+
+Cao et al., [DOI](https://doi.org/10.1109/TCC.2025.3603782); publisher search metadata and [DBLP](https://dblp.org/rec/journals/tcc/CaoTDCL25) corroborate identity. Publisher page direct open failed; [author-hosted journal-format PDF](https://cs.newpaltz.edu/~lik/publications/Wenbiao-Cao-IEEE-TCC-2025) accessible (not byte-verified against publisher). Inspected sections II–IV and page images for printed pp. 1123, 1128–1129. No raw-data or code execution. No third-party PDF copied into repository.
+
+## Evidence (entry 1)
+
+Section IV.A, Tables II–III: eight simulated request dispatchers, Raspberry Pi and laptop access points, heterogeneous edge machines, three-node cloud cluster, controlled inter-machine bandwidth 100–500 Mbps. Python workloads include image processing and numerical operations. Testbed dispatch intervals 50–100 ms; services already warm. Separate simulations derive eight roughly 10k-task subsets and three roughly 25k-task subsets from altered Alibaba timestamps. These subsets are not asserted to be independent samples. Simulation deadline range 450–1400 ms. Compared with Dedas, RTH2S, LEDF, LSPT and SF. Authors report testbed CRD improvements of 13.5–50.1% (Section IV.B, Fig. 10). Raw request counts, uncertainty, paired repetitions, implementation and license not verified. Section II.A.3 assumes cloud service starts without queue delay and models return propagation but neglects return transmission size. Section III.A explicitly excludes cold startup from scope.
+
+Equation (5) and adjacent text distinguish on-time (+1), late (-1), interrupted/abandoned (0). Equation (10) counts all three statuses in its denominator. This is positive evidence of denominator design, conditional on each original request being represented once; whether retries share logical IDs or interrupted attempts can be counted more than once is unknown from the inspected passages. The model treats tasks as independent modules, not durable knowledge-work sessions.
+
+## Provisional PDC implication (not measured)
+
+For a fixed workload of N offered logical jobs, let T_i be warm time to useful completion, D_i the original relative deadline, and C_i >= 0 an additional nonoverlapping preparation delay. Under the restrictive assumption that all other completion times and outcomes stay unchanged, warm-to-cold loss in on-time fraction is exactly (1/N) * sum_i 1{T_i <= D_i < T_i+C_i}; failed jobs may be represented with T_i=infinity. This is a conditional accounting identity, not a prediction or a new scientific proof. Real cold start can alter queues, placement, overlap and success, so paired measurement is required. For example, with 100 hypothetical jobs, 80 warm on-time and 30 of those crossing their deadlines solely due to preparation, cold on-time is 50/100. Not source data.
+
+For RQ2, a fast ready-service placement path is a strong alternative explanation, but not equivalent to transferring a live state. Record prepositioned bytes and service readiness separately from transferred state, then measure useful continuation including uncached preparation and failure recovery. Separate logical offered-job ID, attempt ID, deadline and correctness outcome. Do not change existing evaluation criteria or adopt this paper as baseline. Novelty and relative performance remain unknown. A useful disconfirmation would be loss of the candidate benefit when equivalent preparation and recovery are included. Next targeted review: compare ready-service assumptions to host-loss recovery evidence, not merely another placement score.
