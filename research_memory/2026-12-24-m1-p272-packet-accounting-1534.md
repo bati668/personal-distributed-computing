@@ -1,0 +1,11 @@
+# Iteration — Hairpin packet-accounting follow-up
+
+Date: 2026-12-24 JST (15:34 iteration). Milestone ID: 1 (open). Starting revision: `0a9273570162c299ddf64b4f96eb4938d00018f7`. Additional spending JPY 0.
+
+Read pinned AGENTS, constitution, vision, questions, strategy, acceptance criteria, milestones, canonical loop, roles, access/promotion policy, H1–H3, implementation status, foundation execution and historical sandbox probe, latest memory, P272 review, M1 closure evidence, RQ1 crosswalk and paper index. Listed proposed hypotheses, research_memory, experiments/runs and literature/evidence. Index: 272 unique IDs and normalized titles; 216 distinct populated normalized DOIs; 214 published relevant-section and 58 manuscript-plus-metadata depth labels. Uniform verified-relevant count unknown; no new paper and no index update.
+
+Selected a bounded existing-source follow-up rather than count expansion. [Evidence](../evidence/2026-12-24-p272-hairpin-packet-accounting.md) records pinned simulator and submodule, source-level packet accounting, missing final-bin flush, aggregation differences, and arithmetic checks on Table 1. The printed BWC and prose effect still cannot be reconciled from the accessible sources; code review does not prove a flaw in the crowdsourcing data. W3C WebRTC stats supports a separate counter-boundary caution. New evidence is documentary only; no new measured experiment, independent reproduction, proof or promotion. H1–H3 remain proposed.
+
+GitHub read and push permission confirmed, pinned main and checked head before writing. Local checkout absent; git ls-remote failed DNS (128); bwrap absent from PATH. check_repository.py not executed (no local checkout); run_checks.py not applicable (documentation only). No candidate executed; independent credentials and private holdout remain unprovisioned. No paid API or cloud provision; commit message requests skip ci; no protected paths or holdout access. No full semantic duplicate review. Output revision is the commit containing this record.
+
+Next: stop repeated Hairpin review without raw data or author clarification; targeted prior-art evidence quality review of input-to-display vs quality-checked task completion. Human decisions remain M1 closure, H3 protocol, comparator/data licensing and independent evaluation environment. No approval inferred.
