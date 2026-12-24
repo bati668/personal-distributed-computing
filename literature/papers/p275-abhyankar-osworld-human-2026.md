@@ -1,0 +1,5 @@
+# P275 — OSWorld-Human: Benchmarking the Efficiency of Computer-Use Agents
+
+Authors: Reyna Abhyankar, Qi Qi, Yiying Zhang. Year: 2026. Venue: Proceedings of Machine Learning and Systems 8 (MLSys conference). Conference DOI not verified; alternate preprint DOI 10.48550/arXiv.2506.16042 (not counted separately). [Primary PDF](https://proceedings.mlsys.org/paper_files/paper/2026/file/5edb57c05c81d04beb716ef1d542fe9e-Paper-Conference.pdf). Evidence depth: publication-format relevant sections.
+
+RQ1 / H1. Profiles two agent frameworks on 39 tasks and separately re-scores trajectories from 16 agents on 369 manually annotated OSWorld tasks. Section 5.1 WES weights successful trajectories by step efficiency and applies a failure-budget multiplier. Table 5 reports 41.4% original score, 15.6% single-action WES, and 9.6% grouped-action WES for S2/Gemini 2.5. Step-based scores are not elapsed time, human labor, or causal network sensitivity; caps and model configurations differ. No reproduction, license adoption, or PDC validation. [Evidence](../evidence/2026-12-24-p275-osworld-human-failure-budget.md).

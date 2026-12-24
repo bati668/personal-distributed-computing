@@ -5293,6 +5293,28 @@
       ],
       "screened_on": "2026-12-24",
       "independently_reproduced": false
+    },
+    {
+      "id": "P275",
+      "title": "OSWorld-Human: Benchmarking the Efficiency of Computer-Use Agents",
+      "year": 2026,
+      "authors_as_recorded": "Reyna Abhyankar, Qi Qi, Yiying Zhang",
+      "doi": null,
+      "doi_verification": "mlsys_proceedings_doi_not_verified_arxiv_doi_is_alternate_version",
+      "note_path": "literature/papers/p275-abhyankar-osworld-human-2026.md",
+      "evidence_path": "literature/evidence/2026-12-24-p275-osworld-human-failure-budget.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://proceedings.mlsys.org/paper_files/paper/2026/hash/5edb57c05c81d04beb716ef1d542fe9e-Abstract-Conference.html",
+        "https://proceedings.mlsys.org/paper_files/paper/2026/file/5edb57c05c81d04beb716ef1d542fe9e-Paper-Conference.pdf",
+        "https://arxiv.org/abs/2506.16042",
+        "https://dblp.dagstuhl.de/rec/journals/corr/abs-2506-16042.html",
+        "https://mlsys.wuklab.io//publications/",
+        "https://github.com/WukLab/osworld-human"
+      ],
+      "screened_on": "2026-12-24",
+      "independently_reproduced": false
     }
   ]
 }
