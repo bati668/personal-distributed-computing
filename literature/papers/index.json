@@ -5573,6 +5573,26 @@
       ],
       "screened_on": "2026-12-25",
       "independently_reproduced": false
+    },
+    {
+      "id": "P289",
+      "title": "Routing in a Delay Tolerant Network",
+      "year": 2004,
+      "authors_as_recorded": "Sushant Jain, Kevin Fall, Rabin Patra",
+      "doi": "10.1145/1015467.1015484",
+      "doi_verification": "dblp_conference_metadata_confirmed_acm_direct_unavailable_alternate_ccr_identifier_not_counted",
+      "note_path": "literature/papers/p289-jain-dtn-routing-2004.md",
+      "evidence_path": "literature/evidence/2026-12-25-p289-dtn-routing-contact-knowledge.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://conferences2.sigcomm.org/sigcomm/2004/papers/p299-jain111111.pdf",
+        "https://dblp.org/rec/conf/sigcomm/JainFP04.html",
+        "https://cir.nii.ac.jp/crid/1361418519222075776",
+        "https://datatracker.ietf.org/doc/html/rfc4838"
+      ],
+      "screened_on": "2026-12-25",
+      "independently_reproduced": false
     }
   ]
 }
