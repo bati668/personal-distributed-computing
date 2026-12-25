@@ -1,0 +1,26 @@
+# P284 — TxFS: local cross-abstraction atomicity versus surviving-device custody
+
+Date: 2026-12-25 JST. Milestone ID 1 (open). Starting revision `7d3ba9720d3eb275bee12173b5fc8ad1e5d04d47`. Additional spending JPY 0.
+
+## Retrieval and screening
+Queries: "mobile offline sync crash atomicity"; "mobile applications transactional storage local crash consistency file database Android atomic updates research paper"; "mobile synchronization offline transactions crash recovery local storage paper mobile apps atomic sync"; "USENIX mobile application crash consistency Android database file transactions atomic storage"; "From Crash Consistency to Transactions Android Mail paper"; "TxFS Leveraging File System Crash Consistency Provide ACID Transactions Android SQLite evaluation"; "TxFS Hu Zhu Neal 2019 3318159 DBLP journal extended version"; "site:dblp.org TxFS Hu 2018 ATC 879 891". Selected the full USENIX ATC paper rather than counting the earlier workshop or later journal/magazine versions separately. Accessed [proceedings](https://www.usenix.org/conference/atc18/presentation/hu), [PDF](https://files.usenix.org/s3fs-public/cdn/atc18-hu.pdf), [DBLP conference listing](https://dblp.org/db/conf/usenix/usenix2018.html) and [journal metadata](https://dblp.org/rec/journals/tos/HuZNKCCW19.html). Inspected introduction, sections 2.1–2.2, 3.4–3.5, 5.1–5.2 and 5.5–5.6; visually checked printed pp. 886 and 888 (PDF zero-based 8 and 10). Conference DOI unknown; journal DOI 10.1145/3318159 belongs to a different version. The starting index contains no TxFS title, journal DOI or precursor title/DOI match, and no matching TxFS evidence/memory filename was found. Not a full semantic duplicate audit. Inclusion: directly addresses the local crash-recovery precondition behind RQ2/RQ3 and the server-assisted recovery limitation in [P283](2026-12-25-p283-simba-torn-row-offline-recovery.md).
+
+## Entry 1 — mechanism and experiment
+TxFS places a user-level filesystem transaction within one ext4 journal transaction. The paper describes changes to Linux 3.18 and ext4, and restricts a transaction to a single process and at most one quarter of journal capacity (§3.5). A successful local transaction does not by itself replicate state to another fault domain.
+
+In §5.5 / Table 5 the authors model Android Mail by storing an image and corresponding SQLite metadata. The database begins with 100,000 rows of 1 KB; each image is 1 MB. The ordinary workload creates a record, writes and synchronizes the file, then updates the record. In the large TxFS transaction variant, both database transactions and file operation share one transaction. The small-transaction variant does not group them together. The reported testbed uses Xeon E3-1220 (4 cores, 32 GB RAM) and E5-2620 (6 cores, 8 GB RAM) machines, Ubuntu 16.04 LTS / Linux 3.18.22, and Samsung 850 SSDs, not an Android handset. The experimental SSD (250 GB) is about 20% utilized. Reported throughput in iterations/s:
+
+| Mode | Iterations/s |
+|---|---:|
+| Rollback default | 45.73 |
+| WAL | 53.43 |
+| TxFS small transactions | 60.85 |
+| TxFS grouped transaction | 105.68 |
+
+Authors report 2.31x relative to default, 1.98x relative to WAL; grouped/small ratio from rounded values is about 1.74x. These are throughput measurements, not latency, battery, or migration measurements. No replicate count or uncertainty for Table 5 established. The no-journal unsafe configuration is not an equivalent durability baseline.
+
+## Fault test scope and oracle limits
+Section 5.1 reports over 100 random VM crashes with successful filesystem journal recovery and fsck checks. Exact N, seeds, and independence not established. Filesystem recovery and fsck are not an oracle for every acknowledged application edit. Section 5.2 reports two stress workloads running over 24 hours without kernel crash or failed unit tests. Section 5.6 separately injects Git VM crashes with a repository of 20,000 empty files; authors report a truncated index in the original version and no analogous catastrophic outcome in the modified version. Neither result is a PDC experiment, a matched planned/abrupt host-departure comparison, or evidence of recoverability after permanent loss of storage. Source repository is identified by the paper (https://github.com/ut-osa/txfs); no candidate execution, version pin, licensing audit, or mobile deployment verified.
+
+## PDC interpretation (unexecuted)
+A database may be internally consistent while referencing an absent attachment. One local atomic transaction can cover both objects if the implementation and fault model support it; a surviving complete local copy still needs the matching runtime and semantic continuation. A borrowed host that successfully commits locally can disappear before any carried copy is durable. These are different guarantees, and cross-abstraction atomicity is established prior art rather than a novelty claim. The fixed H3 single-writer ASCII fixture does not require adding attachments or a new condition; preserve its existing exact-content oracle and effective-cut boundary. For later broader workloads, an application-level oracle should verify referenced data and locally available continuation rather than just filesystem integrity. No change to approved criteria, no protocol amendment, no comparator adoption, no validation or promotion.

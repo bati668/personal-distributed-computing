@@ -5472,6 +5472,26 @@
       ],
       "screened_on": "2026-12-25",
       "independently_reproduced": false
+    },
+    {
+      "id": "P284",
+      "title": "TxFS: Leveraging File-System Crash Consistency to Provide ACID Transactions",
+      "year": 2018,
+      "authors_as_recorded": "Yige Hu, Zhiting Zhu, Ian Neal, Youngjin Kwon, Tianyu Cheng, Vijay Chidambaram, Emmett Witchel",
+      "doi": null,
+      "doi_verification": "usenix_proceedings_metadata_confirmed_no_doi_listed_journal_version_distinct_doi_not_counted",
+      "note_path": "literature/papers/p284-hu-txfs-2018.md",
+      "evidence_path": "literature/evidence/2026-12-25-p284-txfs-cross-abstraction-local-recovery.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/atc18/presentation/hu",
+        "https://files.usenix.org/s3fs-public/cdn/atc18-hu.pdf",
+        "https://dblp.org/db/conf/usenix/usenix2018.html",
+        "https://dblp.org/rec/journals/tos/HuZNKCCW19.html"
+      ],
+      "screened_on": "2026-12-25",
+      "independently_reproduced": false
     }
   ]
 }
