@@ -5613,6 +5613,28 @@
       ],
       "screened_on": "2026-12-25",
       "independently_reproduced": false
+    },
+    {
+      "id": "P291",
+      "title": "ReproZip: Computational Reproducibility With Ease",
+      "year": 2016,
+      "authors_as_recorded": "Fernando Chirigati, Rémi Rampin, Dennis Shasha, Juliana Freire",
+      "doi": "10.1145/2882903.2899401",
+      "doi_verification": "project_citation_and_secondary_bibliographic_metadata_direct_resolution_unavailable",
+      "note_path": "literature/papers/p291-chirigati-reprozip-2016.md",
+      "evidence_path": "literature/evidence/2026-12-25-p291-reprozip-package-vs-runtime-closure.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://fchirigati.com/files/papers/reprozip-sigmod206.pdf",
+        "https://dblp.org/db/conf/sigmod/sigmod2016.html",
+        "https://www.reprozip.org/about.html",
+        "https://joss.theoj.org/papers/10.21105/joss.00107.pdf",
+        "https://www.researchobject.org/initiative/reprozip/",
+        "https://docs.reprozip.org/en/latest/packing.html"
+      ],
+      "screened_on": "2026-12-25",
+      "independently_reproduced": false
     }
   ]
 }
