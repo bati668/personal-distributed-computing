@@ -5513,6 +5513,27 @@
       ],
       "screened_on": "2026-12-25",
       "independently_reproduced": false
+    },
+    {
+      "id": "P286",
+      "title": "Correlated Crash Vulnerabilities",
+      "year": 2016,
+      "authors_as_recorded": "Ramnatthan Alagappan, Aishwarya Ganesan, Yuvraj Patel, Thanumalayan Sankaranarayana Pillai, Andrea C. Arpaci-Dusseau, Remzi H. Arpaci-Dusseau",
+      "doi": null,
+      "doi_verification": "not_listed_in_official_proceedings_bibtex_or_institutional_metadata_not_confirmed",
+      "note_path": "literature/papers/p286-alagappan-correlated-crash-2016.md",
+      "evidence_path": "literature/evidence/2026-12-25-p286-pace-acknowledgment-recovery-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/osdi16/technical-sessions/presentation/alagappan",
+        "https://research.cs.wisc.edu/adsl/Publications/ram-osdi16.pdf",
+        "https://experts.illinois.edu/en/publications/correlated-crash-vulnerabilities/",
+        "https://research.cs.wisc.edu/adsl/Software/pace/",
+        "https://github.com/ramanala/PACE"
+      ],
+      "screened_on": "2026-12-25",
+      "independently_reproduced": false
     }
   ]
 }

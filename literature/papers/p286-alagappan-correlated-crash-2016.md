@@ -1,0 +1,5 @@
+# P286 — Correlated Crash Vulnerabilities
+
+Alagappan et al., OSDI 2016, pp. 151–167. [Official proceedings](https://www.usenix.org/conference/osdi16/technical-sessions/presentation/alagappan); [author-hosted paper](https://research.cs.wisc.edu/adsl/Publications/ram-osdi16.pdf); [institutional metadata](https://experts.illinois.edu/en/publications/correlated-crash-vulnerabilities/). Accessed 2026-12-25. DOI not confirmed (absent from the inspected official BibTeX and institutional record). Count the conference work once; tool and thesis are not additional papers.
+
+Relevance: RQ2/RQ3. PACE explores persistent crash images derived from distributed traces and checks acknowledged updates after cluster recovery. The failure model is correlated fail-recover, not permanent loss of access to a borrowed host or isolated carried-device task continuation. Relevant publication-format sections inspected, not independently reproduced. See [method and limits](../evidence/2026-12-25-p286-pace-acknowledgment-recovery-boundary.md). No adoption or execution.
