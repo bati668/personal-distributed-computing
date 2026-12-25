@@ -5593,6 +5593,26 @@
       ],
       "screened_on": "2026-12-25",
       "independently_reproduced": false
+    },
+    {
+      "id": "P290",
+      "title": "Automated Hoarding for Mobile Computers",
+      "year": 1997,
+      "authors_as_recorded": "Geoffrey H. Kuenning, Gerald J. Popek",
+      "doi": "10.1145/268998.266706",
+      "doi_verification": "secondary_metadata_reported_acm_and_crossref_direct_unavailable",
+      "note_path": "literature/papers/p290-kuenning-seer-hoarding-1997.md",
+      "evidence_path": "literature/evidence/2026-12-25-p290-seer-task-working-set.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.csd.uwo.ca/~hlutfiyy/Perv/Papers/kueening.pdf",
+        "https://www.cs.hmc.edu/~geoff/seer.html",
+        "https://dblp.dagstuhl.de/db/conf/sosp/sosp97.html",
+        "https://scispace.com/papers/automated-hoarding-for-mobile-computers-50ga90rzd1"
+      ],
+      "screened_on": "2026-12-25",
+      "independently_reproduced": false
     }
   ]
 }
