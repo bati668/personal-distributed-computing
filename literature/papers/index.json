@@ -5453,6 +5453,25 @@
       ],
       "screened_on": "2026-12-25",
       "independently_reproduced": false
+    },
+    {
+      "id": "P283",
+      "title": "Reliable, Consistent, and Efficient Data Sync for Mobile Apps",
+      "year": 2015,
+      "authors_as_recorded": "Younghwan Go, Nitin Agrawal, Akshat Aranya, Cristian Ungureanu",
+      "doi": null,
+      "doi_verification": "usenix_proceedings_metadata_confirmed_dblp_no_doi_listed",
+      "note_path": "literature/papers/p283-go-mobile-sync-simba-2015.md",
+      "evidence_path": "literature/evidence/2026-12-25-p283-simba-torn-row-offline-recovery.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/fast15/technical-sessions/presentation/go",
+        "https://files.usenix.org/s3fs-public/cdn/fast15-paper-go.pdf",
+        "https://dblp.org/rec/conf/fast/GoAAU15"
+      ],
+      "screened_on": "2026-12-25",
+      "independently_reproduced": false
     }
   ]
 }
