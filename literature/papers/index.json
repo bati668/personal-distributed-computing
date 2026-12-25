@@ -5635,6 +5635,25 @@
       ],
       "screened_on": "2026-12-25",
       "independently_reproduced": false
+    },
+    {
+      "id": "P292",
+      "title": "On Build Hermeticity in Bazel-Based Build Systems",
+      "year": 2025,
+      "authors_as_recorded": "Shenyu Zheng, Bram Adams, Ahmed E. Hassan",
+      "doi": "10.1109/MS.2024.3472016",
+      "doi_verification": "ieee_computer_society_published_metadata_and_dblp_confirmed",
+      "note_path": "literature/papers/p292-zheng-bazel-hermeticity-2025.md",
+      "evidence_path": "literature/evidence/2026-12-26-p292-bazel-host-dependency-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://www.computer.org/csdl/magazine/so/2025/06/10703127/20JUqvPnreo",
+        "https://mcis.cs.queensu.ca/publications/2024/ieeesw-shenyu.pdf#page=1",
+        "https://dblp.org/rec/journals/software/ZhengAH25.html"
+      ],
+      "screened_on": "2026-12-26",
+      "independently_reproduced": false
     }
   ]
 }
