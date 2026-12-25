@@ -5553,6 +5553,26 @@
       ],
       "screened_on": "2026-12-25",
       "independently_reproduced": false
+    },
+    {
+      "id": "P288",
+      "title": "CRDT-based Collaborative Editing in OppNets: a Practical Experiment",
+      "year": 2023,
+      "authors_as_recorded": "Yves Mahéo, Frédéric Guidec, Camille Noûs",
+      "doi": null,
+      "doi_verification": "not_listed_in_inspected_proceedings_or_official_article_metadata_not_confirmed",
+      "note_path": "literature/papers/p288-maheo-oppnets-editing-2023.md",
+      "evidence_path": "literature/evidence/2026-12-25-p288-oppnets-contact-driven-editing.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.thinkmind.org/library/UBICOMM/UBICOMM_2023/ubicomm_2023_1_30_10015.html",
+        "https://www.thinkmind.org/download_full.php?instance=UBICOMM+2023#page=23",
+        "https://www.iaria.org/conferences2023/UBICOMM23.html",
+        "https://www.iaria.org/instructions.html"
+      ],
+      "screened_on": "2026-12-25",
+      "independently_reproduced": false
     }
   ]
 }
