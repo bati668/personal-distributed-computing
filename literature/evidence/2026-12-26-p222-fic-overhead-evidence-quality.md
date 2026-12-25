@@ -1,0 +1,24 @@
+# P222 — FIC preparation cost and quantitative evidence quality
+
+Date: 2026-12-26 JST (04:32 iteration). Milestone ID: 1 (open). Starting revision: `ec8b62bc488865f57fb48e70cc7d34b349c9c834`. Additional spending JPY 0. Targeted source-method reinspection, not a new paper, experiment, or comparator decision.
+
+## Identity and selection
+
+Known-item queries: "V-Recover virtual machine migration fails"; "V-Recover" "3282466" Fernando (no matching results for this attempt); "V-Recover Fernando Terner Yang Gopalan 2023 IEEE 3282466". Accessed 2026-12-26. [P222](../papers/p222-v-recover-2023.md) and its [original evidence](2026-12-18-p222-migration-recovery-custody.md) already cover failure reachability, rollback, and Fig. 8/10. This narrower review asks whether the reported migration-only overhead can support an end-to-end cost estimate for RQ2. Retain the same work identity (including its earlier INFOCOM version, not counted again).
+
+Fernando et al., IEEE Transactions on Cloud Computing 11(3), 3289–3300, 2023, [DOI 10.1109/TCC.2023.3282466](https://doi.org/10.1109/TCC.2023.3282466). [Institutional publication record](https://researchconnect.suny.edu/en/publications/v-recover-virtual-machine-recovery-when-live-migration-fails/) and [DBLP](https://dblp.uni-trier.de/rec/journals/tcc/FernandoTYG23.html) agree. [Author-hosted manuscript](https://kartikgopalan.github.io/publications/vrecover.pdf), relevant sections 2.1, 3.3, 4.1 and 4.2; PDF images pp. 3, 6, 7, 8 (one-based) inspected. No publisher-version comparison or raw-data inspection. Retain the index evidence-depth label.
+
+## Method and observations
+
+The implementation uses KVM/QEMU and a separate Redis memory store; virtual disks are served over NFS. The evaluation uses dual six-core 2.1 GHz Xeon systems with 128 GB RAM, full-duplex gigabit Ethernet, distinct guest/management interfaces and normally one vCPU; each plotted point is the mean of five runs. The paper evaluates both checkpoint mechanisms on post-copy, not all combinations of the conceptual pre/post-copy design. Recovery requires an accessible store and a bounded single-failure model.
+
+* Section 2.1 amortizes initial and incremental forward checkpoint costs across VM execution prior to migration. This is not a zero-preparation baseline.
+* Section 4.1.3 / Fig. 6: in the 1 GB VM iPerf example, the first checkpoint reduces throughput from about 940 to 580 Mb/s for about 20 seconds; the interval is set to 50 seconds for visualization. These are source-reported time-series observations for this configuration, not a distribution of phone performance.
+* Section 4.1.1 / Fig. 4 (p. 7): the text reports 1–4% migration-time overhead for write-intensive VMs. However, the rightmost plotted bars for the 5 GB working set visually appear near 20 s (plain post-copy) and 22.5 s (FIC), which would imply roughly 12–13% relative overhead using the plain method as denominator. These are approximate axis readings, not digitized raw data. The text and figure appear inconsistent; the reason is unknown. Do not use either as a verified exact effect or infer an error in the published version. The underlying data or publisher figure would be needed to resolve this. Do not silently average, correct, or extrapolate the reported values.
+* Section 4.1.5 / Fig. 8: the source-failure recovery interval rises from about 3 to 10 seconds as idle VM size increases from 1 to 8 GB. Execution can continue on the destination while missing pages are recovered; this interval is not user-blocked time. Prior P222 evidence already records it.
+
+## RQ2 interpretation
+
+An overhead measured only from the start of migration excludes earlier checkpoint network traffic and preparation; it cannot on its own establish a total cost advantage. When comparing task-state portability with VM migration, distinguish preparation, transfer, useful continuation, and later recovery; account for resource use without summing overlapping time intervals. Compare equivalent protection and task semantics rather than a protected candidate against an unprotected VM. This is consistent with the existing RQ2/H2 and does not select V-Recover as a baseline. P222 is positive evidence for fault-tolerant VM migration under its stated assumptions, not for arbitrary disconnection or phone-only continuation. No change to the fixed H3 fixture, thresholds, or hypotheses.
+
+No new work identity, code, candidate execution, formal proof, independent reproduction, or validated result. No artifact/license audit; the apparent source-version-specific discrepancy remains an evidence-quality question, not a finding about misconduct or a new scientific result.
