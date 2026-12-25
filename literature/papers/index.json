@@ -5492,6 +5492,27 @@
       ],
       "screened_on": "2026-12-25",
       "independently_reproduced": false
+    },
+    {
+      "id": "P285",
+      "title": "Scalable and Accurate Application-Level Crash-Consistency Testing via Representative Testing",
+      "year": 2025,
+      "authors_as_recorded": "Yile Gu, Ian Neal, Jiexiao Xu, Shaun Christopher Lee, Ayman Said, Musa Haydar, Jacob Van Geffen, Rohan Kadekodi, Andrew Quinn, Baris Kasikci",
+      "doi": "10.1145/3720431",
+      "doi_verification": "author_manuscript_and_acm_sigplan_toc_link_confirmed_direct_resolver_unavailable",
+      "note_path": "literature/papers/p285-gu-pathfinder-2025.md",
+      "evidence_path": "literature/evidence/2026-12-25-p285-pathfinder-oracle-false-negatives.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://arxiv.org/pdf/2503.01390",
+        "https://arxiv.org/abs/2503.01390",
+        "https://www.sigplan.org/OpenTOC/oopsla25-1.html",
+        "https://doi.org/10.1145/3720431",
+        "https://pldi26.sigplan.org/details/pldi-2026-papers/118/-SIGPLAN-Scalable-and-Accurate-Application-Level-Crash-Consistency-Testing-via-Repre"
+      ],
+      "screened_on": "2026-12-25",
+      "independently_reproduced": false
     }
   ]
 }
