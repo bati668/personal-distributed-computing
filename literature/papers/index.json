@@ -5432,6 +5432,27 @@
       ],
       "screened_on": "2026-12-25",
       "independently_reproduced": false
+    },
+    {
+      "id": "P282",
+      "title": "IBM Storage Tank—A heterogeneous scalable SAN file system",
+      "year": 2003,
+      "authors_as_recorded": "Jai Menon, David A. Pease, Robert M. Rees, Linda Duyanovich, Bruce Hillsberg",
+      "doi": "10.1147/sj.422.0250",
+      "doi_verification": "corroborated_bibliographic_citation_publisher_identity_confirmed",
+      "note_path": "literature/papers/p282-menon-storage-tank-2003.md",
+      "evidence_path": "literature/evidence/2026-12-25-p282-storage-tank-server-vs-client-recovery.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://research.ibm.com/publications/ibm-storage-tank-a-heterogeneous-scalable-san-file-system",
+        "https://www.bitsavers.org/pdf/ibm/IBM_Systems_Journal/422/menon.pdf#page=10",
+        "https://archive.sigmod.org/publications/discs/2005/out/a_jai_menon.htm",
+        "https://cs-people.bu.edu/mathan/publications/pacmmod26-zhang.pdf#page=26",
+        "https://cds.cern.ch/record/790794/files/Openlab_2004.pdf#page=15"
+      ],
+      "screened_on": "2026-12-25",
+      "independently_reproduced": false
     }
   ]
 }
