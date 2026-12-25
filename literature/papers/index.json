@@ -5391,6 +5391,26 @@
       ],
       "screened_on": "2026-12-25",
       "independently_reproduced": false
+    },
+    {
+      "id": "P280",
+      "title": "Interval Tree Clocks: A Logical Clock for Dynamic Systems",
+      "year": 2008,
+      "authors_as_recorded": "Paulo Sérgio Almeida, Carlos Baquero, Victor Fonte",
+      "doi": "10.1007/978-3-540-92221-6_18",
+      "doi_verification": "publisher_metadata_confirmed",
+      "note_path": "literature/papers/p280-almeida-interval-tree-clocks-2008.md",
+      "evidence_path": "literature/evidence/2026-12-25-p280-itc-exclusive-identity-and-churn.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-540-92221-6_18",
+        "https://gsd.di.uminho.pt/members/cbm/ps/itc2008.pdf",
+        "https://cbaquero.github.io/web/papers/interval-tree-clocks/",
+        "https://dblp.org/db/conf/opodis/opodis2008.html"
+      ],
+      "screened_on": "2026-12-25",
+      "independently_reproduced": false
     }
   ]
 }
