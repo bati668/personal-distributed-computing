@@ -5411,6 +5411,27 @@
       ],
       "screened_on": "2026-12-25",
       "independently_reproduced": false
+    },
+    {
+      "id": "P281",
+      "title": "Safe Caching in a Distributed File System for Network Attached Storage",
+      "year": 2000,
+      "authors_as_recorded": "Randal C. Burns, Robert M. Rees, Darrell D. E. Long",
+      "doi": "10.1109/IPDPS.2000.845977",
+      "doi_verification": "dblp_proceedings_metadata_confirmed",
+      "note_path": "literature/papers/p281-burns-safe-caching-2000.md",
+      "evidence_path": "literature/evidence/2026-12-25-p281-storage-tank-quiesce-before-revoke.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://dblp.uni-trier.de/rec/conf/ipps/BurnsRL00.html",
+        "https://research.ibm.com/publications/safe-caching-in-a-distributed-file-system-for-network-attached-storage",
+        "https://darrelllong.github.io/publications/201/",
+        "https://www.ece.ualberta.ca/~elliott/ece510/seminars/2001w/safe-caching-in-a.pdf#page=1",
+        "https://citeseerx.ist.psu.edu/document?doi=88b044bd9880514ae4ff1b2d51725afe230aed6f&repid=rep1&type=pdf#page=2"
+      ],
+      "screened_on": "2026-12-25",
+      "independently_reproduced": false
     }
   ]
 }
