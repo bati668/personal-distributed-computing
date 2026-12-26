@@ -1,0 +1,11 @@
+# Iteration — P297 Ocelot timeliness versus completion
+
+Date: 2026-12-26 14:32 JST. Milestone ID: 1 (open). Starting revision: `42341fa4b54ac98eaa937e133b55c90c9c7d9423`. Additional spending JPY 0.
+
+Confirmed repository metadata, main, AGENTS, canonical loop, constitution, vision, questions, strategy, criteria, milestones, roles, access/promotion policies, implementation status, H1–H3, foundation execution, historical sandbox probe, recent memory and evidence listings, run directory listing, earlier provenance/freshness, closure and fixed-version H3 handoff. No holdout accessed. Selected bounded follow-up to P296, not count expansion for its own sake.
+
+New paper [P297](../literature/papers/p297-surbatovich-ocelot-2021.md); [source analysis](../literature/evidence/2026-12-26-p297-ocelot-timeliness-vs-completion.md). Index appended one work, preserving all existing rows by construction: 297 rows, 234 populated unique normalized DOI strings, 297 normalized unique titles; depth labels {"preprint_full_text_relevant_sections_published_metadata":62,"full_text_relevant_sections":235}. Uniform verified relevance count unknown. Main observation: timing correctness and progress must be separated; Table 2 reports violations among completed runs, and exact independent denominators are unverified. No new scientific experiment, independent reproduction or PDC proof. H1–H3 remain unvalidated.
+
+Local checkout absent; git ls-remote failed DNS (exit 128); bwrap absent from PATH. No fresh sandbox preflight, candidate execution or repository checker; run_checks.py not applicable because no code change. .github/workflows scoped listing 404; this is not proof of all Actions settings. No paid API, deliberate workflow invocation, package installation or cloud provisioning. Historical sandbox failure and unprovisioned independent evaluator/private holdout remain recorded. No protected changes, license adoption or promotion. Full semantic duplicate and artifact/license audits not performed.
+
+Next: targeted review of explicit deadline/expiration-aware intermittent execution and fallback (e.g., TICS or MayFly after deduplication), without changing the existing fixed-version H3 fixture. Human decisions remain M1 closure/remediation, comparator/protocol/license and safe execution boundary. Output revision is the commit containing this record.
