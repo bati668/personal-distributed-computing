@@ -5712,6 +5712,26 @@
       ],
       "screened_on": "2026-12-26",
       "independently_reproduced": false
+    },
+    {
+      "id": "P296",
+      "title": "Towards a Formal Foundation of Intermittent Computing",
+      "year": 2020,
+      "authors_as_recorded": "Milijana Surbatovich, Brandon Lucia, Limin Jia",
+      "doi": "10.1145/3428231",
+      "doi_verification": "printed_paper_official_conference_and_author_publication_metadata_confirmed",
+      "note_path": "literature/papers/p296-surbatovich-formal-intermittent-2020.md",
+      "evidence_path": "literature/evidence/2026-12-26-p296-repeated-input-consistency-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.sigplan.org/OpenTOC/oopsla20.html",
+        "https://www.andrew.cmu.edu/user/liminjia/research/papers/intermittent-formal-oopsla20.pdf",
+        "https://msurbatovich.github.io/assets/docs/surbatovich_oopsla20.pdf",
+        "https://doi.org/10.1145/3428231"
+      ],
+      "screened_on": "2026-12-26",
+      "independently_reproduced": false
     }
   ]
 }
