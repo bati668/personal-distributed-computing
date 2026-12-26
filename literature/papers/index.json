@@ -5654,6 +5654,25 @@
       ],
       "screened_on": "2026-12-26",
       "independently_reproduced": false
+    },
+    {
+      "id": "P293",
+      "title": "COMET: Code Offload by Migrating Execution Transparently",
+      "year": 2012,
+      "authors_as_recorded": "Mark S. Gordon, D. Anoushe Jamshidi, Scott Mahlke, Z. Morley Mao, Xu Chen",
+      "doi": null,
+      "doi_verification": "secondary_candidate_not_confirmed_by_primary_metadata_or_resolver",
+      "note_path": "literature/papers/p293-gordon-comet-2012.md",
+      "evidence_path": "literature/evidence/2026-12-26-p293-comet-recoverable-runtime-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/osdi12/technical-sessions/presentation/gordon",
+        "https://www.usenix.org/system/files/conference/osdi12/osdi12-final-11.pdf",
+        "https://dblp.org/rec/conf/osdi/GordonJMMC12"
+      ],
+      "screened_on": "2026-12-26",
+      "independently_reproduced": false
     }
   ]
 }
