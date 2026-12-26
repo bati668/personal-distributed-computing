@@ -5770,6 +5770,27 @@
       ],
       "screened_on": "2026-12-26",
       "independently_reproduced": false
+    },
+    {
+      "id": "P299",
+      "title": "Time-sensitive Intermittent Computing Meets Legacy Software",
+      "year": 2020,
+      "authors_as_recorded": "Vito Kortbeek, Kasım Sinan Yıldırım, Abu Bakar, Jacob Sorber, Josiah Hester, Przemysław Pawełczak",
+      "doi": "10.1145/3373376.3378476",
+      "doi_verification": "institutional_publication_metadata_and_conference_copy_confirmed",
+      "note_path": "literature/papers/p299-kortbeek-tics-2020.md",
+      "evidence_path": "literature/evidence/2026-12-26-p299-tics-expiration-progress-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://research.tudelft.nl/en/publications/time-sensitive-intermittent-computing-meets-legacy-software/",
+        "https://pure.tudelft.nl/ws/portalfiles/portal/87264239/3373376.3378476.pdf",
+        "https://vitokortbeek.com/publication/tics/",
+        "https://open.clemson.edu/all_data/813/",
+        "https://doi.org/10.1145/3373376.3378476"
+      ],
+      "screened_on": "2026-12-26",
+      "independently_reproduced": false
     }
   ]
 }
