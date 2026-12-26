@@ -1,0 +1,11 @@
+# Iteration — P298 Mayfly clock-loss and data utility
+
+Date 2026-12-26 15:38 JST. Milestone ID 1 (open). Starting revision `53dfb83e7466c1f34111c7cd7e994e744a63378f`. Additional spending JPY 0.
+
+Confirmed main and repository permission metadata, AGENTS, canonical loop, constitution, vision/questions/strategy, criteria, milestones, roles, access/promotion, implementation status, H1–H3, latest memory, scoped evidence and run listings, foundation and historical sandbox record, closure packet and fixed-version handoff. No holdout accessed. Selected Mayfly as the bounded follow-up to P297; no earlier matching index entry or scoped filename. [Paper](../literature/papers/p298-hester-mayfly-2017.md); [evidence](../literature/evidence/2026-12-26-p298-mayfly-clock-loss-and-utility.md). Appended one work; preserved all 297 old rows. Index checks: {"rows":298,"doi":235,"uniqueDoi":235,"uniqueTitles":298,"depth":{"preprint_full_text_relevant_sections_published_metadata":62,"full_text_relevant_sections":236}}. Uniform verified-relevance count unknown; not a comprehensive semantic duplicate or license audit.
+
+Key distinction: retained bytes do not establish temporal validity after clock loss; initialization component costs are not task recovery; representative traces and a fixed-order student study do not establish causal or PDC-level performance. No experiment, independent reproduction or new proof; H1–H3 unvalidated. No change to fixed-version fixture, criteria, baseline or promotion.
+
+Local git ls-remote failed DNS (exit 128), /mnt/data empty on inspection, bwrap not found on PATH. Repository checker and fresh sandbox probe not executed; run_checks.py not applicable to literature-only changes. Historical host preflight failure, unseparated credentials and absent private holdout remain recorded, not newly tested. Scoped .github/workflows listing returned 404; not proof of all Actions settings. No paid API, cloud provisioning, deliberate workflow invocation or package installation.
+
+Next bounded review: TICS or comparable expiration-aware checkpointing after deduplication; examine selective rollback and progress assumptions without enlarging the frozen H3 fixture. Human decisions: M1 closure/remediation, comparator/protocol/licensing and supported execution boundary. Output revision is the commit containing this record.

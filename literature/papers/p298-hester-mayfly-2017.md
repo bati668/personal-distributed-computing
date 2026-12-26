@@ -1,0 +1,5 @@
+# P298 — Timely Execution on Intermittently Powered Batteryless Sensors
+
+Hester, Storer and Sorber, ACM SenSys 2017, DOI [10.1145/3131672.3131673](https://doi.org/10.1145/3131672.3131673). [Conference-paper PDF](https://www.cs.virginia.edu/~bjc8c/class/cs6501-f18/papers/hester17mayfly.pdf); [author research group](https://kamoamoa.com/research/intermittent/). DOI printed in the paper; direct resolver was inaccessible on this date. Screened 2026-12-26. Relevant sections inspected, including page images of Figs. 8–10 and Tables 1–4 (PDF pages 9–10, one-based). H2/H3: time-aware recovery and fallback. Not a reproduced result.
+
+Mayfly specifies temporal constraints on data flowing between tasks. It distinguishes invalidating stale data from retaining completed task state; an external clock and persistent memory underpin recovery. A clock reset invalidates time-sensitive data. Fixed priorities can starve lower-priority work. The evidence concerns energy-harvesting sensors, not interchangeable computers or knowledge-work tasks. [Source inspection and limitations](../evidence/2026-12-26-p298-mayfly-clock-loss-and-utility.md).

@@ -5751,6 +5751,25 @@
       ],
       "screened_on": "2026-12-26",
       "independently_reproduced": false
+    },
+    {
+      "id": "P298",
+      "title": "Timely Execution on Intermittently Powered Batteryless Sensors",
+      "year": 2017,
+      "authors_as_recorded": "Josiah Hester, Kevin Storer, Jacob Sorber",
+      "doi": "10.1145/3131672.3131673",
+      "doi_verification": "printed_conference_paper_and_author_project_identity_confirmed_direct_resolver_unavailable",
+      "note_path": "literature/papers/p298-hester-mayfly-2017.md",
+      "evidence_path": "literature/evidence/2026-12-26-p298-mayfly-clock-loss-and-utility.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.cs.virginia.edu/~bjc8c/class/cs6501-f18/papers/hester17mayfly.pdf",
+        "https://kamoamoa.com/research/intermittent/",
+        "https://doi.org/10.1145/3131672.3131673"
+      ],
+      "screened_on": "2026-12-26",
+      "independently_reproduced": false
     }
   ]
 }
