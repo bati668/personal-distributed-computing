@@ -5791,6 +5791,26 @@
       ],
       "screened_on": "2026-12-26",
       "independently_reproduced": false
+    },
+    {
+      "id": "P300",
+      "title": "Supporting Peripherals in Intermittent Systems with Just-In-Time Checkpoints",
+      "year": 2019,
+      "authors_as_recorded": "Kiwan Maeng, Brandon Lucia",
+      "doi": "10.1145/3314221.3314613",
+      "doi_verification": "printed_conference_paper_and_institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p300-maeng-samoyed-2019.md",
+      "evidence_path": "literature/evidence/2026-12-26-p300-samoyed-end-to-end-denominator.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://kiwanmaeng.com/papers/pldi2019-samoyed.pdf",
+        "https://pure.psu.edu/en/publications/supporting-peripherals-in-intermittent-systems-with-just-in-time-/",
+        "https://pldi19.sigplan.org/details/pldi-2019-papers/59/Supporting-Peripherals-in-Intermittent-Systems-with-Just-In-Time-Checkpoints",
+        "https://doi.org/10.1145/3314221.3314613"
+      ],
+      "screened_on": "2026-12-26",
+      "independently_reproduced": false
     }
   ]
 }
