@@ -1,0 +1,7 @@
+# P303 — Disruptions to shared mental models from poor quality of service in collaborative virtual environments
+
+Nicholas Milef, Adam Ryason, Di Qi, Samuel O. Alfred, Cullen D. Jackson, Suvranu De. Scientific Reports 11, 23556 (2021), published 7 December 2021. [DOI](https://doi.org/10.1038/s41598-021-02567-7) · [Publisher PDF text](https://www.nature.com/articles/s41598-021-02567-7.pdf#page=7) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/34876607/). Screened 2026-12-27.
+
+Relevance: RQ1, contextual evidence on latency, packet coalescing, role asymmetry and observed task errors in collaborative VR. Provisional inclusion; not a matched asynchronous AI versus remote-desktop comparison. The previous supplemental screening did not count this work. This entry counts the same work once after obtaining publication-format relevant sections.
+
+Evidence depth: extracted text of publisher/PMC publication PDFs (methods, results, discussion and data availability), not visually verified page images or downloaded raw PDF bytes. [Detailed audit](../evidence/2026-12-27-p303-burst-contrasts-and-effect-size-audit.md); [earlier screening](../evidence/2026-12-27-m1-network-bursts-and-collaborative-outcome-screen.md). Reported summary statistics contain a numerical discrepancy under ordinary F-test interpretation; effect-size definition needs clarification. No raw-data reanalysis, experimental reproduction or comparator adoption.
