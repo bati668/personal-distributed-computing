@@ -5673,6 +5673,26 @@
       ],
       "screened_on": "2026-12-26",
       "independently_reproduced": false
+    },
+    {
+      "id": "P294",
+      "title": "Alpaca: Intermittent Execution without Checkpoints",
+      "year": 2017,
+      "authors_as_recorded": "Kiwan Maeng, Alexei Colin, Brandon Lucia",
+      "doi": "10.1145/3133920",
+      "doi_verification": "printed_paper_official_conference_and_institutional_metadata_confirmed",
+      "note_path": "literature/papers/p294-maeng-alpaca-2017.md",
+      "evidence_path": "literature/evidence/2026-12-26-p294-alpaca-restart-progress-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://2017.splashcon.org/details/splash-2017-OOPSLA/44/Alpaca-Intermittent-Execution-without-Checkpoints",
+        "https://kiwanmaeng.com/papers/oopsla17-oopsla54.pdf",
+        "https://doi.org/10.1145/3133920",
+        "https://pure.psu.edu/en/publications/alpaca-intermittent-execution-without-checkpoints/"
+      ],
+      "screened_on": "2026-12-26",
+      "independently_reproduced": false
     }
   ]
 }
