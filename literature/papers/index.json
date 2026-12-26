@@ -5811,6 +5811,26 @@
       ],
       "screened_on": "2026-12-26",
       "independently_reproduced": false
+    },
+    {
+      "id": "P301",
+      "title": "Adaptive Dynamic Checkpointing for Safe Efficient Intermittent Computing",
+      "year": 2018,
+      "authors_as_recorded": "Kiwan Maeng, Brandon Lucia",
+      "doi": null,
+      "doi_verification": "not_listed_in_usenix_bibtex_or_dblp_metadata",
+      "note_path": "literature/papers/p301-maeng-chinchilla-2018.md",
+      "evidence_path": "literature/evidence/2026-12-26-p301-chinchilla-progress-cost-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/osdi18/presentation/maeng",
+        "https://www.usenix.org/system/files/osdi18-maeng.pdf",
+        "https://dblp.dagstuhl.de/rec/conf/osdi/MaengL18.html",
+        "https://pure.psu.edu/en/publications/adaptive-dynamic-checkpointing-for-safe-efficient-intermittent-co/"
+      ],
+      "screened_on": "2026-12-26",
+      "independently_reproduced": false
     }
   ]
 }

@@ -1,0 +1,19 @@
+# P301 — adaptive checkpointing: progress versus recoverable state cost
+
+Date 2026-12-26 JST. Milestone ID 1. Starting revision `05e2994c4fc09b1564fd7968b4cc20a7e9d246cd`. Cost JPY 0. Targeted prior-art screening following [Samoyed](2026-12-26-p300-samoyed-end-to-end-denominator.md), not a systematic database recall estimate.
+
+## Search and identity
+
+Queries: `Chinchilla adaptive intermittent computing checkpoints`; `"Adaptive Dynamic Checkpointing for Safe Efficient Intermittent Computing" DOI`. [USENIX proceedings entry](https://www.usenix.org/conference/osdi18/presentation/maeng), [PDF](https://www.usenix.org/system/files/osdi18-maeng.pdf), [DBLP](https://dblp.dagstuhl.de/rec/conf/osdi/MaengL18.html) and [institutional metadata](https://pure.psu.edu/en/publications/adaptive-dynamic-checkpointing-for-safe-efficient-intermittent-co/) checked. OSDI 2018, 129–144, ISBN 978-1-939133-08-3. No DOI in publisher BibTeX; DBLP marks DOI absent. Do not invent a DOI. P001–P300 title normalization and canonical URL comparison found no matching identity; mirrored copies are not new works. Semantic full-corpus audit not performed.
+
+## Source extraction
+
+- §§3.1–3.3: recovery points at basic-block boundaries (except explicitly atomic regions); timer adapts following interrupted progress. Required energy bound is conditional and the authors explicitly disclaim unconditional non-termination assurance under input/environment variation.
+- §5.1: six applications from Alpaca. WISP5 with MSP430FR5969, 47 and 10 microfarad capacitors, RFID reader at 20 cm; RF settings 17.25, 22.25 and 30 dBm. Adaptive repeats, sometimes beyond 200, until reported confidence interval width criterion below 10% of result; exact per-cell sample counts, confidence level and independence not established here. Sensor values in CEM emulated. Ratchet port lacks ARM-specific optimizations; authors estimate possible ~1.6x slowdown.
+- §5.2/Fig.7 (printed p.138): authors report mean speedup 2.25x vs Ratchet, ~1.02x vs Alpaca. These are not cross-device migration measurements.
+- §5.3/Fig.9 (p.139): at 17.25 dBm, on the small capacitor, Alpaca fails in four of nine benchmark configurations; Chinchilla and Ratchet finish all nine plotted configurations. These are selected configurations, not independent Bernoulli trials. Do not calculate a population confidence interval or a pooled runtime ratio treating failures as missing at random.
+- §5.4/Fig.10 (p.139): checkpoint/restore accounts for less than 3.5% of runtime in the breakdown (continuous power with timer-emulated failures); undo logging becomes a major cost. This is not total overhead or the RF experiment. §5.7 reports 3.56x code size relative to plain C (which lacks intermittent correctness). §5.5 excludes dynamic allocation. PDF page images for printed pp.138–139 checked against text.
+
+## Interpretation for PDC (not a new result)
+
+Adaptive persistence frequency itself is established. An analogous bounded host-residency model requires each indivisible computation **and its durable transfer/acknowledgment** to fit an attainable execution window. Saving a local checkpoint on a departing borrowed host does not establish recoverability. If there is no reachable durable sink and no carried working copy, adaptive timing alone cannot repair that missing prerequisite. This is a conceptual limitation, not a proof or a measured PDC result. Include unsuccessful attempts and full transfer/log/reconstruction costs rather than only checkpoint overhead; compare matched observable output requirements. Counterexplanation: standard adaptive checkpoints plus ordinary replication may suffice. No new threshold, scientific comparator, protocol change, candidate code, or validated claim. H1–H3 remain unvalidated. No raw trial data or implementation/license audit performed.
