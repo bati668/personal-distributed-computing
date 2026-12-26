@@ -1,0 +1,11 @@
+# Iteration — tagged Automerge Repo 3 storage adapters
+
+Date: 2026-12-26 22:31 JST. Milestone ID 1 (open). Starting revision `caf54179be388aaca4b3dcc03ce397da667d0959`. Additional spending JPY 0.
+
+Verified main, AGENTS, canonical loop, constitution, vision, questions, strategy, acceptance criteria, milestones, role/access/promotion policy, index, H1–H3, previous memory/evidence, closure packet and fixed-version handoff, implementation status, foundation execution and four historical run groups. Index blob 720d5ab4bbc1386fe91f798b20b8c516bd68eddb contains 301 entries, 237 distinct populated normalized DOIs, 239 full_text_relevant_sections and 62 preprint_full_text_relevant_sections_published_metadata labels. Uniform verified-relevant count unknown. New papers 0; index unchanged.
+
+[Evidence](../literature/evidence/2026-12-26-m1-automerge-v3-storage-adapter-durability.md): exact tagged IndexedDB and SQLite adapter source, test source and current official storage/SQLite/W3C contracts reviewed. IndexedDB awaits transaction completion without requesting strict durability; SQLite requests FULL/WAL and replies after commit. No physical crash, browser, cross-device or performance measurements. Upstream fake-IDB and graceful reopen tests are not independent reproduction or power-loss evidence. No comparator selected. No new hypothesis, formal proof, experiment or promotion.
+
+Local /mnt/data had no checkout; git ls-remote failed DNS exit 128; bwrap not on PATH. check_repository.py not executed (no local checkout); run_checks.py not applicable (no code changes). Scoped .github/workflows lookup returned 404; no workflow invoked. Historical candidate preflight failure unchanged; no fresh sandbox probe, candidate execution, installation, independent evaluator or private holdout. No holdout read, protected path modification, paid API, cloud provisioning, or major claim. Output revision is the commit containing this record.
+
+Next bounded task if approval remains pending: targeted relevance/method verification of an already registered paper with a specific unresolved evidence-quality question; no further expansion of optional fixture conditions or paper count for its own sake. Human decisions remain M1 closure/remediation, public protocol, comparator/license and supported execution boundary.
