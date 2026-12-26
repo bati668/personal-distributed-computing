@@ -5693,6 +5693,25 @@
       ],
       "screened_on": "2026-12-26",
       "independently_reproduced": false
+    },
+    {
+      "id": "P295",
+      "title": "A Simpler, Safer Programming and Execution Model for Intermittent Systems",
+      "year": 2015,
+      "authors_as_recorded": "Brandon Lucia, Benjamin Ransford",
+      "doi": "10.1145/2737924.2737978",
+      "doi_verification": "printed_conference_paper_and_official_conference_identity_confirmed",
+      "note_path": "literature/papers/p295-lucia-ransford-dino-2015.md",
+      "evidence_path": "literature/evidence/2026-12-26-p295-dino-external-effect-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://pldi15.sigplan.org/details/pldi2015-papers/66/A-Simpler-Safer-Programming-and-Execution-Model-for-Intermittent-Systems",
+        "https://ben.ransford.org/papers/pldi15-dino.pdf",
+        "https://doi.org/10.1145/2737924.2737978"
+      ],
+      "screened_on": "2026-12-26",
+      "independently_reproduced": false
     }
   ]
 }
