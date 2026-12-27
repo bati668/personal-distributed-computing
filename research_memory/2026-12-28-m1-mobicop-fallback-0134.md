@@ -1,0 +1,11 @@
+# Iteration — MobiCOP fallback and result return
+
+Date: 2026-12-28 01:34 JST (start). Milestone ID: 1 (open). Starting revision: `96bb457e2eebf023db013d45b98e75651accfbfe`. Additional spending JPY 0.
+
+Verified GitHub main and read AGENTS, canonical loop, constitution, vision, questions, strategy, criteria, milestones, access/promotion policies, researcher roles, H1–H3, index, last memory and evidence, closure evidence, P306 evidence, implementation status and historical sandbox probe. Listed proposed hypotheses, evidence, gaps, memory and public run directories. No holdout access.
+
+Retried field-study access (2023 Sanabria et al. DOI 10.1109/ACCESS.2023.3292887); no primary methods available. Pivoted to a directly relevant 2018 prior-art work with accessible publisher HTML, not a claim that it supplied the 2023 study's implementation. Added [P309](../literature/papers/p309-benedetto-mobicop-2018.md) and [evidence](../literature/evidence/2026-12-28-p309-mobicop-fallback-and-result-return.md). Prior-art mechanisms include timeout-based local fallback and parallel local/remote execution; network transfer may erase the benefit. Indexed distinct works 309 (previous 308), DOI-populated 243, published relevant-section labels 245, manuscript labels 64; verified-relevant count under uniform criteria unknown. Prior entries preserved. No duplicate DOI/title identified; no exhaustive semantic audit.
+
+Local /mnt/data has no checkout; git ls-remote failed with DNS resolution (exit 128); bwrap not on PATH. check_repository.py not executed; run_checks.py not applicable (documentation only). Historical sandbox failure remains the latest inspected runtime evidence; no new probe, candidate execution, formal proof, scientific experiment, independent reproduction or promotion. H1–H3 remain proposed. No protected path change, holdout access, paid API, cloud startup, licensing/adoption or major publication. Output revision is the commit containing this record.
+
+Next: seek specific evidence on fallback resource cost and host loss only if not duplicative; prioritize human M1 closure, H3 protocol/comparator/license decision and supported execution boundary. Independent evaluator credentials and private holdout remain unprovisioned.
