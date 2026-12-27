@@ -1,0 +1,27 @@
+# M1 — Mobile endpoint timing as a competing explanation for latency sensitivity
+
+Date: 2026-12-27 JST. Milestone ID: 1 (open). Starting revision: `afd7668b67f7883d9d226c8de35ade9a7f49cfa9`. Additional spending JPY 0. Targeted supplemental methodology review; no new empirical PDC experiment.
+
+## Search and inclusion boundary
+
+Public queries: "mobile interaction latency task performance"; "smartphone latency cognitive testing LaTARbot Nicosia DOI 26 smartphones"; "site:pmc.ncbi.nlm.nih.gov/articles/PMC9918597 100 LaTARbot display touch measurements" (quoted terms 100 and LaTARbot); "site:pmc.ncbi.nlm.nih.gov/articles/PMC9918597 native browser latency". Selected one peer-reviewed source for endpoint measurement confounding in RQ1, following the prior workload-mixture review. Pinned index has 303 identities; title/author-tool keywords did not match an indexed entry. This is supplemental measurement methodology, not a direct distributed-computing or AI workflow comparison; do not increment the index. No exhaustive search or semantic duplicate audit. Other search hits not adjudicated.
+
+## Source and access
+
+Nicosia et al., *To BYOD or not: Are device latencies important for bring-your-own-device (BYOD) smartphone cognitive testing?*, Behavior Research Methods 55 (2023), 2800–2812, online 2022-08-11. DOI [10.3758/s13428-022-01925-1](https://doi.org/10.3758/s13428-022-01925-1). [PubMed](https://pubmed.ncbi.nlm.nih.gov/35953659/) and [institutional peer-review metadata](https://profiles.wustl.edu/en/publications/to-byod-or-not-are-device-latencies-important-for-bring-your-own-/). Relevant Methods, Results, Table 3, Limitations and footnote 3 inspected via indexed [PMC author-manuscript HTML](https://pmc.ncbi.nlm.nih.gov/articles/PMC9918597/); direct PMC open returned browser challenge, publisher article open failed. No publisher PDF or page images inspected. No raw data downloaded. No hardware purchased or software executed.
+
+## Reported design and results
+
+26 phones (18 Android, 8 iOS); automated capacitive input and photodiode display measurement, separate clock-offset calibration, 100 display and 100 touch samples configured per phone at 199 ms intervals. The task alternates black/white displays or generates taps, not human knowledge work. The reported combined latency extremes of 35 and 140 ms are sums of each phone's separately observed minima/maxima, followed by the across-phone extremes (footnote 3); they are not the distribution of observed end-to-end response times. Reported interquartile range of combined latency is 60–90 ms. Native UI toolkits, low CPU load, other apps closed. Authors caution against simply subtracting a fixed correction from future response times; robot latency and different rendering/runtime stacks limit generalization.
+
+Table 3 group means in milliseconds: display action latency Android 64.539, iOS 48.552; touch action latency Android 14.735, iOS 14.250. Arithmetic sums of these means are 79.274 and 62.802 ms, difference 16.472 ms (descriptive arithmetic only, not an independently tested composite or causal OS effect). Device model, price, CPU, refresh rate and OS are not randomized; repeated robotic samples are not independent device samples. The original analysis excluded some latency outliers; do not use the reported extrema as a universal bound for tail latency.
+
+## PDC inference (not experimental evidence)
+
+For an illustrative serial interaction, write observed timing Y(a,n,d) = W(a,n,d) + E(a,n,d), where a denotes architecture, n network condition, d endpoint, W non-endpoint contribution and E endpoint input/render path contribution. The latency-penalty contrast comparing architectures A and B contains an endpoint term:
+[E(A,high,dA)-E(A,low,dA)] - [E(B,high,dB)-E(B,low,dB)].
+A constant endpoint offset per arm cancels in this within-arm difference; a condition-dependent offset (e.g. local UI contention during streaming or local AI inference) does not. This is a conditional decomposition, not a general serial model of overlapping computation, nor a measured confound in the cited study.
+
+For illustration only, if true non-endpoint penalties are 50 ms in both arms but endpoint penalties increase by 30 ms for A and 5 ms for B, the measured penalties are 80 and 55 ms and the apparent 25 ms difference is entirely endpoint-related. For full end-user experience such endpoint costs are genuine costs; for attribution to network scheduling they are competing explanations. Avoid silently subtracting them from primary user-facing outcomes. Preserve the difference between total architecture effectiveness and mechanism attribution.
+
+Potential diagnostic: matched physical endpoint and rendering conditions for a mechanism comparison when feasible; disclose devices and workload-specific local loads for deployment comparisons; use client-local monotonic measurements and separate physical input/display calibration when possible. Log dropped frames, resource contention, review and accepted output separately. This is a measurement suggestion under existing RQ1, not a new evaluation criterion, selected baseline, threshold or experiment plan. No current evidence that H1 holds or fails on actual PDC workloads. Next source question: whether endpoint latency changes under background workload or remote-stream rendering, and how such changes are measured in primary research (e.g., ShuffleDog lead, not yet screened).
