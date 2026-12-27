@@ -1,0 +1,11 @@
+# Iteration — field offloading diagnosis boundary
+
+Date: 2026-12-28 00:35 JST (start). Milestone ID: 1 (open). Starting revision: `2aadbcb1b414abf8eed365b7043305e8c6c83526`. Additional spending JPY 0.
+
+Read pinned AGENTS, canonical research loop, six SSOTs, access/promotion policy, roles, H1–H3, index, preceding memory, M1 closure evidence, MAUI/CloneCloud review, implementation status and historical sandbox probe. Listed proposed hypotheses, memory, evidence, gaps and public run directories. No holdout access. Index: 308 entries, 242 populated DOI fields; no matching title/author for the new supplementary lead. Uniform verified-relevant count unknown.
+
+Added [field offloading diagnosis evidence](../literature/evidence/2026-12-28-field-offloading-network-diagnosis-boundary.md) at `e1f7d64eeacd9fd6d84e3fa3810d680b1d7f212a`. Institutional abstract for Sanabria et al. (IEEE Access 2023, DOI 10.1109/ACCESS.2023.3292887) reports field deployment on 18 Android devices and sensitivity of placement decisions to network diagnosis and connection type. Primary methods unavailable (publisher robot challenge; DOI, stamp PDF, Crossref direct requests failed). No new indexed paper, no independent evidence from multiple metadata listings. Identified a specific potential confounder for later RQ2/RQ3 protocol discussion: diagnosis freshness versus actual execution/return conditions. No new thresholds, metrics, baseline or novelty claim.
+
+Local /mnt/data had no checkout; git ls-remote exited 128 (github.com DNS resolution failure); bwrap not in PATH. Repository checker not run; run_checks.py not applicable (documentation only). Historical sandbox probe failed; no new actual sandbox probe, candidate execution, scientific experiment, proof, independent replication or promotion. H1–H3 remain proposed. No paid API or cloud startup, protected path change, holdout access or major publication. Output revision is the commit containing this record.
+
+Next: seek primary methods/data for this lead only if accessible at no additional cost, or select a different bounded evidence-quality task. Human M1 closure, H3 fixed-version protocol/comparator/license and execution boundary remain pending; separate evaluator credentials and private holdout remain unprovisioned.
