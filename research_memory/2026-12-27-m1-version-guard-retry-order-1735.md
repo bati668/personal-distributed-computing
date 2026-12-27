@@ -1,0 +1,11 @@
+# Iteration — Version guard and retry ordering
+
+Date: 2026-12-27 17:35 JST (start). Milestone ID: 1 (open). Starting revision: `e400827a57468c9d17c6289a28118cc5467054bf`. Additional spending: JPY 0.
+
+GitHub repository access verified, main pinned, AGENTS, canonical loop, constitution, vision, questions, strategy, acceptance criteria, milestone register, roles/access/promotion policies, H1–H3, literature index, prior Gold Rush iteration, closure evidence, fixed-version handoff, implementation status, foundation execution and historical sandbox probe read. Direct directory retrieval for hypotheses/proposed and experiments failed; individual files retrieved. No holdout access.
+
+Added [targeted evidence](../literature/evidence/2026-12-27-rq2-rq3-version-guard-retry-order.md) on version-conditional retry classification using existing P028 and P308. Reinspected primary PDF text and one page image and official Gold Rush HTML. Index unchanged: 308 works, 242 distinct populated DOI strings, 244 published-section labels, 64 manuscript-plus-metadata labels. Uniform verified relevance count unknown. No new paper or empirical result. A version-first retry can report conflict after the same operation actually succeeded and the response was lost; this is a conditional example and not a discovered implementation defect. Prior conventional retry and conflict-checking mechanisms constrain novelty. No H1–H3 status change, promotion, or modification of fixed-version H3 protocol.
+
+Local /mnt/data contains no checkout; git ls-remote DNS failure (exit 128), bwrap absent from PATH. check_repository.py not executed; run_checks.py not applicable, no code changed. No new isolation probe, candidate run, experiment, formal proof or independent reproduction. Historical isolation failure and missing evaluator/holdout separation remain. No paid API/cloud startup, protected file changes or major publication. Output revision is the commit containing this record if ref update succeeds.
+
+Next: avoid repeating established retry/guard counterexamples; focus on M1 closure evidence remediation or targeted alternative-source gaps, and retain the bounded fixed-version H3 handoff. Human decisions remain M1 closure/remediation, H3 protocol/comparator/license and supported execution/evaluation boundary.
