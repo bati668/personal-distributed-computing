@@ -1,0 +1,11 @@
+# Iteration — provider session retention and replay boundaries
+
+Date: 2026-12-28 07:29 JST (start). Milestone ID: 1 (open). Starting revision: `7dfe7a17e183d31a846b00be8940d43af8646007`. Additional spending JPY 0.
+
+Confirmed main and read AGENTS, canonical loop, constitution, vision, questions, strategy, acceptance criteria, milestones, access and promotion policies, roles, H1–H3, pinned index, preceding iteration and evidence, M1 closure consolidation, implementation status, foundation execution record and public experiment run names. No holdout access. Selected a narrow follow-up on provider resumption and retention because M1 remains open pending human closure.
+
+[Evidence](../literature/evidence/2026-12-28-rq2-gemini-resumption-retention-and-replay.md) records Google Cloud and AI Studio official live API documentation, including transparent input replay, differing model-specific constraints, ambiguous Cloud duration statements, and non-resumable generation/tool-call boundaries. Documentary evidence and conditional reasoning only. No new peer-reviewed work registered; 310 indexed works, 243 populated and 243 unique normalized DOI strings, 246 relevant-section full-text depth labels and 64 manuscript plus metadata labels. Uniform verified-relevant count unknown. No index update, scientific experiment, independent reproduction, proof, or H1–H3 validation.
+
+Local /mnt/data lacks checkout; git ls-remote failed DNS (exit 128); bwrap absent from PATH. check_repository.py not run; run_checks.py not applicable (no code changed). No new sandbox preflight, candidate execution or nonisolated fallback. Independent credentials/environment and private holdout remain unprovisioned in recorded implementation status. Root directory listing showed no .github; direct workflow directory returned 404; commit uses [skip ci], no workflow or cloud started manually. No paid API, protected-path change or promotion. Output revision is the commit containing this record if branch update succeeds.
+
+Next: targeted documentary check of whether durable output acknowledgments cover actual user playback, or another concrete unresolved source question. M1 closure, H3 protocol/comparator/license, and supported independent execution boundary remain human decisions. No criteria changes.
