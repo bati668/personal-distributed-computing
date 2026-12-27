@@ -1,0 +1,11 @@
+# Iteration — realtime AI session custody boundary
+
+Date: 2026-12-28 06:33 JST (start). Milestone ID: 1 (open). Starting revision: `12038bb4c2629773d6287f53ee205e54452b2d6e`. Additional spending JPY 0.
+
+Confirmed main at the starting revision. Read AGENTS, canonical loop, constitution, vision, questions, strategy, acceptance criteria, milestones, access and promotion policies, roles, H1–H3, pinned index, prior iteration, M1 closure consolidation, implementation status, historical foundation execution record and experiment run names. No holdout access. Chose a narrow source question on non-deterministic live AI session recovery following the prior replay/snapshot review, while M1 human closure remains unresolved.
+
+[Evidence](../literature/evidence/2026-12-28-rq2-pydantic-realtime-session-custody.md) records official Pydantic AI documentation at a pinned upstream source revision and open issue #7302. Live voice session recovery is distinct from saved history and durable background work. This is documentary evidence, not a PDC experiment. The earlier P184 search returned an already-indexed work. No new paper registered; 310 indexed works, 243 populated DOI strings, 243 unique normalized DOI strings; 246 full-text relevant-section and 64 manuscript plus metadata depth labels. Uniform verified-relevant count unknown. No index change or H1–H3 validation. No independent reproduction or new proof.
+
+Local checkout absent under /mnt/data; git ls-remote failed DNS (exit 128); bwrap not found on PATH. check_repository.py not run; run_checks.py not applicable (no code changed). No new candidate or sandbox preflight. Existing isolation, independent credentials and private holdout limitations remain. Workflow directory lookup at starting revision returned 404; workflow collection query was rejected by the connector; [skip ci] used and no workflow manually started or cloud provisioned. No paid API, protected-path change or promotion. Output revision is the commit containing this record, if branch update succeeds.
+
+Next: specific unresolved evidence follow-up only, e.g. provider session resumption versus fresh conversation and retention boundaries if source evidence warrants it. M1 closure, H3 protocol/comparator/license and supported independent execution boundary remain human decisions; no criteria changes.
