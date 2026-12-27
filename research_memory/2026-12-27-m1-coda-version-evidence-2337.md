@@ -1,0 +1,11 @@
+# Iteration — Coda publication-version evidence overlap
+
+Date: 2026-12-27 23:37 JST (start). Milestone ID: 1 (open). Starting revision: `d3e481952647a36ffc27f9bd5bf995b66314f4f8`. Additional spending JPY 0.
+
+Verified public repository read/write permissions and main head, read AGENTS, canonical loop, six SSOTs, roles, access and promotion policy, H1–H3, index, prior P013/P014/SEER evidence, M1 closure, fixed-version handoff, last Petals memory, implementation status, foundation execution and historical sandbox failure. Listed proposed hypotheses, evidence, gaps, memory and public run directories. No holdout access.
+
+Added [publication-version evidence overlap](../literature/evidence/2026-12-27-p013-version-level-evidence-overlap.md): original conference and journal page images demonstrate matching timing/dispersion/log/back-fetch table values and apparatus despite a different duration-of-offline-use narrative. The earlier work-level deduplication remains appropriate; raw sample identity is unknown, so do not pool or count editions as independent evidence. Specific evidence-quality check, not a new literature entry or a PDC result. DOI resolver and Crossref direct access failed; publisher verification unchanged. No exhaustive version or semantic duplicate audit. Starting index has 308 entries, 242 populated DOI fields; no new indexed paper. Uniform verified-relevant count unknown.
+
+Local /mnt/data empty; git ls-remote returned 128, DNS resolution failure; bwrap and nvidia-smi absent from PATH. No local checkout, check_repository.py not run; run_checks.py not applicable (documentation only). Historical candidate preflight remains failed; no new actual sandbox probe or candidate execution. No new scientific experiment, independent reproduction, formal proof or promotion. H1–H3 remain proposed. No paid API, cloud startup, protected-path change or major publication. Output revision is the commit containing this record.
+
+Next: targeted verification of an unresolved evidence-quality question in a different prior-art family, rather than repeated Coda or Petals review without new evidence. Human decisions still pending: M1 closure, H3 fixed-version protocol/comparator/license and execution boundary; separate evaluator credentials and private holdout remain unprovisioned.
