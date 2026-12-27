@@ -5989,6 +5989,25 @@
       ],
       "screened_on": "2026-12-28",
       "independently_reproduced": false
+    },
+    {
+      "id": "P310",
+      "title": "Exploiting Commutativity For Practical Fast Replication",
+      "year": 2019,
+      "authors_as_recorded": "Seo Jin Park, John Ousterhout",
+      "doi": null,
+      "doi_verification": "not_located_in_official_proceedings_metadata_preprint_doi_separate",
+      "note_path": "literature/papers/p310-park-curp-2019.md",
+      "evidence_path": "literature/evidence/2026-12-28-p310-curp-witness-replay-retention.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/nsdi19/presentation/park",
+        "https://www.usenix.org/system/files/nsdi19-park.pdf",
+        "https://arxiv.org/abs/1710.09921"
+      ],
+      "screened_on": "2026-12-28",
+      "independently_reproduced": false
     }
   ]
 }
