@@ -5871,6 +5871,26 @@
       ],
       "screened_on": "2026-12-27",
       "independently_reproduced": false
+    },
+    {
+      "id": "P304",
+      "title": "ShuffleDog: Characterizing and Adapting User-Perceived Latency of Android Apps",
+      "year": 2017,
+      "authors_as_recorded": "Gang Huang, Mengwei Xu, Felix Xiaozhu Lin, Yunxin Liu, Yun Ma, Saumay Pushp, Xuanzhe Liu",
+      "doi": "10.1109/TMC.2017.2651823",
+      "doi_verification": "journal_format_pdf_and_dblp_metadata_confirmed",
+      "note_path": "literature/papers/p304-huang-shuffledog-2017.md",
+      "evidence_path": "literature/evidence/2026-12-27-p304-shuffledog-shared-resource-contention.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1109/TMC.2017.2651823",
+        "https://saumaypushp.github.io/files/ShuffleDog.pdf",
+        "https://dblp.org/rec/journals/tmc/HuangXLLMPL17.html",
+        "https://hcst.pku.edu.cn/xsyj/lw/a2017.htm"
+      ],
+      "screened_on": "2026-12-27",
+      "independently_reproduced": false
     }
   ]
 }
