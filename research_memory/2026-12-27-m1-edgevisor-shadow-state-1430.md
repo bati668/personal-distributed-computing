@@ -1,0 +1,11 @@
+# Iteration — EdgeVisor shadow-state boundary
+
+Date: 2026-12-27 14:30 JST (start). Milestone ID: 1 (open). Starting revision: `78ac627e50aa890a796ef19bc49acb9ee560f594`. Additional spending: JPY 0.
+
+Read pinned AGENTS, canonical loop, constitution, vision, questions, strategy, acceptance criteria, milestones, access/roles/promotion policies, H1–H3, implementation status, foundation execution record, M1 closure evidence, prior iteration, and paper index. Retrieved proposed/memory/evidence/run directory listings; four historical run directories. Index: 306 rows, 241 distinct populated primary DOIs, 242 published-section and 64 manuscript-plus-publication-metadata depth labels. Uniform verified-relevant count unknown. No index change: EdgeVisor is a supplementary unrefereed lead, not a verified publication. New evidence: [shadow-state boundary](../literature/evidence/2026-12-27-m1-edgevisor-shadow-state-boundary.md). Relevant manuscript text and publication identity inspected, PDF images and repository/code/license not confirmed. Targeted identity and filename deduplication only.
+
+Analytical takeaway: prepositioned volatile state may reduce migration cost but does not alone establish durable work custody across host departure. Separate constant-time pointer update from total recovery. Conditional cost model is illustrative, not an executed scientific experiment. H1–H3 remain unvalidated; no new experiment, formal proof, independent reproduction, candidate execution or promotion.
+
+Local /mnt/data empty of checkout; git ls-remote failed DNS (exit 128); bwrap not found in PATH; check_repository.py not run because checkout unavailable; run_checks.py not applicable (no code change). No actual fresh candidate sandbox preflight, no unsafe execution. Workflow directory lookup returned 404; no workflow invoked. Independent credentials/private holdout not provisioned. No holdout access, protected-root changes, paid API, compute provisioning, license adoption or major publication. Output revision is the commit containing this record if main update succeeds.
+
+Next: targeted peer-reviewed comparison of state recovery under actual node loss versus mere slowdown, with an explicit custody boundary. Human decisions remain M1 closure/remediation, H3 protocol/comparator/license, independent evaluation environment.
