@@ -5931,6 +5931,25 @@
       "doi_aliases": [
         "10.48550/arXiv.2602.07958"
       ]
+    },
+    {
+      "id": "P307",
+      "title": "Distributed Inference and Fine-tuning of Large Language Models Over The Internet",
+      "year": 2023,
+      "authors_as_recorded": "Alexander Borzunov, Max Ryabinin, Artem Chumachenko, Dmitry Baranchuk, Tim Dettmers, Younes Belkada, Pavel Samygin, Colin Raffel",
+      "doi": "10.52202/075280-0540",
+      "doi_verification": "publisher_or_proceedings_metadata",
+      "note_path": "literature/papers/p307-borzunov-petals-2023.md",
+      "evidence_path": "literature/evidence/2026-12-27-p307-petals-client-state-recovery.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/28bf1419b9a1f908c15f6195f58cb865-Abstract.html",
+        "https://proceedings.neurips.cc/paper_files/paper/2023/file/28bf1419b9a1f908c15f6195f58cb865-Paper-Conference.pdf",
+        "https://arxiv.org/abs/2312.08361"
+      ],
+      "screened_on": "2026-12-27",
+      "independently_reproduced": false
     }
   ]
 }
