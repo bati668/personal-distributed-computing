@@ -5891,6 +5891,24 @@
       ],
       "screened_on": "2026-12-27",
       "independently_reproduced": false
+    },
+    {
+      "id": "P305",
+      "title": "Inference in the Shadows: Taming Memory Bandwidth Contention in Mobile LLM Inference with Sereno",
+      "year": 2026,
+      "authors_as_recorded": "Tong Xin, Xinrui Shi, Mingkai Dong, Zeyu Mi",
+      "doi": null,
+      "doi_verification": "not_located_in_reviewed_publication_metadata",
+      "note_path": "literature/papers/p305-xin-sereno-2026.md",
+      "evidence_path": "literature/evidence/2026-12-27-p305-sereno-memory-bandwidth-interference.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/osdi26/presentation/xin",
+        "https://www.usenix.org/system/files/osdi26-xin.pdf"
+      ],
+      "screened_on": "2026-12-27",
+      "independently_reproduced": false
     }
   ]
 }
