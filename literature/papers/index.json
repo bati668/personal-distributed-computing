@@ -5909,6 +5909,28 @@
       ],
       "screened_on": "2026-12-27",
       "independently_reproduced": false
+    },
+    {
+      "id": "P306",
+      "title": "Accuracy-Delay Trade-Off in LLM Offloading via Token-Level Uncertainty",
+      "year": 2025,
+      "authors_as_recorded": "Yumin Kim, Hyeonsu Lyu, Minjae Lee, Hyun Jong Yang",
+      "doi": "10.1109/GCWkshps68340.2025.11591100",
+      "doi_verification": "publisher_or_proceedings_metadata",
+      "note_path": "literature/papers/p306-kim-uncertainty-offloading-2025.md",
+      "evidence_path": "literature/evidence/2026-12-27-p306-uncertainty-offloading-overheads.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://ieeexplore.ieee.org/abstract/document/11591100",
+        "https://arxiv.org/html/2602.07958v1",
+        "https://arxiv.org/abs/2602.07958"
+      ],
+      "screened_on": "2026-12-27",
+      "independently_reproduced": false,
+      "doi_aliases": [
+        "10.48550/arXiv.2602.07958"
+      ]
     }
   ]
 }

@@ -1,0 +1,21 @@
+# P306 — uncertainty-based offloading and decision-path overhead
+
+Date: 2026-12-27 JST. Milestone ID: 1. Starting revision: `6f5fe32104082811b8f61d39ce5a92022b718a9e`. Evidence class: literature review and conditional arithmetic, not a PDC experiment.
+
+## Search and inclusion
+Queries: "mobile edge LLM inference offloading"; "LLM mobile edge device inference offloading dynamic routing user quality latency peer reviewed 2025 2026 Bao Xue"; "mobile edge cloud collaborative LLM inference offloading network fluctuation ACM MobiCom MobiSys 2025 2026 dynamic". Selected the IEEE workshop work with accessible manuscript and relevant explicit latency model. P024 CE-CoLLM was already registered and reviewed at v2 depth (2026-12-13); do not count it again. EdgeVisor is a preprint lead, not counted here. No exact normalized DOI/title/arXiv identity match for P306 in the pinned 305-row index. Not an exhaustive search or semantic duplicate audit.
+
+## 1. P306 — primary-source inspection
+Publisher: https://ieeexplore.ieee.org/abstract/document/11591100; author text: https://arxiv.org/html/2602.07958v1 (2026-02-08). Publication DOI and conference date verified from IEEE metadata; final proceedings full text not inspected. Sections II-C/D and III–IV, equations 8–9 and 18, Algorithm 1, Table II, and the prose accompanying Figure 3 reviewed.
+
+Routing uses the difference between the two leading probabilities of the local model's first generated token as a confidence proxy. High-uncertainty queries are assigned to edge servers; lower-uncertainty ones may be assigned there if the weighted delay gap is favorable. The manuscript uses bAbI short-answer QA, 500 Monte Carlo repetitions, four modeled edge servers and a 500 m square area. Inference timing is scaled by assumed compute and model sizes, not measured over an actual mobile network. Host: Ryzen 9 9950X and RTX 6000 Ada. The manuscript describes 1B and 8B LLaMA models; exact artifact identity not verified.
+
+At 120 users and threshold 0.6 the prose reports approximate mean delay 31.2 ms (GOA), 44.2 ms (all edge), 25.4 ms (delay-only). GOA processing time is reported as 414 ms at that user count. These are different quantities; the latter is algorithm runtime, not a per-user inference delay. No raw data or code reproduced. Accuracy trends are reported for the particular QA benchmark; first-token confidence is not a guarantee of artifact correctness, calibration or external acceptance.
+
+## PDC interpretation (provisional)
+The modeled delay in Eq. 8 comprises either local inference or uplink plus edge computation. It does not explicitly include a separate local confidence-computation stage for offloaded queries or controller decision time. Whether the authors' simulation elsewhere charges these costs is not established. For a *serial* blocking placement decision, the full delay must also account for non-overlapped decision computation, and potentially a local confidence probe, return path, UI contention, and review. The modeled gap relative to all-edge is 44.2 - 31.2 = 13.0 ms. If all 414 ms of controller runtime were on each query's critical path and not shared with the comparator, that gap would be insufficient; this is a conditional accounting example, not an observed slowdown. If decisions are prepared in advance or amortized, the effect depends on actual arrival and execution timing; do not divide a batch runtime by user count and label the result response latency.
+
+For H3, a policy that requires offloading uncertain queries also needs an explicit unavailable-edge outcome (pending, degraded local answer, or task failure) and durable retention semantics. For H1, compare equal-quality completed artifacts and human blocked time. In light of P305, local inference may also interfere with UI responsiveness. These are candidate measurement concerns, not new acceptance criteria or a novelty claim. No PDC algorithm selected; no licensing/adoption decision.
+
+## Limitations and next step
+The paper studies a specific simulated routing objective, not actual smartphone/AR concurrent UI, outage recovery, energy or recoverable knowledge work. Check decision-time overlap and real disconnect/reconnect traces in further prior art; investigate EdgeVisor as a provisional lead only. H1–H3 remain unvalidated. No formal proof or project experiment.
