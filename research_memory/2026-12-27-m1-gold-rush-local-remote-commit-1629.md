@@ -1,0 +1,13 @@
+# Iteration — Gold Rush local versus remote commit
+
+Date: 2026-12-27 16:29 JST (start). Milestone ID: 1 (open). Starting revision: `efb0f4149ee40ca0f85826675b1a136185704489`. Additional spending: JPY 0.
+
+Verified GitHub access and pinned main, AGENTS, canonical loop, constitution, vision, questions, strategy, acceptance criteria, milestone register, role/access/promotion policies, H1–H3, index, previous Petals and EdgeVisor iterations, closure evidence, offline foundations, prior pending-effect crosswalk, fixed-version H3 handoff, implementation status, foundation run record and actual historical sandbox probe. Scoped directory listings for proposed hypotheses, memory, evidence and experiments/runs; four historical run directories. No holdout contents read.
+
+Added [P308](../literature/papers/p308-butrico-gold-rush-1997.md) and [source evidence](../literature/evidence/2026-12-27-p308-gold-rush-local-remote-commit.md). Proceedings PDF text and selected page images checked; DOI not located; quantitative experiments not identified. Index append checked in memory with all 307 existing objects unchanged: 308 screened works, 242 distinct populated primary DOIs, 244 published-section labels and 64 manuscript-plus-metadata labels. Uniform verified relevant count remains unknown. Targeted identity/filename deduplication, not semantic audit of every historical record.
+
+New source-specific counterexample: a locally durable update may be rejected after a conflict-checked input version changes during disconnection. This is distinct from the previously documented lost-response ambiguity. No prototype execution or PDC experiment, independent reproduction, proof or promotion. No change to fixed-version document-edit fixture, criteria, baseline or research direction. H1–H3 remain unvalidated.
+
+Local /mnt/data has no checkout; git ls-remote failed DNS (exit 128), bwrap absent from PATH. check_repository.py not run; run_checks.py not applicable (no code changed); no fresh isolation preflight, no candidate execution. Historical sandbox failure, independent evaluator credentials and private holdout constraints unchanged. No paid APIs, cloud startup, protected root modification, licensing decision or major result publication. Output revision is the commit containing this record if the main ref update succeeds.
+
+Next: targeted evidence-quality review of an existing external-effect comparator, specifically recovery when a local optimistic commit depends on a stale input versus a lost remote reply; avoid extending the fixed-version H3 fixture. Human decisions remain M1 closure/remediation, H3 protocol/comparator/license and supported execution/evaluation boundary.

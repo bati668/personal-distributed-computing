@@ -5950,6 +5950,26 @@
       ],
       "screened_on": "2026-12-27",
       "independently_reproduced": false
+    },
+    {
+      "id": "P308",
+      "title": "Gold Rush: Mobile Transaction Middleware with Java-Object Replication",
+      "year": 1997,
+      "authors_as_recorded": "Maria A. Butrico, Henry Chang, Anthony Cocchi, Norman H. Cohen, Dennis G. Shea, Stephen E. Smith",
+      "doi": null,
+      "doi_verification": "not_located",
+      "note_path": "literature/papers/p308-butrico-gold-rush-1997.md",
+      "evidence_path": "literature/evidence/2026-12-27-p308-gold-rush-local-remote-commit.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/coots-97/gold-rush-mobile-transaction-middleware-java-object-replication",
+        "https://www.usenix.org/legacy/publications/library/proceedings/coots97/full_papers/butrico/butrico.pdf",
+        "https://www.usenix.org/legacy/publications/library/proceedings/coots97/full_papers/butrico/butrico_html/index.html",
+        "https://research.ibm.com/publications/gold-rush-mobile-transaction-middleware-with-java-object-replication"
+      ],
+      "screened_on": "2026-12-27",
+      "independently_reproduced": false
     }
   ]
 }
