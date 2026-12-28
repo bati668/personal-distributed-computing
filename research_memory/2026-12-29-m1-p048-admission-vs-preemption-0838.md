@@ -1,0 +1,11 @@
+# Iteration — P048 admission versus preemption
+
+Date: 2026-12-29 JST (08:38 iteration). Milestone ID: 1 (open). Starting revision: `66926126e979512b1eb72d25783279bd1a2d8e9e`. Additional spending: JPY 0.
+
+Repository metadata confirmed public, main, read/push permissions. Read AGENTS, research loop, governing six SSOTs, role/access/promotion policies, H1–H3, implementation status, prior P006 memory, closure and fixed-version handoff, P048 index/note/prior evidence, foundation and historical sandbox probe. Index blob `76e333df01d14deb0411b8bffa7c0f44a76f6cc8` contains 314 entries, 247 populated DOI strings; no new work registered. Prior review and exact proposed output paths checked; not a full semantic duplicate audit.
+
+[New P048 evidence](../literature/evidence/2026-12-29-p048-skypilot-admission-vs-preemption.md), evidence commit `db1c56e39250188638fb4616abc37e8a81002af9`, records the known-item source search, four visually inspected proceedings pages, Section 5.2's paired batch completion data and the distinction between admission denial and preemption. In the reported favorable regional case 40/40 versus 28/40 jobs completed by approximately 16 h; the study does not isolate initial admission failure time or terminal non-admission. No extrapolation to interactive PDC, no new baseline, no code, no experiment or independent reproduction, no new proof or promotion. H1–H3 remain proposed/unvalidated.
+
+Local /mnt/data contained no checkout; git ls-remote failed DNS (exit 128), bwrap absent from PATH. Local repository checker not executed; run_checks.py not applicable (documentation-only). No new candidate sandbox preflight or candidate execution. Historical public infrastructure execution and prior failed sandbox probe are not new results; independent evaluator and private holdout unprovisioned per pinned implementation status. No holdout access, protected path edit, paid API, cloud launch or major publication. Both commits request [skip ci]. Output revision is the commit containing this record.
+
+Next: review an existing source explicitly reporting the denominator of rejected/unstarted submissions and deadline outcomes, rather than only conditional latency. Human decisions remain Milestone 1 closure and the proposed H3 public protocol/comparator/license and execution boundary; independent evaluation infrastructure remains separate.
