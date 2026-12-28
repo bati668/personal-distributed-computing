@@ -6027,6 +6027,26 @@
       ],
       "screened_on": "2026-12-28",
       "independently_reproduced": false
+    },
+    {
+      "id": "P312",
+      "title": "Live Migration of Video Analytics Applications in Edge Computing",
+      "year": 2024,
+      "authors_as_recorded": "Chenghao Rong, Jessie Hui Wang, Jilong Wang, Yipeng Zhou, Jun Zhang",
+      "doi": "10.1109/TMC.2023.3246539",
+      "doi_verification": "institutional_published_metadata_and_publication_pdf_confirmed",
+      "note_path": "literature/papers/p312-rong-video-analytics-migration-2024.md",
+      "evidence_path": "literature/evidence/2026-12-28-p312-video-state-migration-cost-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1109/TMC.2023.3246539",
+        "https://researchers.mq.edu.au/en/publications/live-migration-of-video-analytics-applications-in-edge-computing/",
+        "https://research-management.mq.edu.au/ws/portalfiles/portal/322391130/227004102.pdf",
+        "https://researchportal.hkust.edu.hk/en/publications/live-migration-of-video-analytics-applications-in-edge-computing/"
+      ],
+      "screened_on": "2026-12-28",
+      "independently_reproduced": false
     }
   ]
 }
