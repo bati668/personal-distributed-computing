@@ -1,0 +1,11 @@
+# Iteration — P290 preparation resource accounting
+
+Date: 2026-12-29 06:36 JST. Milestone ID: 1 (open). Starting revision: `4d0de599e57f70b29819a340ccc2723a8b31f56f`. Additional spending JPY 0.
+
+Verified public repository metadata, main HEAD, read and push permissions. Read AGENTS, research loop, six governing SSOTs, role/access/promotion policies, H1–H3, implementation status, foundation execution, historical sandbox probe, recent memory listing and latest record, evidence and gap filenames, runs listing, closure packet and fixed-version handoff. Index blob 76e333df01d14deb0411b8bffa7c0f44a76f6cc8: 314 unique trimmed lowercased titles, 247 populated unique normalized DOI strings, 249 full-text relevant-section and 65 manuscript/metadata depth labels. Uniform verified-relevant count unknown.
+
+Selected [P290 preparation resource accounting](../literature/evidence/2026-12-29-p290-seer-preparation-resource-accounting.md) to answer the previous iteration's specific preparation-cost question. Inspected three primary PDF pages; distinguishes reported tracing, CPU clustering and virtual-memory costs from transfer readiness and human time. No measured human preparation-time comparison extracted. Existing indexed work, no new paper or index edit; no experiment, code edit, proof execution, comparator adoption, independent reproduction or promotion. H1–H3 remain unvalidated; M0–M2 unchanged.
+
+Local /mnt/data has no checkout; git ls-remote failed DNS (exit 128); bwrap not found in PATH. check_repository.py not executed; run_checks.py not applicable (documentation only). No new sandbox preflight or candidate execution; independent evaluator and private holdout remain unprovisioned per pinned implementation status. Workflow directory lookup at starting revision returned 404; no workflow dispatched; commit requests [skip ci]. No protected path edit, holdout read, paid API or cloud provisioning. Output revision is the commit containing this record if the ref update succeeds.
+
+Next: while M1 remains open, targeted existing-paper follow-up on observed preparation/transfer critical path versus background compute, avoiding repeated generic offline reviews. Human decisions remain M1 closure, public H3 protocol/comparator/license and supported execution boundary; independent evaluation remains separate. No milestone transition.
