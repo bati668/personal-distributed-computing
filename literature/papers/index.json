@@ -6047,6 +6047,26 @@
       ],
       "screened_on": "2026-12-28",
       "independently_reproduced": false
+    },
+    {
+      "id": "P313",
+      "title": "Swift: Expedited Failure Recovery for Large-Scale DNN Training",
+      "year": 2024,
+      "authors_as_recorded": "Yuchen Zhong, Guangming Sheng, Juncheng Liu, Jinhui Yuan, Chuan Wu",
+      "doi": "10.1109/TPDS.2024.3429625",
+      "doi_verification": "publisher_and_institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p313-zhong-swift-2024.md",
+      "evidence_path": "literature/evidence/2026-12-28-p313-swift-log-capacity-cascading-failure.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.1109/TPDS.2024.3429625",
+        "https://www.computer.org/csdl/journal/td/2024/09/10601499/1YGs8fX32Cc",
+        "https://hub.hku.hk/handle/10722/359567",
+        "https://i2.cs.hku.hk/~cwu/papers/yczhong-tpds24.pdf"
+      ],
+      "screened_on": "2026-12-28",
+      "independently_reproduced": false
     }
   ]
 }
