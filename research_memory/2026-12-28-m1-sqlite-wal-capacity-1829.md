@@ -1,0 +1,11 @@
+# Iteration — SQLite WAL capacity and checkpoint starvation
+
+Date: 2026-12-28 18:29 JST (start). Milestone ID: 1 (open). Starting revision: `693fa2f9f6a16ee2eb2c03bb9c407b2a82cf54fc`. Additional spending JPY 0.
+
+Confirmed public repo access and pinned main; read AGENTS, research loop, constitution, vision, questions, strategy, criteria, milestones, access/promotion policies, roles, H1–H3, index, evidence/memory/proposed/experiments listings, previous SWIFT iteration/gap, related SQLite and outbox evidence, closure consolidation, implementation status, foundation record and historical sandbox probe. No holdout access. Chose primary technical documentation on native local-store capacity and checkpoint starvation as a targeted follow-up, not another paper for count growth. See [evidence](../literature/evidence/2026-12-28-rq2-rq3-sqlite-wal-capacity-starvation.md). Conditional format arithmetic and source-derived reasoning only; no code or device experiment, independent reproduction, proof, or promotion. No protocol/criterion/baseline changes.
+
+Pinned index: 313 distinct IDs, 246 populated distinct normalized DOIs, 248 relevant-section full-text labels, 65 manuscript-plus-metadata labels. Uniform verified relevant count unknown. New paper registrations 0; index unchanged. No full semantic deduplication. No immutable upstream SQLite build verified.
+
+Local /mnt/data checkout absent and git ls-remote failed DNS (exit 128); bwrap not on PATH. check_repository.py not run; run_checks.py not applicable (documentation-only). No candidate execution or fresh sandbox preflight; historical failed isolation and unprovisioned independent evaluator/private holdout status unchanged in read records. No paid API, cloud provisioning or purchases. Root listing showed no .github directory; commit message uses [skip ci]. Output revision is the commit containing this record if ref update succeeds; no protected path changes.
+
+Next bounded task: investigate how a durable workflow distinguishes an ambiguous persistence failure from a rejected write (or review an already-indexed source that addresses this), avoiding repeated SQLite snapshot and receipt surveys. Human decisions remain M1 closure, H3 protocol/comparators/licenses and supported independent environment. No milestone transition.
