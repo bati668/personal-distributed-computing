@@ -1,0 +1,11 @@
+# Iteration — P013 recovery granularity and manual repair cost
+
+Date: 2026-12-29 05:37 JST. Milestone ID: 1 (open). Starting revision: c39bd1838396a0fa7df8808fc8d5168ccb6cec1c. Additional spending JPY 0.
+
+GitHub repository metadata, main HEAD and push permission verified. Read AGENTS, canonical loop, six SSOT records, access/role/promotion policy, H1–H3, implementation status, foundation execution and historical sandbox probe, recent memory records, evidence/gap filenames, experiment runs listing, closure and fixed-version handoff. Pinned index blob 76e333df01d14deb0411b8bffa7c0f44a76f6cc8: 314 distinct trimmed lowercased titles, 247 distinct populated normalized DOI strings, 249 relevant-full-text and 65 manuscript/metadata depth labels. Uniform verified-relevant count unknown.
+
+Selected a bounded existing-paper recovery-cost review following the previous iteration. [Evidence](../literature/evidence/2026-12-29-p013-reintegration-granularity-and-repair-cost.md) distinguishes volume-level update suspension and abort, user-assisted replay and proposed dependency-level granularity from measured automatic reconciliation; three primary PDF pages visually checked. Existing timing data reused only as context, not additional trials. No new indexed paper, index change, experiment, code change, independent reproduction, proof execution, comparator adoption or promotion. H1–H3 remain unvalidated; fixed M0–M2 unchanged.
+
+Local /mnt/data has no checkout, git ls-remote failed DNS (exit 128), bwrap absent from PATH. check_repository.py not executed; run_checks.py not applicable (documentation only). No new isolation probe or candidate execution. Separate evaluator and private holdout remain unprovisioned per implementation status. Pinned workflow directory lookup returned 404; no workflow dispatched; commit requests [skip ci]. No protected-path edit, holdout read, paid API or cloud launch. Output revision is the commit containing this record if ref update succeeds.
+
+Next: while M1 remains open, prioritize distinct indexed evidence on measured human repair or preparation costs rather than another generic sync-latency review. Human decisions: M1 closure, H3 protocol/comparator/license and supported execution boundary; independent evaluator and holdout are separate prerequisites. No milestone transition.
