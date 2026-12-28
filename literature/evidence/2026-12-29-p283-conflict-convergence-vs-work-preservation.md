@@ -1,0 +1,21 @@
+# P283 — Conflict convergence versus preservation of application work
+
+Date: 2026-12-29 JST. Milestone ID: 1 (open). Starting revision: `e43bc1cf2ef63d05ec1a4823cadabca9b1a6b6d0`. Additional spending JPY 0. Bounded primary-source methodological review, not an experiment.
+
+## Search and identity
+
+Queries: "mobile disconnected operation application workloads"; "Simba Go reliable consistent efficient data sync mobile apps FAST 2015 photo app performance offline". Selected existing P283 (Go, Agrawal, Aranya, Ungureanu, FAST 2015, pp. 359–372), rather than adding a paper. DOI remains unconfirmed (see [prior review](2026-12-25-p283-simba-torn-row-offline-recovery.md)). [Official proceedings](https://www.usenix.org/conference/fast15/technical-sessions/presentation/go); the proceedings-linked PDF failed direct retrieval this time. [Author-hosted manuscript](https://pages.cs.wisc.edu/~nitina/Publications/simbaclient-fast15.pdf) retrieved, section 7.2.1–7.2.3; visually inspected zero-based pages 10 and 11 (printed 11–12), including Figures 5–7. Publisher-byte identity not established. P283 already in the pinned 314-row index; no new identity, no index update. Existing evidence and memory filenames and prior P283 review checked for this topic; no exhaustive semantic deduplication.
+
+## Measured endpoint
+
+Section 7.2.1 and Figure 6 study conflicts on a row comprising tabular data and an object. Client count varies from 1 to 5; conflict cases start at 2. Means and standard deviations over five trials are reported. The server-wins policy selects the server version each time, avoiding re-upload of local changes; the local-wins policy selects and re-uploads the local version each time. The no-conflict arm measures ordinary sync. At five clients, visually read approximate means are 27 s (server-wins), 69 s (no conflict), and 91 s (local-wins). These are graphical approximations, not exact extracted raw data or a new significance test. The server-wins condition is an intentionally favorable convergence case, not an equivalent task-output guarantee. Local-wins likewise need not preserve every writer's intended operation. The authors frame the two policies as extremes for convergence time. Figure 7 separately times local I/O on a row with a 1 MB object, five trials; faster logical deletion in Simba relies on deferring physical removal until synchronization completes. Neither endpoint measures successful isolated continuation after permanent source loss.
+
+## Interpretation for existing RQ3
+
+Convergence is agreement on a state; it need not be agreement on the state required by a specified task. In an illustrative conflict, a server retains text A and the only surviving offline intended edit changes it to AB. If resolution selects A, replicas may agree quickly but AB is not the resulting document. If B is no longer recoverable from any permitted source, the required edit cannot be reconstructed merely from that agreement. This is a conditional example, not an observed Simba failure or claim that all server-wins policies destroy history. Figure 6 does not report the proportion of independently intended edits that remain recoverable; no such rate can be inferred from its timing data.
+
+For the existing [fixed-version H3 fixture](2026-12-10-rq3-minimal-fixed-version-handoff.md), compare exact required text and continued editing at the effective cut, not convergence speed or local API acknowledgment alone. Multi-writer conflict, physical deletion and reconciliation timing are not new mandatory fixture cases. The first fixture remains single-writer ASCII with M0–M2 and R0/L0. Do not introduce a novel candidate or change the baseline, workload or acceptance criteria from this observation. Existing local-first systems may satisfy the fixture. No new hypothesis promotion or evidence of novelty. No raw data, independent rerun, formal proof, artifact license audit or application execution.
+
+## Limits
+
+Five reported trials per setting do not establish a population-level rate of recoverable work. The comparison is historical; client hardware, protocol policies and service conditions are not a modern PDC deployment. No permanent borrowed-host loss, isolated phone execution or matched semantic preservation outcome measured by Figure 6. The prior P283 review remains intact.
