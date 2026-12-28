@@ -6008,6 +6008,25 @@
       ],
       "screened_on": "2026-12-28",
       "independently_reproduced": false
+    },
+    {
+      "id": "P311",
+      "title": "Task migration computation offloading with low delay for mobile edge computing in vehicular networks",
+      "year": 2022,
+      "authors_as_recorded": "Bingxue Qiao, Chubo Liu, Jing Liu, Yikun Hu, Kenli Li, Keqin Li",
+      "doi": "10.1002/cpe.6494",
+      "doi_verification": "publisher_metadata_and_publication_format_pdf_confirmed",
+      "note_path": "literature/papers/p311-qiao-tmco-2022.md",
+      "evidence_path": "literature/evidence/2026-12-28-p311-tmco-local-feasibility.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1002/cpe.6494",
+        "https://onlinelibrary.wiley.com/doi/10.1002/cpe.6494",
+        "https://cs.newpaltz.edu/~lik/publications/Bingxue-Qiao-CCPE-2022"
+      ],
+      "screened_on": "2026-12-28",
+      "independently_reproduced": false
     }
   ]
 }
