@@ -6232,6 +6232,27 @@
       ],
       "screened_on": "2026-12-29",
       "independently_reproduced": false
+    },
+    {
+      "id": "P322",
+      "title": "A Five-Year Retrospective of Cellular Reliability Evolution: The Encouraging, Disappointing, and Further Enhancements",
+      "year": 2025,
+      "authors_as_recorded": "Yunhao Liu, Hongyi Wang, Yang Li, Zhenhua Li, Guoquan Zhang, Lei Yang",
+      "doi": "10.1109/TON.2025.3573839",
+      "doi_verification": "published_pdf_header_and_bibliographic_metadata_confirmed",
+      "note_path": "literature/papers/p322-liu-crowdeye-cellular-reliability-2025.md",
+      "evidence_path": "literature/evidence/2026-12-29-crowdeye-recovery-observability.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1109/TON.2025.3573839",
+        "https://www.thucloud.com/zhenhua/papers/TON%2725%20Cellular%20Reliability.pdf#page=4",
+        "https://cellreliabilityevo.github.io/",
+        "https://github.com/CellReliabilityEvo/CellReliabilityEvo.github.io",
+        "https://doi.org/10.1145/3452296.3472908"
+      ],
+      "screened_on": "2026-12-29",
+      "independently_reproduced": false
     }
   ]
 }
