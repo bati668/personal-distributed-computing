@@ -1,0 +1,6 @@
+# P319 — Interaction data from the Copenhagen Networks Study
+
+Sapiezynski, P.; Stopczynski, A.; Lassen, D. D.; Lehmann, S. Scientific Data 6, 315 (2019), peer-reviewed data descriptor. DOI: [10.1038/s41597-019-0325-x](https://doi.org/10.1038/s41597-019-0325-x). Screened 2026-12-29 JST.
+
+Relevant to RQ3/H3 as a potential contact-observation source, not a task-execution study. Four weeks of smartphone Bluetooth observations in a university population, sampled in five-minute bins; participant pair IDs and RSSI available, direction discarded. Explicit negative-scan categories differ from absent measurements. Coarse, preprocessed proximity data cannot establish continuous link duration, authorization, resources or successful result custody. No model prediction or PDC experiment reproduced. Publisher indexed relevant HTML sections inspected; direct HTML/PDF access limitations recorded in [evidence](../evidence/2026-12-29-cns-proximity-observability.md). Dataset [Figshare](https://figshare.com/articles/dataset/The_Copenhagen_Networks_Study_interaction_data/7267433) displays MIT, but reuse/privacy and adoption remain human decisions. No raw data acquired. Count paper once; dataset DOI is not a second work.
+
