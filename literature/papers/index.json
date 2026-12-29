@@ -6189,6 +6189,27 @@
       ],
       "screened_on": "2026-12-29",
       "independently_reproduced": false
+    },
+    {
+      "id": "P320",
+      "title": "Speedtest-like Measurements in 3G/4G Networks: the MONROE Experience",
+      "year": 2017,
+      "authors_as_recorded": "Ali Safari Khatouni et al.",
+      "doi": "10.23919/ITC.2017.8064353",
+      "doi_verification": "institutional_published_metadata_confirmed",
+      "note_path": "literature/papers/p320-khatouni-monroe-speedtest-2017.md",
+      "evidence_path": "literature/evidence/2026-12-29-monroe-scheduled-probes-missingness.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://doi.org/10.23919/ITC.2017.8064353",
+        "https://iris.polito.it/bitstream/11583/2689409/1/ITC_2017.pdf",
+        "https://dspace.networks.imdea.org/bitstream/handle/20.500.12761/409/ITC_2017.pdf?sequence=1",
+        "https://zenodo.org/records/887521",
+        "https://zenodo.org/records/887541"
+      ],
+      "screened_on": "2026-12-29",
+      "independently_reproduced": false
     }
   ]
 }

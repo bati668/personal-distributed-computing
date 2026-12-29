@@ -1,0 +1,11 @@
+# Iteration — MONROE scheduled-probe missingness
+
+Date: 2026-12-29 JST (19:31 run). Milestone ID: 1 (open). Starting revision: `ff4a70a388c83c9a4d66bb9ae2a21063fc1adda4`. Additional spending JPY 0.
+
+Verified repository read/push permission and main head; read AGENTS, research loop, constitution, vision, questions, strategy, acceptance criteria, milestones, access and promotion policies, roles, H1–H3, implementation status, historical foundation and sandbox records, latest CNS iteration/evidence, M1 closure synthesis and canonical index. Starting index: 319 distinct IDs, 252 unique populated normalized DOI strings, 252 relevant-section and 67 manuscript-plus-metadata depth labels. Added [P320](../literature/papers/p320-khatouni-monroe-speedtest-2017.md) and [source review](../literature/evidence/2026-12-29-monroe-scheduled-probes-missingness.md); index retains all 319 prior entries, manuscript-depth label used conservatively. Uniform verified-relevant count unknown. One new work; dataset and manuscript versions not counted separately.
+
+Main observation: the operational network trace samples short scheduled transfers, not continuous network uptime or task completion. Missing scheduled attempts and proxy-terminated TCP measurements can bias interpretation; no estimate of missingness or prediction accuracy was computed. No raw data accessed, adoption, experiment, independent replication, proof, or promotion. H1–H3 remain unvalidated.
+
+Local /mnt/data had no checkout; git ls-remote failed DNS resolution (exit 128); bwrap absent from PATH. check_repository.py not executed; run_checks.py not applicable to documentary changes. Historical sandbox preflight failed; no new preflight, candidate execution, or unsafe fallback. Independent evaluator credentials and private holdout not provisioned. No holdout access, protected-path modification, paid API, cloud launch or major publication. Documentary commit requests [skip ci].
+
+Next: inspect whether a complementary public network measurement dataset exposes explicit attempted probes and failure records or an outage-duration measurement protocol; distinguish conditional throughput from all-attempt success. Human decisions remain M1 closure, bounded H3 comparison/protocol, data license/privacy approval, and independent evaluation setup.
