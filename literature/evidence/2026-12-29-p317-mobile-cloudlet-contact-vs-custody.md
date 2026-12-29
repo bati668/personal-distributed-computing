@@ -1,0 +1,18 @@
+# P317 — Contact availability is not recoverable task custody
+
+Date: 2026-12-29 JST. Milestone 1. Evidence class: prior-work inspection, not PDC execution.
+
+## Search and identity
+Queries: "mobile edge resource availability prediction"; "mobile volunteer computing device availability prediction real traces smartphone cloud participation departure"; "mobile device cloud contact duration prediction trace computation offloading device to device availability"; "mobile cloudlet opportunistic computing contact duration prediction real traces mobile devices task completion"; "Can Mobile Cloudlets Support Mobile Applications Li Wang DOI". Selected P317 for direct contact trace evidence. Related MEC load forecasting papers measure a different event; no claim of a systematic exhaustive search. The 316-entry index checked for DOI, title, author and related terms; evidence/memory filenames screened. No full semantic dedup audit.
+
+## 1. Source inspection
+[NC State hosted paper](https://research.ece.ncsu.edu/netwis2/papers/14LW-Info.pdf), pp. 2–4, 8 (PDF page numbers); visually inspected pages 3–4 including Fig. 4 and Section III. DOI and venue cross-checked using [secondary record](https://www.researchgate.net/publication/269298454_Can_mobile_cloudlets_support_mobile_applications) and [bibliographic listing](https://app.cochat.ai/papers/10.1109/infocom.2014.6848036). DOI resolver unavailable; IEEE publisher page returned an anti-bot challenge.
+
+Section III: Cambridge/haggle2009 Exp2 and Exp3 are 2005 Bluetooth proximity traces. Exp2: 12 usable of 19 devices (about five days); Exp3: 41 usable of 50 devices (March 7–10). Exclusions limit representativeness. Section II distinguishes the cumulative encountered population, first-to-last contact lifetime within deadline, and total contact duration. Section III-D reports a slope of 0.01882 and a same-interval ratio of 0.01877 for Exp3 (44,400–85,200 seconds). The absolute difference is 0.00005 (0.005 percentage points); these are reported descriptive quantities calculated within the same interval, not an out-of-sample forecast error. Day/night contact patterns vary. Section IV models alternating renewal; Section V derives expected computing-capacity bounds under model assumptions, not observed application completion.
+
+## PDC interpretation (provisional)
+A host reachable now need not remain eligible or retain the result. A host reachable again before a deadline need not have retained durable state. First-to-last contact uses hindsight; ideal computation across that interval is not an online scheduling policy. The paper assumes willing participants and homogeneous compute speed for bounds; link contact and host participation, authorization, storage survival, and result retrieval must be separately observed. No new scientific novelty asserted.
+
+A future causal forecast audit could compare a historical contact-duration predictor with a simple past-only empirical baseline at a predeclared horizon, report calibration and Brier score for retrieval eligibility, and preserve unknown/right-censored cases rather than treating them as departures. Split chronologically and avoid using the last contact or same-window means as features. This is a proposal, not an adopted comparator, criterion, or experiment. Retrieval eligibility remains distinct from quality-checked and durable completion in H3. No measured prospective prediction error was located in the selected work. No raw traces, executable artifacts, or licenses audited; no computation or replication performed.
+
+Related record: [P316 monitoring cost](2026-12-29-p316-remo-monitoring-adaptation-cost.md). No protected paths or holdout read; no change to criteria.

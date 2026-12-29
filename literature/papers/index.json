@@ -6127,6 +6127,26 @@
       ],
       "screened_on": "2026-12-29",
       "independently_reproduced": false
+    },
+    {
+      "id": "P317",
+      "title": "Can Mobile Cloudlets Support Mobile Applications?",
+      "year": 2014,
+      "authors_as_recorded": "Yujin Li, Wenye Wang",
+      "doi": "10.1109/INFOCOM.2014.6848036",
+      "doi_verification": "secondary_bibliographic_metadata_confirmed_publisher_resolver_inaccessible",
+      "note_path": "literature/papers/p317-li-wang-mobile-cloudlets-2014.md",
+      "evidence_path": "literature/evidence/2026-12-29-p317-mobile-cloudlet-contact-vs-custody.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://research.ece.ncsu.edu/netwis2/papers/14LW-Info.pdf",
+        "https://doi.org/10.1109/INFOCOM.2014.6848036",
+        "https://www.researchgate.net/publication/269298454_Can_mobile_cloudlets_support_mobile_applications",
+        "https://app.cochat.ai/papers/10.1109/infocom.2014.6848036"
+      ],
+      "screened_on": "2026-12-29",
+      "independently_reproduced": false
     }
   ]
 }
