@@ -1,0 +1,10 @@
+# Iteration — P315 artifact provenance
+Date: 2026-12-29 JST (12:32 iteration). Milestone ID: 1 (open). Starting revision: `913efed0d48caf1f6d86e6f1808d5157ea5dcc9b`. Additional spending JPY 0.
+
+Confirmed GitHub main and access; read AGENTS, canonical loop, governing SSOTs, access/role/promotion policies, H1–H3, implementation status, prior iteration, P315 and historical evidence, foundation and sandbox probe; listed proposed hypotheses, recent memory, relevant evidence, experiments and runs. Index blob 67815c558125ece52b52990e907f6d610971950e: 315 distinct IDs, 248 distinct nonempty normalized DOI strings (248 entries), 250 full_text_relevant_sections and 65 preprint_full_text_relevant_sections_published_metadata labels. Uniform verified relevance count unknown. Relevant path names and index checked, not a full semantic duplicate audit.
+
+[Evidence](../literature/evidence/2026-12-29-p315-lcda-artifact-provenance.md): publisher HTML and bounded public/connector searches did not locate the LCDA author artifact. Found the 2020 related dissertation metadata and contents, with LTOA methods and evaluation sections; no full text accessed, equivalence/data overlap unresolved. Identified ambiguous pseudocode else annotation. No new paper registration or independent sample, no PDC experiment, new proof, independent reproduction or promotion. H1–H3 remain unvalidated.
+
+Local checkout absent in /mnt/data; git ls-remote failed DNS exit 128; bwrap not on PATH. check_repository.py not run; run_checks.py not applicable (documentation only). No fresh sandbox preflight or candidate execution; historical isolation failure and independent evaluator/private holdout gaps remain. No protected-path modification, holdout access, paid API, cloud launch, author contact or major publication. Commit requests [skip ci]; output revision is the commit containing this record.
+
+Next: seek the dissertation full text via lawful free sources for sections 4 and 6, or stop pursuing this artifact if inaccessible; preserve the attribution limitation. Human decisions remain M1 closure, H3 protocol/comparator/license and independent execution boundary.
