@@ -6253,6 +6253,26 @@
       ],
       "screened_on": "2026-12-29",
       "independently_reproduced": false
+    },
+    {
+      "id": "P323",
+      "title": "An Analysis of QUIC Connection Migration in the Wild",
+      "year": 2025,
+      "authors_as_recorded": "Aurélien Buchet, Cristel Pelsser",
+      "doi": "10.1145/3727063.3727066",
+      "doi_verification": "institutional_published_metadata_confirmed",
+      "note_path": "literature/papers/p323-buchet-quic-migration-wild-2025.md",
+      "evidence_path": "literature/evidence/2026-12-29-quic-migration-reachability-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/3727063.3727066",
+        "https://cristel.pelsser.eu/pdf/buchet-2025.pdf",
+        "https://research.dial.uclouvain.be/entities/publication/242cfe11-45dc-44c0-8e8f-cf2002fb5c59",
+        "https://arxiv.org/abs/2410.06066"
+      ],
+      "screened_on": "2026-12-29",
+      "independently_reproduced": false
     }
   ]
 }
