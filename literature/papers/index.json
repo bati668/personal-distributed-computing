@@ -6168,6 +6168,27 @@
       ],
       "screened_on": "2026-12-29",
       "independently_reproduced": false
+    },
+    {
+      "id": "P319",
+      "title": "Interaction data from the Copenhagen Networks Study",
+      "year": 2019,
+      "authors_as_recorded": "Piotr Sapiezynski et al.",
+      "doi": "10.1038/s41597-019-0325-x",
+      "doi_verification": "publisher_metadata_confirmed",
+      "note_path": "literature/papers/p319-sapiezynski-copenhagen-networks-2019.md",
+      "evidence_path": "literature/evidence/2026-12-29-cns-proximity-observability.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.nature.com/articles/s41597-019-0325-x",
+        "https://doi.org/10.1038/s41597-019-0325-x",
+        "https://orbit.dtu.dk/en/publications/interaction-data-from-the-copenhagen-networks-study/",
+        "https://figshare.com/articles/dataset/The_Copenhagen_Networks_Study_interaction_data/7267433",
+        "https://datasetcatalog.nlm.nih.gov/dataset?q=0001236046"
+      ],
+      "screened_on": "2026-12-29",
+      "independently_reproduced": false
     }
   ]
 }
