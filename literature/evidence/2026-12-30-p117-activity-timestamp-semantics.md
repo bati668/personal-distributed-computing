@@ -1,0 +1,20 @@
+# P117 — Activity timestamps are not task acceptance timestamps
+
+Date: 2026-12-30 JST. Milestone ID: 1 (open). Starting revision: e382cb105e0130ff565c680737a36e7339354698. Additional spending: JPY 0. Targeted source audit, not a new work or experiment.
+
+## Provenance and selection
+
+Dragunov et al., TaskTracer: A Desktop Environment to Support Multi-tasking Knowledge Workers, ACM IUI 2005, pp. 75–82. DOI https://doi.org/10.1145/1040830.1040855. Existing [P117 card](../papers/p117-tasktracer-2005.md) and [original screening](2026-12-06-aura-abc-tasktracer.md). Search queries: "distributed systems durable execution logs"; "TaskTracer Dragunov 2005 event timestamps task resource activity logging evaluation". Read proceedings-format primary text at https://www.interruptions.net/literature/Dragunov-IUI05.pdf (8 pages), inspected page images 77, 78, 80 and 81 (zero-based 2, 3, 5, 6). DOI direct route inaccessible; publisher-byte equivalence unverified. Author institutional copy surfaced at https://web.engr.oregonstate.edu/~tgd/publications/iui2005-tasktracer.pdf. No PDF or personal data copied. Index identity P117; scoped search for TaskTracer/TaskBegin and prior evidence reviewed. This supplements existing review with the specific semantics of event time and resource recency; no new indexed work or depth reclassification.
+
+## Concrete observations
+
+- Sections 3.2–3.3, pp. 77–78: Windows/application event collection uses a TCP publisher/subscriber and stores raw activity messages. The message time refers to event firing, not independent artifact acceptance. Selecting a task generates TaskBegin; selection is not necessarily first execution of a newly assigned task.
+- Page 78: file events record paths; richer document contents were still under development. The recorded activity alone does not establish that an artifact of a particular version remains retrievable after host loss.
+- Section 3.4.4, p. 80: the resource list is driven by incoming events, and an existing task/resource association has its Date Modified field updated. The text does not restrict such an update to validated final outputs. Do not treat that field as authoritative acceptance time, or infer file-content mutation from the displayed field alone.
+- Section 4, p. 81: prototype in research-group use, no real-work study reported; missed task-switch declarations and noisy labeling persisted. No task-level completion timing, sample sizes for a controlled completion comparison, or cross-host clock calibration identified in inspected sections. Source code, raw logs, license and replication not verified.
+
+## PDC inference and limitation
+
+For RQ1/RQ2/RQ3, distinguish user selection, event firing, observer receipt, artifact availability and quality/authority acceptance. In a distributed setting these can differ and cross-device time comparisons need justified clock provenance. A conceptual counterexample: two users open and save a draft, then switch tasks; one draft is accepted externally and remains recoverable, the other is not. Identical captured UI event types and times do not distinguish the two if the acceptance and recoverability events are absent. This is an illustrative observation-model limitation, not a claim that actual TaskTracer logs are identical or that no later TaskTracer version addressed it.
+
+The practical proposed observation check is to bind a task-level completion observation to a versioned artifact and evidence from the relevant acceptance authority, when required by task semantics, rather than substituting the last observed UI activity. A missing receipt remains unknown unless independent evidence establishes a terminal outcome. The proposed distinction is already consistent with the vision and existing H1–H3; it is not a new acceptance criterion, protocol selection, formal proof or novelty claim. See [previous missing-observation bounds](2026-12-30-rq1-observation-loss-time-bounds.md). No PDC experiment, independent reproduction or source dataset reanalysis.
