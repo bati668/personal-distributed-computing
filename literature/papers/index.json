@@ -6147,6 +6147,27 @@
       ],
       "screened_on": "2026-12-29",
       "independently_reproduced": false
+    },
+    {
+      "id": "P318",
+      "title": "Evaluating Link Lifetime Prediction to Support Computational Offloading Decision in VANETs",
+      "year": 2022,
+      "authors_as_recorded": "Paulo Rocha et al.",
+      "doi": "10.3390/s22166038",
+      "doi_verification": "publisher_metadata_confirmed",
+      "note_path": "literature/papers/p318-rocha-link-lifetime-prediction-2022.md",
+      "evidence_path": "literature/evidence/2026-12-29-p318-link-lifetime-forecast-decision-cost.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.mdpi.com/1424-8220/22/16/6038",
+        "https://doi.org/10.3390/s22166038",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9415019/",
+        "https://mdpi-res.com/d_attachment/sensors/sensors-22-06038/article_deploy/sensors-22-06038.pdf",
+        "https://github.com/PauloHGR/datasets_prediction_LLT"
+      ],
+      "screened_on": "2026-12-29",
+      "independently_reproduced": false
     }
   ]
 }

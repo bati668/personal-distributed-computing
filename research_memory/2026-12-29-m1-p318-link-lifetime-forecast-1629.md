@@ -1,0 +1,11 @@
+# Iteration — P318 link lifetime prediction and decision cost
+
+Date: 2026-12-29 JST (16:29 run). Milestone ID: 1 (open). Starting revision: `44ea8e4fd77d0ff67ac51863d0aa5e7089d551c2`. Additional spending JPY 0.
+
+Verified GitHub main, AGENTS, constitution, vision, questions, strategy, criteria, milestones, loop, roles, access and promotion policies, H1–H3, implementation status, foundation run and historical sandbox probe. Listed proposed, memory, evidence and experiment runs; inspected latest P317 and related P188/P189/P167 evidence. Index start: 317 distinct IDs, 250 distinct nonempty DOI strings; 250 full_text_relevant_sections and 67 preprint_full_text_relevant_sections_published_metadata labels. Uniform verified relevant count unknown.
+
+Added [P318](../literature/papers/p318-rocha-link-lifetime-prediction-2022.md) and [evidence](../literature/evidence/2026-12-29-p318-link-lifetime-forecast-decision-cost.md), publisher text and PDF p.12 verified. Expected index 318 distinct IDs, 251 distinct nonempty DOI strings, 251 full-text and 67 manuscript/metadata labels. No exact known duplicate; no complete semantic audit. Simulation-reported regression errors and costs do not measure prospective real-device availability; group/time split, censoring and licensing remain unresolved. Public dataset repository metadata/listing obtained, bytes not acquired or executed. H1–H3 unvalidated; zero new scientific experiments, independent reproductions or machine-checked proofs.
+
+Local /mnt/data lacked a checkout; git ls-remote failed DNS (exit 128); bwrap absent from PATH. check_repository.py not run; run_checks.py not applicable to documentation/index changes. No new sandbox preflight or unsandboxed candidate execution. Separate evaluator, credentials and private holdout not provisioned in existing records. No holdout reads, protected changes, paid API, cloud launch or major publication. Commit requests [skip ci] to avoid triggering compute; output revision is commit containing this record.
+
+Next: inspect a real prospective contact/eligibility forecast or audit the published dataset's split and reuse terms; no comparator adoption pending human approval. Human decisions unchanged: M1 closure, H3 bounded comparator/protocol/license, independent evaluation infrastructure.
