@@ -6087,6 +6087,25 @@
       ],
       "screened_on": "2026-12-28",
       "independently_reproduced": false
+    },
+    {
+      "id": "P315",
+      "title": "Latency-Classification-Based Deadline-Aware Task Offloading Algorithm in Mobile Edge Computing Environments",
+      "year": 2019,
+      "authors_as_recorded": "HeeSeok Choi, Heonchang Yu, EunYoung Lee",
+      "doi": "10.3390/app9214696",
+      "doi_verification": "publisher_html_and_institutional_metadata_confirmed",
+      "note_path": "literature/papers/p315-choi-lcda-deadline-offload-2019.md",
+      "evidence_path": "literature/evidence/2026-12-29-p315-lcda-failure-vs-processing.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.mdpi.com/2076-3417/9/21/4696",
+        "https://doi.org/10.3390/app9214696",
+        "https://pure.korea.ac.kr/en/publications/latency-classification-based-deadline-aware-task-offloading-algor/"
+      ],
+      "screened_on": "2026-12-29",
+      "independently_reproduced": false
     }
   ]
 }
