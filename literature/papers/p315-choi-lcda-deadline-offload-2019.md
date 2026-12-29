@@ -1,0 +1,3 @@
+# P315 — Latency-Classification-Based Deadline-Aware Task Offloading Algorithm in Mobile Edge Computing Environments
+
+HeeSeok Choi, Heonchang Yu, EunYoung Lee. Applied Sciences 9(21), 4696, 4 November 2019. [DOI](https://doi.org/10.3390/app9214696); [publisher HTML](https://www.mdpi.com/2076-3417/9/21/4696). Screened 2026-12-29; provisional inclusion for RQ3 resource-admission and task-completion measurement boundaries. Relevant sections 2 and 4 inspected. [Evidence](../evidence/2026-12-29-p315-lcda-failure-vs-processing.md). Simulator results, not PDC execution, semantic recovery evidence, or independent reproduction.
