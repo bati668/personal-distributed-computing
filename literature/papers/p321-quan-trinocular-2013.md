@@ -1,0 +1,5 @@
+# P321 — Trinocular: Understanding Internet Reliability Through Adaptive Probing
+
+Quan, Heidemann and Pradkin, ACM SIGCOMM 2013, pp. 255–266. DOI: [10.1145/2486001.2486017](https://doi.org/10.1145/2486001.2486017). Screened 2026-12-29 for RQ3/H3. [Author citation](https://ant.isi.edu/~johnh/PAPERS/Quan13c.html); [conference proceedings PDF](https://conferences.sigcomm.org/sigcomm/2013/papers/sigcomm/p255.pdf), sections 2, 4.4–4.6 and 5.1–5.3 inspected, printed pages 259–260 visually checked. [Evidence](../evidence/2026-12-29-trinocular-outage-duration-observability.md).
+
+Adaptive ICMP monitoring identifies network-block outages rather than individual application or device failure. Controlled experiments establish an important resolution limitation: sub-round outages can be missed and observed durations are discretized. The source is relevant to uncertainty in disturbance traces, not to validating local fallback. The dataset documentation describes raw and processed formats and request-based access; reuse permission for this project is unresolved. No data downloaded, live probes initiated, or experiments reproduced.
