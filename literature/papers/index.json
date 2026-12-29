@@ -6106,6 +6106,27 @@
       ],
       "screened_on": "2026-12-29",
       "independently_reproduced": false
+    },
+    {
+      "id": "P316",
+      "title": "Resource-Aware Application State Monitoring",
+      "year": 2012,
+      "authors_as_recorded": "Shicong Meng, Srinivas Raghav Kashyap, Chitra Venkatramani, Ling Liu",
+      "doi": "10.1109/TPDS.2012.82",
+      "doi_verification": "bibliographic_and_secondary_copy_metadata_confirmed_publisher_resolver_inaccessible",
+      "note_path": "literature/papers/p316-meng-remo-resource-aware-monitoring-2012.md",
+      "evidence_path": "literature/evidence/2026-12-29-p316-remo-monitoring-adaptation-cost.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://istc-cc.cmu.edu/publications/papers/2013/remo_tpds.pdf#page=1",
+        "https://www.istc-cc.cmu.edu/publications/papers/2013/remo_tpds_abs.shtml",
+        "https://dblp.org/rec/journals/tpds/MengKVL12",
+        "https://doi.org/10.1109/TPDS.2012.82",
+        "https://www.academia.edu/85872911/Resource_Aware_Application_State_Monitoring"
+      ],
+      "screened_on": "2026-12-29",
+      "independently_reproduced": false
     }
   ]
 }
