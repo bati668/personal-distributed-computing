@@ -1,0 +1,11 @@
+# Iteration — P318 dataset license and split audit
+
+Date: 2026-12-29 JST (17:29 run). Milestone ID: 1 (open). Starting revision: `ab191a71c267349a87769c2e306d8d4abd406ef1`. Additional spending JPY 0.
+
+Verified main, AGENTS, research loop, constitution, vision, questions, strategy, acceptance criteria, milestone register, roles, access/promotion policy, H1–H3, implementation status, foundation execution and historical sandbox probe. Listed proposed, research memory, evidence and experiment runs (four historical run directories); read the latest P318 record, evidence and M1 closure synthesis. Index: 318 distinct IDs, 251 nonempty normalized DOI strings (all distinct), 251 full_text_relevant_sections and 67 preprint_full_text_relevant_sections_published_metadata labels. Uniform verified relevant count unknown. No new paper; index unchanged.
+
+Completed [artifact audit](../literature/evidence/2026-12-29-p318-dataset-license-split-audit.md). Author-linked dataset repository pinned to 2efa753c361502511d321aa56197a5aeec7696c8; untruncated recursive tree, README and four CSV headers inspected. No explicit license grant, training code or split manifest located; no explicit group identifiers or split labels in headers. No conclusion that leakage occurred. Article HTML rechecked; PMC HTML browser challenge. No data rows inspected or copied into project, no external code run. No scientific experiment, independent reproduction, new proof or promotion. H1–H3 remain unvalidated.
+
+Local /mnt/data has no checkout; git ls-remote failed DNS (exit 128); bwrap not on PATH. check_repository.py not executed, run_checks.py not applicable (documentation only). No new sandbox preflight, no unsafe fallback. Existing independent evaluator, credential separation and private holdout not provisioned. No holdout access, protected-path changes, paid API, cloud launch, or major publication. Commit message requests [skip ci]; output revision is commit containing this record.
+
+Next: screen a real prospective contact/eligibility dataset or study with documented group/time separation and reuse terms; do not adopt P318 artifact pending permission and reconstructability. Human decisions remain M1 closure, bounded H3 comparison/protocol/licensing and independent evaluation setup.
