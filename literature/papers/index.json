@@ -6519,6 +6519,27 @@
       ],
       "screened_on": "2026-12-30",
       "independently_reproduced": false
+    },
+    {
+      "id": "P337",
+      "title": "Effects of Small Latency Variations in 2D Target Selection Tasks",
+      "year": 2026,
+      "authors_as_recorded": "Andreas Schmid, Isabell Röhr, Martina Emmert, Niels Henze, Raphael Wimmer",
+      "doi": "10.1145/3772318.3791712",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p337-schmid-small-latency-variations-2026.md",
+      "evidence_path": "literature/evidence/2026-12-31-p337-mean-vs-variable-latency.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://epub.uni-regensburg.de/78952/1/varying-latency-chi26.pdf",
+        "https://epub.uni-regensburg.de/78952/",
+        "https://epub.uni-regensburg.de/80849/",
+        "https://hcirxiv.org/2026.chi.1405/",
+        "https://doi.org/10.1145/3772318.3791712"
+      ],
+      "screened_on": "2026-12-31",
+      "independently_reproduced": false
     }
   ]
 }
