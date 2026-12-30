@@ -1,0 +1,18 @@
+# Evidence — P338: handover and transport recovery
+
+Date: 2026-12-31 JST. Milestone ID: 1. Starting revision: 3b087b1637d51099bd6a22762c971c5c989506fe. Cost: JPY 0.
+
+## Search and screening
+Queries: `mobile network latency burst correlation`; `cellular handover latency measurement 5G real network traces interactive applications burst delay ACM study`; `5G latency handover field measurements packet delay interruption gaming measurement paper`; `M2HO Mitigating Adverse Effects 5G Handovers TCP DOI ACM 2024`. Selected a conference paper because it links field traces to transport-layer behavior and a mitigation comparison. Industry reports and other leads not counted in this iteration. Pinned index had 337 entries; no matching DOI, M2HO name or canonical title. Alternate hosting of the PDF is one work. Not an exhaustive semantic duplicate audit.
+
+Primary source: https://www.cs.ucr.edu/~krish/mobicom24_5g_handover.pdf. Relevant sections 1, 3 and 6; rendered PDF pages 1, 4, 5, 11 and 12 inspected (one-based). DOI 10.1145/3636534.3690680 visible on first page; https://doi.org/10.1145/3636534.3690680 could not be opened. Publisher-hosted version not compared.
+
+## 1. Source-reported measurements
+Field study: 190 GB of TCP and radio-layer traces, two commercial carriers, six sites in three cities; 722 handovers. Pixel 5 and Galaxy S22 receivers, Linux 5.15 CUBIC sender, iPerf3, tcpdump, XCAL; independent UDP saturation measurements. Sections 3.2–3.3 report 27 ms mean handover disruption, 6.7 s mean congestion-window stabilization and 26.3% mean throughput reduction at three seconds after handover. In mmWave cells mean TCP throughput was 468.4 Mbps versus 993.1 Mbps for separately measured UDP saturation capacity. The field data are not simultaneous matched TCP/UDP samples.
+
+Section 6 and Table 2: emulator replays the same 722 recorded handovers. Mean throughput over the ten-second interval centered on handover: CUBIC 215.8 Mbps, M2HO 314.8 Mbps. Time to stable throughput: 18.7 s and 5.9 s respectively. These are emulator results, not a second field cohort. M2HO uses radio events to adjust TCP receiver behavior; access to timely modem information is a deployment constraint.
+
+Quality flag: introduction gives 5.9 ms, while Table 2 and Section 6.2.2 explicitly give 5.9 s. Use the latter with this discrepancy noted. The introduction's percent wording about losses is also inconsistent with Section 6.3.2; avoid using that comparison without qualification. No raw trace acquisition, code/license verification, confidence interval reconstruction or PDC execution performed.
+
+## PDC interpretation (unverified)
+Link restored, transport stabilized, and usable application state restored are different events. Compare equivalent tasks under the same temporally ordered exogenous network conditions; preserve trace ordering and shared session clustering. Replaying already-observed TCP throughput as a fixed link capacity would embed one transport's response and bias a comparison of transport mechanisms. A possible exploratory control is a time-shuffled public capacity/loss trace with matching marginals, versus its intact sequence; specify the limits of that control (cross-variable alignment and time dependence). Do not choose formal baselines or thresholds here. If task-level benefit disappears when transport recovery and review costs are matched, H1's proposed benefit is challenged. For H3, distinguish a transient throughput reduction from an actual inability to deliver authoritative actions. No conclusion on human productivity, AR device energy, general cellular performance, novelty or hypothesis validation follows from the source.

@@ -6540,6 +6540,24 @@
       ],
       "screened_on": "2026-12-31",
       "independently_reproduced": false
+    },
+    {
+      "id": "P338",
+      "title": "M2HO: Mitigating the Adverse Effects of 5G Handovers on TCP",
+      "year": 2024,
+      "authors_as_recorded": "Zhutian Liu, Qing Deng, Zhaowei Tan, Zhiyun Qian, Xinyu Zhang, Ananthram Swami, Srikanth V. Krishnamurthy",
+      "doi": "10.1145/3636534.3690680",
+      "doi_verification": "doi_printed_in_author_hosted_conference_paper",
+      "note_path": "literature/papers/p338-liu-m2ho-2024.md",
+      "evidence_path": "literature/evidence/2026-12-31-p338-handover-transport-recovery.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.cs.ucr.edu/~krish/mobicom24_5g_handover.pdf",
+        "https://doi.org/10.1145/3636534.3690680"
+      ],
+      "screened_on": "2026-12-31",
+      "independently_reproduced": false
     }
   ]
 }
