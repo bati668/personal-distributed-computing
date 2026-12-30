@@ -1,0 +1,9 @@
+# Iteration — P340 deadline-loss semantics
+
+Date: 2026-12-31 JST (03:29 iteration). Milestone ID: 1 (Open). Starting revision: 41888d14fe51dd17f82cd5db55fd8e5f119bdcb0. Additional spending: JPY 0.
+
+Read AGENTS, canonical research loop, constitution, vision, questions, strategy, criteria, milestones, roles, access/promotion policies, pinned index, H1–H3 and proposed directory, recent memory directory and P339/P333 records, implementation status, experiment and run listings and foundation execution record. No holdout access. Followed P339 trace-screening step. Added [P340](../literature/papers/p340-kousias-mobile-network-measurements-2024.md) and [evidence](../literature/evidence/2026-12-31-p340-deadline-loss-semantics.md). Index count 339 -> 340, normalized populated distinct DOI strings 267; evidence label counts {"preprint_full_text_relevant_sections_published_metadata":75,"full_text_relevant_sections":265}. Uniform verified relevant count unknown. P320 already indexed; MARKlab lead and dataset DOIs not counted. Direct Zenodo record/API access failed; no verified dataset-specific license or raw records. PDF text and images 3–5 inspected. Source statistics are not PDC results. No experiment, proof or independent reproduction. H1–H3 remain proposed/unvalidated.
+
+Local git ls-remote failed DNS (exit 128); /mnt/data has no checkout; bwrap absent from PATH. check_repository.py not run; run_checks.py not applicable (documentation only). No new sandbox preflight or candidate execution. No changes to protected paths, criteria, scope, baseline, license, milestone or publication status. No paid API or cloud launch. Commit requests [skip ci]; output revision is the commit containing this record if the guarded ref update succeeds.
+
+Next: seek explicit rights and probe-level failure semantics; no dataset adoption until clarified. Human decisions remain M1 closure, H3 protocol/comparator/license and separate evaluator/private holdout environment.
