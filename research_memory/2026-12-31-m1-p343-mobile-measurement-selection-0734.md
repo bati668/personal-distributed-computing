@@ -1,0 +1,11 @@
+# Iteration — P343 mobile measurement selection
+
+Date: 2026-12-31 JST (07:34). Milestone ID: 1 (Open). Starting revision: 8e0fe716617dab65ac47b3c9bef1456c4cee06a4. Additional spending: JPY 0.
+
+Verified main head and GitHub permissions. Read AGENTS, canonical loop, vision, questions, strategy, constitution, criteria, milestones, roles, access/promotion policies, full pinned index, proposed directory/H1–H3, recent memory listing and previous two iteration records, P342 gap, implementation status, experiment/run listings, foundation execution and historical sandbox probe. No holdout content accessed.
+
+Followed previous trace-provenance lead. Added [P343](../literature/papers/p343-nikravesh-mobilyzer-2015.md), [evidence](../literature/evidence/2026-12-31-p343-mobile-measurement-selection.md) and [provisional gap](../literature/research_gaps/2026-12-31-resource-conditioned-trace-selection.md). Index 342 -> 343 screened distinct works; 270 distinct populated normalized DOI strings. Prior entries preserved; exact DOI and ID uniqueness checked, title/author screened, no full semantic audit. Uniformly verified relevant count unknown. Relevant primary PDF text and four page images inspected; DOI corroborated by DBLP, resolver unavailable. Archive schema/availability/license and code license not verified; no dataset adoption. No new hypothesis promotion, scientific PDC experiment, reproduction, raw-data analysis, proof or candidate execution. H1–H3 remain proposed/unvalidated.
+
+Local git ls-remote failed DNS (exit 128), /mnt/data lacks checkout and bwrap absent from PATH. check_repository.py not run; run_checks.py not applicable (documentation only); no new sandbox preflight. No protected paths, criteria, baselines, milestone, scope, licensing or publication changes. No paid API or cloud launch. Commit requests [skip ci]; output revision is the commit containing this record if guarded ref update succeeds.
+
+Next: consolidate a bounded trace eligibility checklist from P338–P343 and screen the MONROE transaction trace (Zenodo 1287752) for explicit failure and timing semantics without adopting data or changing criteria. Human decisions unchanged: M1 closure, H3 protocol/comparator/license and separate evaluator/private holdout environment.

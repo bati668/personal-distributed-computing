@@ -6638,6 +6638,26 @@
       ],
       "screened_on": "2026-12-31",
       "independently_reproduced": false
+    },
+    {
+      "id": "P343",
+      "title": "Mobilyzer: An Open Platform for Controllable Mobile Network Measurements",
+      "year": 2015,
+      "authors_as_recorded": "Ashkan Nikravesh, Hongyi Yao, Shichang Xu, David Choffnes, Z. Morley Mao",
+      "doi": "10.1145/2742647.2742670",
+      "doi_verification": "primary_pdf_and_dblp_metadata_confirmed_resolver_unavailable",
+      "note_path": "literature/papers/p343-nikravesh-mobilyzer-2015.md",
+      "evidence_path": "literature/evidence/2026-12-31-p343-mobile-measurement-selection.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://web.eecs.umich.edu/~zmao/Papers/mobilyzer-mobisys15.pdf",
+        "https://dblp.org/rec/conf/mobisys/NikraveshYXCM15",
+        "https://mobilyzer-project.mobi/data.html",
+        "https://doi.org/10.1145/2742647.2742670"
+      ],
+      "screened_on": "2026-12-31",
+      "independently_reproduced": false
     }
   ]
 }
