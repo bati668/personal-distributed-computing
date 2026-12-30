@@ -6479,6 +6479,26 @@
       ],
       "screened_on": "2026-12-30",
       "independently_reproduced": false
+    },
+    {
+      "id": "P335",
+      "title": "Interaction Interferences: Implications of Last-Instant System State Changes",
+      "year": 2020,
+      "authors_as_recorded": "Philippe Schmid, Sylvain Malacria, Andy Cockburn, Mathieu Nancel",
+      "doi": "10.1145/3379337.3415883",
+      "doi_verification": "author_bibliography_and_author_version_text",
+      "note_path": "literature/papers/p335-schmid-interaction-interferences-2020.md",
+      "evidence_path": "literature/evidence/2026-12-30-p335-interaction-inhibition.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://mathieu.nancel.net/",
+        "https://www.siggraph.org/wp-content/uploads/2020/10/UIST-20-Proceedings-of-the-33rd-Annual-ACM-Symposium-on-User-Interface-Software-and-Technology.html",
+        "https://www.academia.edu/90888273/Interaction_Interferences_Implications_of_Last_Instant_System_State_Changes",
+        "https://doi.org/10.1145/3379337.3415883"
+      ],
+      "screened_on": "2026-12-30",
+      "independently_reproduced": false
     }
   ]
 }

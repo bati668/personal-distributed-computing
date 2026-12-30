@@ -1,0 +1,21 @@
+# P335 — Late UI correction and action inhibition
+
+Date: 2026-12-30 JST. Milestone ID: 1. Starting revision: a3c6c46480bb2c45765bde89104e0d86bd09d620. Additional spending JPY 0.
+
+## Search and screening
+
+Targeted queries: `remote desktop speculative display misprediction`; `latency compensation prediction user study task performance errors speculative interaction pointing remote`; `predictive interface latency compensation user study task completion errors pointing mouse prediction`; `Antoine Malacria Casiez using high frequency accelerometer mouse latency compensate CHI 2018 PDF`; `"Interaction Interferences" "Last-Instant" Schmid PDF`. Followed the author's bibliography. Include a distinct peer-reviewed conference paper with accessible relevant method/result text that addresses a competing explanation for RQ1. Not an exhaustive search. P087 was already registered; its Section 5 did not require finished documents. TurboMouse (10.1145/3173574.3174183) was deferred: author PDF access failed and abstract does not establish full method. Canonical title/DOI scan of 334 pinned entries found neither P335's title nor DOI; no alternate version added. No full semantic duplicate audit.
+
+## 1. Primary work and access depth
+
+Schmid et al., ACM UIST 2020, 516–528, DOI 10.1145/3379337.3415883. Author bibliography: https://mathieu.nancel.net/; conference proceedings listing: https://www.siggraph.org/wp-content/uploads/2020/10/UIST-20-Proceedings-of-the-33rd-Annual-ACM-Symposium-on-User-Interface-Software-and-Technology.html. Read author-version text through https://www.academia.edu/90888273/Interaction_Interferences_Implications_of_Last_Instant_System_State_Changes (explicitly labelled Authors' version), especially the experiment protocol, Results, discussion and Figures 7–9 captions in HTML. https://hal.inria.fr/hal-02919168/document returned an access challenge; ACM DOI page could not be retrieved. No PDF image inspected, no publisher-byte equivalence claim. DOI corroborated by author bibliography and manuscript. The index's manuscript-plus-metadata label is a coarse access-depth label.
+
+## Method and reported outcomes
+
+Sixteen participants performed a reciprocal one-dimensional mouse-target task. In randomly scheduled stop trials (nominal 15%), a target changed color and participants attempted to cancel their click. Planned stop-to-click intervals were 100–500 ms in 100 ms increments. The authors report approximately 350 ms for 50% inhibition success (Fig. 7; similar after imputation/rebinning in Fig. 9); repeated-measures analysis reports F(4,60)=149.5, p<0.0001 for interval. The counterfactual click time in successfully inhibited trials is unobservable; estimates use recent movement times and the reported resampling assumes an appropriate error distribution. Twelve participants reported strategy changes. This is local desktop pointing under frequent artificial stop signals, not a measured remote-display prediction-error cost. No raw data or independent rerun.
+
+## RQ1 interpretation (provisional)
+
+A server correction can restore pixels while an input initiated against the obsolete frame is still in flight. Correct visual state and correct interpretation of user intent are different obligations. For example, an item moved between pointer movement and click can cause a different selection even if the eventual screen converges. A future comparison could log the presented frame/version, intended logical target in a controlled task, authoritative action outcome and time to detect and repair unintended actions. Include false-positive rejection/confirmation cost and distinguish reversible from irreversible effects. This is a diagnostic suggestion, not a new metric requirement, acceptance threshold or adopted baseline. The reported 350 ms is not a universal safe window or a network RTT threshold. H1 is challenged if equal-quality benefit disappears after these costs; asynchronous notifications and non-AI mitigation are alternative explanations. No evidence of novelty, validation or causation in PDC.
+
+A subsequent bounded follow-up could inspect Loizeau et al., GUI Behaviors to Minimize Pointing-based Interaction Interferences (2024), listed on the author page, to see whether mitigation itself incurs task-time cost; not added here.
