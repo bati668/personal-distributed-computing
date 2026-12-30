@@ -6349,6 +6349,24 @@
       ],
       "screened_on": "2026-12-30",
       "independently_reproduced": false
+    },
+    {
+      "id": "P328",
+      "title": "Can't Be Late: Optimizing Spot Instance Savings under Deadlines",
+      "year": 2024,
+      "authors_as_recorded": "Zhanghao Wu, Wei-Lin Chiang, Ziming Mao, Zongheng Yang, Eric Friedman, Scott Shenker, Ion Stoica",
+      "doi": null,
+      "doi_verification": "not_listed_in_usenix_publication_metadata",
+      "note_path": "literature/papers/p328-wu-cant-be-late-2024.md",
+      "evidence_path": "literature/evidence/2026-12-30-p328-spot-admission-vs-revocation.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/nsdi24/presentation/wu-zhanghao",
+        "https://www.usenix.org/system/files/nsdi24-wu-zhanghao.pdf"
+      ],
+      "screened_on": "2026-12-30",
+      "independently_reproduced": false
     }
   ]
 }

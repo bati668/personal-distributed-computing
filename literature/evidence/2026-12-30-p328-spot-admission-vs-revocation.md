@@ -1,0 +1,23 @@
+# P328 — Admission failure versus revocation and backup assumptions
+
+Date: 2026-12-30 JST. Milestone ID: 1 (open). Starting revision: e00bf4a9b0410a1a651955a5c10fb1c41137f182. Additional spending: JPY 0.
+
+## Search and inclusion
+
+Queries: "revocable cloud resources scheduling preemption"; "site:usenix.org transient servers spot instance availability revocation scheduling paper"; "site:usenix.org spot instances preemption availability provisioning SkyPilot resource availability". Targeted inclusion, not an exhaustive systematic search. Official [metadata](https://www.usenix.org/conference/nsdi24/presentation/wu-zhanghao) and [proceedings](https://www.usenix.org/system/files/nsdi24-wu-zhanghao.pdf) accessed; rendered pages 186, 187, 196 examined. DOI not listed, unknown. Searched all 327 index objects for title, Uniform Progress, first author and source identifiers; related P048 SkyPilot and P050 SkyServe are different works, not alternate editions. No complete semantic duplicate audit. Public trace repository https://github.com/skypilot-org/spot-traces is a lead only; neither downloaded nor license-verified, not adopted.
+
+## Source observations and limits
+
+Sections 2.1–2.4: three months of observations across nine AWS zones, focused on scarce V100/K80 instances. Availability is sampled via launch attempts every ten minutes; one week's comparison against preemption observations supports correlation, not identity of the two measures. Outages in capacity can persist for hours or days. In the studied clusters of four and sixteen instances, all or none were available for over 94% of observed time. This is not a universal probability of simultaneous failures or a per-host independent hazard estimate.
+
+Sections 3.1–3.3: equal hardware, fault-tolerant jobs, known runtime and deadline, and an always-available on-demand alternative are model assumptions. Footnote 3 explicitly acknowledges that regular instances can also be unavailable. A changeover delay covers provisioning, dependencies and lost progress. The safety-net logic requires enough time for switching and recovery; its guarantee is conditional on these assumptions. Section 5.5 considers multiple instances requiring joint availability. Section 6.7 varies runtime and delay under the model; this does not remove the backup availability assumption.
+
+Section 7.2, Tables 4–5: AWS/GCP implementation evaluated ML training, bioinformatics and data analytics using observed preemptions and measured changeover overhead. Reported tight/loose deadline cost reductions versus on-demand only: ML 41%/48%, bioinformatics 63%/84%, analytics 27%/32%. Corresponding changeover components sum to 18, 11 and 12 minutes, including recovery loss. These are source observations for long-running jobs and historical prices, not PDC measurements or present pricing. No raw data reanalysis or independent reproduction.
+
+## Provisional PDC interpretation
+
+Distinguish (A) no eligible host can be obtained before admission, (B) loss of an admitted host, (C) no eligible recovery destination after loss, (D) a recovered process whose artifact or pending external action is not recoverable. The first three affect scheduling in different ways; the fourth concerns task semantics. Conditional completion-time distributions that exclude A or C can overstate end-to-end performance. Retain original assignment identity across retries and preserve all failures.
+
+Illustrative necessary condition for a guaranteed single fallback path after loss: remaining deadline must cover a bounded wait for eligible backup, bounded preparation/recovery, remaining work at a guaranteed service rate, and required result delivery/validation. If backup wait has no finite upper bound and all eligible hosts may disappear, a deterministic finite-deadline guarantee does not follow. This is an informal conditional observation, not a proof checked by PDC, new acceptance criterion, or proposed threshold. Correlated resource disappearance also defeats an assumption of independent redundant hosts. Carried local fallback might offer a different failure domain, but only if compatible inputs, runtime, durable storage and energy are available; authoritative external acceptance may still be impossible offline.
+
+Existing deadline-aware switching is prior art. PDC's remaining question is bounded recovery with heterogeneous eligibility, finite local capacity and loss of external connectivity or authority. A cloud spot trace is not a representative personal-edge departure trace without further evidence. No claim of novelty, hypothesis validation, comparator adoption or license decision.
