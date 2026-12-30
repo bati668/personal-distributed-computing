@@ -1,0 +1,5 @@
+# P332 — Comparing Synchronous and Asynchronous Task Delivery in Mixed Reality Environments
+
+Lara Sofie Lenz, Andreas Rene Fender, Julia Chatain, Christian Holz. IEEE Transactions on Visualization and Computer Graphics 30(5), 2776–2784 (2024). DOI [10.1109/TVCG.2024.3372034](https://doi.org/10.1109/TVCG.2024.3372034); [DBLP metadata](https://dblp.uni-trier.de/rec/journals/tvcg/LenzFCH24.html); [author-hosted manuscript](https://andreasfender.com/publications/PDFs/Sync_Async_Task_Delivery_MR.pdf). Accessed 2026-12-30 JST. Relevant sections 4.3–6 and Figures 4–6 reviewed; manuscript not verified as publisher-identical.
+
+Relevance: RQ1/H1, indirect evidence about interruption timing in wearable work. In a 26-person counterbalanced study, deferred instructions reduced perceived workload, but the authors did not find a significant difference in overall completion time. This is not an AI or WAN-latency intervention. See [evidence and caveats](../evidence/2026-12-30-p332-mr-interruption-timing.md). No reproduction, comparator selection, or license adoption.

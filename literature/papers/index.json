@@ -6422,6 +6422,25 @@
       ],
       "screened_on": "2026-12-30",
       "independently_reproduced": false
+    },
+    {
+      "id": "P332",
+      "title": "Comparing Synchronous and Asynchronous Task Delivery in Mixed Reality Environments",
+      "year": 2024,
+      "authors_as_recorded": "Lara Sofie Lenz, Andreas Rene Fender, Julia Chatain, Christian Holz",
+      "doi": "10.1109/TVCG.2024.3372034",
+      "doi_verification": "dblp_publication_metadata_confirmed",
+      "note_path": "literature/papers/p332-lenz-mr-task-delivery-2024.md",
+      "evidence_path": "literature/evidence/2026-12-30-p332-mr-interruption-timing.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://andreasfender.com/publications/PDFs/Sync_Async_Task_Delivery_MR.pdf",
+        "https://dblp.uni-trier.de/rec/journals/tvcg/LenzFCH24.html",
+        "https://doi.org/10.1109/TVCG.2024.3372034"
+      ],
+      "screened_on": "2026-12-30",
+      "independently_reproduced": false
     }
   ]
 }
