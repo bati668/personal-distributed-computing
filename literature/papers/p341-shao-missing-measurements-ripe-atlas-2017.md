@@ -1,0 +1,7 @@
+# P341 — Missing measurements on RIPE Atlas
+
+Shao, Rougier, Devienne and Viste. arXiv:1701.00938 v1, 2017-01-04. Subtitle: A view from probe connection activity. DOI 10.48550/arXiv.1701.00938 reported in secondary metadata; resolver inaccessible. DBLP indexes CoRR; a 2016 CoNEXT Student Workshop presentation is reported but archival publication and peer review were not confirmed. Count as one screened distinct work, not a verified peer-reviewed paper. RQ1/RQ3; inspected primary PDF text and page images 1–2 on 2026-12-31 JST.
+
+Sources: <https://arxiv.org/abs/1701.00938> ; <https://arxiv.org/pdf/1701.00938> ; <https://dblp.org/rec/journals/corr/ShaoRDV17> ; <https://www.researchgate.net/publication/312061265_Missing_measurements_on_RIPE_Atlas>.
+
+Sections 2–4: June 2016 UTC, v3 probes, four-minute b-root ping schedule (measurement 1010) and controller connection events (7000). Of 11,613 eligible probes, 7,353 had any ping data. Among those, 1,358 missed over 10% of scheduled records. Of 15,391 missing segments, 10,292 (66.87%) had more than half their missing slots during controller-connected periods; 2,490 of that subset lasted at least one hour. Segment counts are not time-weighted outage proportions. The sample excludes probes with no observed pings; historical hardware, a single target, coarse cadence and unidentified causal mechanisms constrain transfer to mobile PDC. No raw trace obtained or replayed. See [methodological evidence](../evidence/2026-12-31-p341-probe-connected-missingness.md).
