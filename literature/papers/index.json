@@ -6619,6 +6619,25 @@
       "screened_on": "2026-12-31",
       "independently_reproduced": false,
       "publication_status": "arXiv v1; workshop presentation reported; peer review and archival proceedings unverified"
+    },
+    {
+      "id": "P342",
+      "title": "Quantifying Interference between Measurements on the RIPE Atlas Platform",
+      "year": 2015,
+      "authors_as_recorded": "Thomas Holterbach, Cristel Pelsser, Randy Bush, Laurent Vanbever",
+      "doi": "10.1145/2815675.2815710",
+      "doi_verification": "primary_pdf_and_institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p342-holterbach-ripe-atlas-interference-2015.md",
+      "evidence_path": "literature/evidence/2026-12-31-p342-measurement-interference.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.nsg.ee.ethz.ch/publications/2015-10-28-quantifying-interferences-between-measurements-on-ripe-atlas-platform-20-500-11850-106616/",
+        "https://archive.psg.com/150910.imc2015-holterbach.pdf",
+        "https://doi.org/10.1145/2815675.2815710"
+      ],
+      "screened_on": "2026-12-31",
+      "independently_reproduced": false
     }
   ]
 }
