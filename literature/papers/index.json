@@ -6499,6 +6499,26 @@
       ],
       "screened_on": "2026-12-30",
       "independently_reproduced": false
+    },
+    {
+      "id": "P336",
+      "title": "Moving Target Selection in 2D Graphical User Interfaces",
+      "year": 2011,
+      "authors_as_recorded": "Abir Al Hajri, Sidney Fels, Gregor Miller, Michael Ilich",
+      "doi": "10.1007/978-3-642-23771-3_12",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p336-al-hajri-moving-target-selection-2011.md",
+      "evidence_path": "literature/evidence/2026-12-30-p336-target-stabilization-tradeoff.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://opendl.ifip-tc6.org/db/conf/interact/interact2011-2/HajriFMI11.pdf",
+        "https://squ.elsevierpure.com/en/publications/moving-target-selection-in-2d-graphical-user-interfaces/",
+        "https://www.researchgate.net/publication/221054162_Moving_Target_Selection_in_2D_Graphical_User_Interfaces",
+        "https://doi.org/10.1007/978-3-642-23771-3_12"
+      ],
+      "screened_on": "2026-12-30",
+      "independently_reproduced": false
     }
   ]
 }
