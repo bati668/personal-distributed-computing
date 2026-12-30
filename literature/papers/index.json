@@ -6460,6 +6460,25 @@
       ],
       "screened_on": "2026-12-30",
       "independently_reproduced": false
+    },
+    {
+      "id": "P334",
+      "title": "Network latency hiding in thin client systems through server-centric speculative display updating",
+      "year": 2014,
+      "authors_as_recorded": "Bert Vankeirsbilck, Pieter Simoens, Filip De Turck, Piet Demeester, Bart Dhoedt",
+      "doi": "10.1016/j.jnca.2013.12.003",
+      "doi_verification": "institutional_publication_metadata",
+      "note_path": "literature/papers/p334-vankeirsbilck-speculative-display-2014.md",
+      "evidence_path": "literature/evidence/2026-12-30-p334-first-vs-correct-display.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://biblio.ugent.be/publication/5736697",
+        "https://backoffice.biblio.ugent.be/download/5736697/5736713",
+        "https://doi.org/10.1016/j.jnca.2013.12.003"
+      ],
+      "screened_on": "2026-12-30",
+      "independently_reproduced": false
     }
   ]
 }

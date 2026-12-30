@@ -1,0 +1,5 @@
+# P334 — Network latency hiding in thin client systems through server-centric speculative display updating
+
+Vankeirsbilck, Simoens, De Turck, Demeester, Dhoedt. Journal of Network and Computer Applications 41 (2014), 228–239. DOI: 10.1016/j.jnca.2013.12.003. [Institutional publication metadata](https://biblio.ugent.be/publication/5736697); [author manuscript](https://backoffice.biblio.ugent.be/download/5736697/5736713). Accessed 2026-12-30. Manuscript relevant sections inspected, publication metadata confirmed; publisher-version equivalence not established.
+
+RQ1/H1: server learns a graphical state machine from user actions; client anticipates display updates and server corrects divergent predictions. Distinguish a first visible update from correct display and from verified task completion. The scripted gedit menu workload and emulated network support a narrow UI-latency result, not productivity or AI-specific improvement. See [source inspection](../evidence/2026-12-30-p334-first-vs-correct-display.md). No PDC reproduction, comparator adoption or validation.
