@@ -6441,6 +6441,25 @@
       ],
       "screened_on": "2026-12-30",
       "independently_reproduced": false
+    },
+    {
+      "id": "P333",
+      "title": "Performance Comparison of Windows-based Thin-Client Architectures",
+      "year": 2007,
+      "authors_as_recorded": "Daniel Schlosser, Andreas Binzenhöfer, Barbara Staehle",
+      "doi": "10.1109/ATNAC.2007.4665260",
+      "doi_verification": "author_pdf_ieee_publication_imprint_and_institutional_metadata_doi_resolver_unavailable",
+      "note_path": "literature/papers/p333-schlosser-thin-client-comparison-2007.md",
+      "evidence_path": "literature/evidence/2026-12-30-p333-rtt-loss-comparator.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://www.informatik.uni-wuerzburg.de/comnet/publications/conference-articles/?cHash=9d72b1da69644019203b75628c053e4e&tx_extbibsonomycsl_publicationlist%5Baction%5D=download&tx_extbibsonomycsl_publicationlist%5Bcontroller%5D=Document&tx_extbibsonomycsl_publicationlist%5BfileName%5D=conf_300.pdf&tx_extbibsonomycsl_publicationlist%5BintraHash%5D=f5897c013d2303fc0752979b0d316c3f&tx_extbibsonomycsl_publicationlist%5BuserName%5D=uniwue_info3",
+        "https://www.informatik.uni-wuerzburg.de/en/comnet/team/alumni/schlosser/",
+        "https://doi.org/10.1109/ATNAC.2007.4665260"
+      ],
+      "screened_on": "2026-12-30",
+      "independently_reproduced": false
     }
   ]
 }
