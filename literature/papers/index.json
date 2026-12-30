@@ -6311,6 +6311,26 @@
       ],
       "screened_on": "2026-12-30",
       "independently_reproduced": false
+    },
+    {
+      "id": "P326",
+      "title": "Dominant Resource Fairness in Cloud Computing Systems with Heterogeneous Servers",
+      "year": 2014,
+      "authors_as_recorded": "Wei Wang, Baochun Li, Ben Liang",
+      "doi": "10.1109/INFOCOM.2014.6847983",
+      "doi_verification": "publisher_metadata_confirmed",
+      "note_path": "literature/papers/p326-wang-drfh-2014.md",
+      "evidence_path": "literature/evidence/2026-12-30-p326-drfh-sharing-incentive.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://ieeexplore.ieee.org/abstract/document/6847983",
+        "https://doi.org/10.1109/INFOCOM.2014.6847983",
+        "https://arxiv.org/abs/1308.0083",
+        "https://arxiv.org/pdf/1308.0083"
+      ],
+      "screened_on": "2026-12-30",
+      "independently_reproduced": false
     }
   ]
 }
