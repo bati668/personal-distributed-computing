@@ -6558,6 +6558,26 @@
       ],
       "screened_on": "2026-12-31",
       "independently_reproduced": false
+    },
+    {
+      "id": "P339",
+      "title": "DoNext: An Open-Access Measurement Dataset for Machine Learning-Driven 5G Mobile Network Analysis",
+      "year": 2025,
+      "authors_as_recorded": "Hendrik Schippers, Melina Geis, Stefan Böcker, Christian Wietfeld",
+      "doi": "10.1109/TMLCN.2025.3564239",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p339-schippers-donext-2025.md",
+      "evidence_path": "literature/evidence/2026-12-31-p339-network-trace-feasibility.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://comnets.etit.tu-dortmund.de/newsdetail/donext-an-open-access-measurement-dataset-for-machine-learning-driven-5g-mobile-network-analysis-51675/",
+        "https://www.researchgate.net/publication/391145503_DoNext_An_Open-Access_Measurement_Dataset_for_Machine_Learning-Driven_5G_Mobile_Network_Analysis",
+        "https://gitlab.kn.e-technik.tu-dortmund.de/donext-the-dortmund-dataset/dortmund-dataset-public",
+        "https://doi.org/10.1109/TMLCN.2025.3564239"
+      ],
+      "screened_on": "2026-12-31",
+      "independently_reproduced": false
     }
   ]
 }

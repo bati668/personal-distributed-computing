@@ -1,0 +1,31 @@
+# Public network trace feasibility — P339 and a secondary candidate
+
+Date: 2026-12-31 JST. Milestone ID: 1. Starting revision: 28a5401ff7a5d121aae5c30895f13eb986041595. Scope: bounded screening for RQ1 and RQ3 following P338, not a systematic exhaustive database review. Cost: JPY 0.
+
+## Search and inclusion
+
+Queries: "5G dataset mobile bandwidth RTT packet loss traces open license 5Gophers"; "mobile network trace dataset bandwidth latency loss 5G driving public dataset license 5G dataset measurement"; "DoNext Schippers 5G dataset DOI license latency iperf"; "site:gitlab.kn.e-technik.tu-dortmund.de/donext-the-dortmund-dataset/dortmund-dataset-public license DoNext"; "DoNext dataset Schippers license creative commons dataset Dortmund"; "RANalyzer dataset 5G CI CD CT paper DOI wineslab". Prefer identifiable peer-reviewed publication and first-party dataset documentation with explicit measurement methods, provenance and reuse terms. Screened index at the pinned starting revision: 338 entries, 265 unique populated DOI strings, no duplicates among populated DOI strings; no matches for DoNext, 3564239 or RANalyzer. Semantic duplication beyond title/DOI and these terms was not exhaustively audited.
+
+## 1. DoNext (P339)
+
+Sources:
+- https://comnets.etit.tu-dortmund.de/newsdetail/donext-an-open-access-measurement-dataset-for-machine-learning-driven-5g-mobile-network-analysis-51675/
+- https://www.researchgate.net/publication/391145503_DoNext_An_Open-Access_Measurement_Dataset_for_Machine_Learning-Driven_5G_Mobile_Network_Analysis
+- https://gitlab.kn.e-technik.tu-dortmund.de/donext-the-dortmund-dataset/dortmund-dataset-public
+- https://doi.org/10.1109/TMLCN.2025.3564239
+- Institutional author manuscript URL attempted: https://comnets.etit.tu-dortmund.de/storages/cni-etit/r/Research/Publications/2025/Schippers_2025_MLCN/Schippers_MLCN2025_AuthorsVersion.pdf.pdf (direct open failed; indexed excerpts available).
+- ResearchGate HTML article text relevant sections accessed, not a rendered PDF. DOI verified from university publication metadata; the indexed author manuscript has a placeholder DOI, not used as the authoritative identifier.
+
+Methods: two-year commercial mobile network measurement campaign around Dortmund, Germany. Authors used Android phones (Galaxy S21/S22), including six waste collection vehicles, other municipal vehicles, a dedicated campus suspension-rail modem, and stationary equipment. The institutional README documents passive cell observations, separate iPerf3 measurements (TCP/UDP, direction, transfer size, achieved rate, loss/error or retransmissions, TCP RTT) and ICMP measurements (loss and RTT summaries). Active tests are sequential; latency precedes rate testing, with distinct destinations. The paper's KPI prediction subset excludes failed and extreme measurements and restricts to 5G NSA; it uses minimum RTT to a specified DNS resolver and 10 MB UDP payload measurements for respective targets. Those selection rules are not suitable defaults for an outage study. No model-performance reproduction attempted.
+
+Limitations: data rate is measured goodput under a particular load/protocol, not exogenous link capacity; ICMP RTT includes end-to-end path effects and cannot automatically be halved to obtain one-way delay. Passive radio bandwidth in kHz is not achievable user throughput in bit/s. Aggregated loss does not encode packet-loss burst order. Mobile timestamps and user identifiers are partly removed for privacy; session continuity and uniqueness need verification on actual payloads, not inferred by global sorting. Measurement gaps are not evidence of disconnection. Geography, devices, operator conditions and test endpoints limit transferability. Do not publish locations or other potentially identifying raw data. The visible dataset README requests citation but no explicit dataset reuse license was established; the article's CC BY-NC-ND notice does not establish data rights. Direct README/PDF opens failed, but indexed institutional README and article HTML were accessible. No archives downloaded or hashed; no schema validated against actual records. Defer adoption and redistribution.
+
+## Secondary lead: RANalyzer
+
+Sources: https://github.com/wineslab/RANalyzer-Dataset and https://github.com/wineslab/RANalyzer-Dataset/blob/main/LICENSE.md (license text retrieved through GitHub). Repository documentation reports 9,430 private indoor 5G testbed runs, UDP downlink at configured offered rates, typically 1-second intervals for 10-second tests; observed throughput, jitter and loss are recorded. Repository license is CC BY 4.0; check file-specific and third-party terms before use. Reported jitter is not absolute RTT. The README contains differing start months, and lab conditions and short tests are not commercial mobile handover traces. The README identifies a 2026 NetSoft paper; DOI and article methods not yet verified, hence no paper-index entry for this lead. Raw logs and rows not inspected; no data copied, downloaded or adopted.
+
+## Provisional methodological gap, not a novelty claim
+
+Neither source has been shown to supply an exogenous packet-service trace with synchronized one-way delay, capacity and burst-loss events at application-relevant resolution. For later public exploratory comparisons, preserve session boundaries, provenance, direction, offered load, protocol, missingness and failure indicators; distinguish measured application-path performance from link inputs. Do not replay TCP goodput as physical capacity and then reapply TCP penalties. Do not merge independently timed delay/rate probes into a claimed simultaneous network state. A trace-informed application-layer scenario may instead explicitly state its abstraction and sensitivity assumptions. Keep original raw failures and avoid counting adjacent observations as independent workloads. No public or private evaluation criteria, baselines or thresholds changed. No licensing adoption. No scientific experiment, independent reproduction or validated result.
+
+Next: inspect an explicitly licensed, session-resolved trace with timestamps and failure semantics, or clarify a bounded trace-informed scenario using only public development inputs after human approval of the protocol and licensing.
