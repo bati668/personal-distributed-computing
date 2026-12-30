@@ -6403,6 +6403,25 @@
       ],
       "screened_on": "2026-12-30",
       "independently_reproduced": false
+    },
+    {
+      "id": "P331",
+      "title": "D3S: Debugging Deployed Distributed Systems",
+      "year": 2008,
+      "authors_as_recorded": "Xuezheng Liu, Zhenyu Guo, Xi Wang, Feibo Chen, Xiaochen Lian, Jian Tang, Ming Wu, M. Frans Kaashoek, Zheng Zhang",
+      "doi": null,
+      "doi_verification": "not_found_usenix_proceedings_and_dblp",
+      "note_path": "literature/papers/p331-liu-d3s-2008.md",
+      "evidence_path": "literature/evidence/2026-12-30-p331-d3s-recovery-authority.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/legacy/event/nsdi08/tech/liu_xuezheng.html",
+        "https://www.usenix.org/legacy/event/nsdi08/tech/full_papers/liu_xuezheng/liu_xuezheng_html/d3s_camera_ready.html",
+        "https://dblp.org/rec/conf/nsdi/LiuGWCLTWKZ08.html"
+      ],
+      "screened_on": "2026-12-30",
+      "independently_reproduced": false
     }
   ]
 }
