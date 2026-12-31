@@ -1,0 +1,11 @@
+# Iteration — Veritas and observation identifiability
+
+Date/time: 2026-12-31 16:30 JST. Milestone ID: 1 (Open). Starting revision: 3c3ccb8615b82964ec4d7fced441e2da8b6020b5.
+
+Confirmed main, read AGENTS and pinned constitution, vision, questions, strategy, criteria, milestones, loop, access/promotion, roles, H1–H3, implementation status, index, M1 closure consolidation, previous iteration and CausalSim evidence, historical foundation and sandbox probe. Listed research memory, proposed hypotheses and run directories via contents API after directory fetch_file failed. No holdout access; no full run-history audit.
+
+Added [P348](../literature/papers/p348-bothra-veritas-2023.md), [source audit](../literature/evidence/2026-12-31-p348-veritas-identifiability.md) and [provisional gap](../literature/research_gaps/2026-12-31-policy-replay-identifiability.md). Conference metadata and author artifact identity verified; earlier preprint relevant sections and three page images inspected. Final proceedings text and DOI resolver unavailable; depth labeled accordingly. New indexed work 1, total 348, populated distinct DOI strings 273; verified-relevant count unknown. Code MIT license confirmed from upstream LICENSE; dataset terms and runtime unverified. No adoption. A simple analytic counterexample illustrates non-identifiability without claiming a scientific experiment. No change to evaluation rules, baselines, or hypotheses.
+
+Local git ls-remote failed DNS (exit 128); /mnt/data has no checkout, bwrap absent on PATH. Repository checker not executed; no new sandbox preflight or candidate execution. No code changes (run_checks.py not applicable). Historical public fixture 48 workloads/96 runs remains infrastructure only; no new experiment, independent reproduction, formal proof or validation. No paid APIs/cloud startup, additional JPY 0. No protected paths changed. Commit with [skip ci] requested; output commit is the revision containing this note upon guarded ref update.
+
+Next: review the ETH adaptive-network-traffic evaluation of Veritas on real traces (https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/698662/research_collection_20241008.pdf), and prioritize the human decisions on M1 closure, H3 comparator/protocol/license, and independent evaluator separation. Do not expand literature merely to increase count.

@@ -6740,6 +6740,29 @@
       ],
       "screened_on": "2026-12-31",
       "independently_reproduced": false
+    },
+    {
+      "id": "P348",
+      "title": "Veritas: Answering Causal Queries from Video Streaming Traces",
+      "year": 2023,
+      "authors_as_recorded": "Chandan Bothra, Jianfei Gao, Sanjay G. Rao, Bruno Ribeiro",
+      "doi": "10.1145/3603269.3604828",
+      "doi_verification": "dblp_and_author_artifact_bibliographic_metadata_confirmed",
+      "note_path": "literature/papers/p348-bothra-veritas-2023.md",
+      "evidence_path": "literature/evidence/2026-12-31-p348-veritas-identifiability.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://conferences.sigcomm.org/sigcomm/2023/program.html",
+        "https://doi.org/10.1145/3603269.3604828",
+        "https://dblp.org/rec/conf/sigcomm/Bothra0R023",
+        "https://arxiv.org/abs/2208.12596",
+        "https://arxiv.org/pdf/2208.12596",
+        "https://github.com/Purdue-ISL/Veritas",
+        "https://github.com/Purdue-ISL/Veritas/blob/main/LICENSE"
+      ],
+      "screened_on": "2026-12-31",
+      "independently_reproduced": false
     }
   ]
 }
