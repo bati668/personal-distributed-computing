@@ -1,0 +1,11 @@
+# Iteration — Android observation-arrival contract
+
+Date/time: 2026-12-31 12:29 JST. Milestone ID: 1 (Open). Starting revision: f4fd5ba19eb0864e4e507d1231bcb20817338015.
+
+Verified repository access and push permission; read AGENTS, canonical loop, constitution, vision/questions/strategy, criteria, milestone registry, access/promotion policies, roles, implementation status, pinned complete literature index, H1–H3, latest memory and evidence, P345, trace eligibility checklist, closure and H3 handoff, foundation run record and preserved failed sandbox probe. No holdout access. Chose targeted evidence-quality work while closure pending rather than indiscriminate count expansion.
+
+Added [official Android observation-arrival evidence and proposed logger contract](../literature/evidence/2026-12-31-android-observation-arrival-contract.md). Related Rabitsch journal manuscript still not retrieved; no new paper or distinct study counted. Five relevant official API reference topics inspected; modem receipt, callback entry and actual policy visibility are distinct; documentation also establishes cached/rate-limited cell data and missing/error cases. The proposed timestamps and example are not measured. No code, candidate execution, scientific experiment, independent reproduction, formal proof or promotion. Index unchanged: 345 registered papers; uniform verified-relevant count unknown. H1–H3 remain unvalidated.
+
+Local git ls-remote DNS failure (128), MONROE CSV curl DNS failure (6); /mnt/data empty, bwrap not on PATH. No checkout or dataset bytes, no checksum or local checker execution; run_checks.py not applicable (no code change). No fresh sandbox preflight; historical failure retained. Independent evaluator and private holdout unprovisioned per pinned records. No paid API or compute provisioned; additional expenditure JPY 0. Commit message requests [skip ci]; output revision is the commit containing this record if guarded ref update succeeds. No protected files or evaluation criteria changed.
+
+Next: audit existing public traces for explicit application-side arrival/decision event logs or documentary equivalents; avoid treating this instrumentation sketch as a new gate for the fixed H3 fixture. Human decisions remain M1 closure, H3 protocol/comparators/licenses, dataset adoption and supported independent execution/holdout environment.
