@@ -1,0 +1,11 @@
+# Iteration — causal replay denominator and uncertainty audit
+
+Date/time: 2026-12-31 18:35 JST. Milestone ID: 1 (Open). Starting revision: 7e05f2e850c8fc44a81e5a81bc468ab725e37060.
+
+Verified main, AGENTS, pinned constitution, vision, questions, strategy, criteria, milestones, canonical loop, roles, promotion policy, index, H1–H3, prior iteration/evidence, M1 closure evidence, fixed-version H3 handoff, implementation status, foundation experiment record and historical sandbox probe. Directory retrieval for hypotheses/proposed and experiments failed; read known files directly. No full history or directory audit. No holdout retrieval.
+
+Added [denominator and uncertainty audit](../literature/evidence/2026-12-31-causal-replay-denominator-audit.md) in 0b5c02e7eb979a094dfca9fad5b4efd9bbfd0a93. Followed previous iteration's proposed comparison. Reinspected primary text and five PDF page images across P347 and ETH thesis; distinguished short-session eligibility, logging loss, policy-range versus day-bootstrap uncertainty, and an untested PDC missing-outcome sensitivity bound. Sources already recorded; no index mutation. New indexed works 0; total 348, 273 populated DOI entries; uniformly verified relevant count unknown. No empirical effect estimate or scientific experiment, formal proof, independent reproduction or promotion.
+
+Local /mnt/data lacks checkout; git ls-remote failed DNS (exit 128), bwrap not on PATH. Repository checker not executed; no new sandbox preflight or candidate execution. No code changes; run_checks.py not applicable. Historical public synthetic suite and other implemented infrastructure do not validate H1–H3. Independent evaluator and private holdout remain unprovisioned per implementation status. No paid API, cloud start, or additional expenditure (JPY 0). No protected path modifications. [skip ci] requested to avoid compute.
+
+Next: review published task-level missing-outcome methods and map the proposed accounting to the existing fixed-version H3 handoff without changing criteria or comparator; do not start confirmatory work. Human decisions pending: M1 closure, H3 protocol/comparator/license, approved isolated application execution and independent evaluation separation. Output revision is the commit containing this note.
