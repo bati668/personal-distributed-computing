@@ -1,0 +1,9 @@
+# Iteration — P344 denominator sensitivity and code provenance
+
+Date: 2026-12-31 JST. Milestone ID: 1 (Open). Starting revision: 3ec9f35a0cca0ffa25b422ce669ad6d260bffffc. Additional spending: JPY 0.
+
+GitHub main and push permissions verified. Pinned AGENTS, research loop, constitution, vision/questions/strategy, acceptance criteria, milestones, roles, access/promotion policies, literature index, H1–H3, latest memory and P344 evidence/checklist, implementation status, foundation execution and preserved sandbox probe reviewed. Directory fetches for ssots, hypotheses/proposed and experiments did not return listings; explicit files were read instead. No holdout access.
+
+Added [P344 follow-up evidence](../literature/evidence/2026-12-31-p344-selection-denominator-audit.md): code-deposit CC BY 4.0 metadata, primary table inspection and conditional worst-case denominator arithmetic. No new paper; index 344 screened works unchanged; uniformly verified relevant count unknown. No raw data analysis or scientific experiment, independent reproduction, proof, candidate execution or promotion. H1–H3 remain proposed/unvalidated. Local CSV download failed DNS (curl exit 6), local git ls-remote failed DNS (exit 128), no checkout, bwrap absent from PATH. check_repository.py not executed; run_checks.py not applicable (documentation only). No new isolation preflight. No change to research criteria, baseline, scope, license adoption or major publication. Commit requests [skip ci] to avoid external compute; output revision is the commit containing this record if guarded update succeeds.
+
+Next: seek an accessible public transaction trace or inspect the related MNM paper's time-causal selection rules without counting the same dataset as independent evidence; retry CSV access when available. Human decisions remain milestone 1 closure, H3 comparator/protocol and data/code adoption, separate evaluator credentials and private holdout. No paid API or cloud launch.
