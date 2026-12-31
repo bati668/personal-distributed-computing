@@ -1,0 +1,11 @@
+# Iteration — Puffer source-level publication audit
+
+Date/time: 2026-12-31 14:34 JST. Milestone ID: 1 (Open). Starting revision: 14ae7855420756e02051c5385ee4bdf35e1f4bfa.
+
+Verified repository access and starting main revision. Read pinned AGENTS, canonical loop, constitution, vision/questions/strategy, acceptance criteria, milestones, access/promotion policies, roles, implementation status, H1–H3, literature index, prior iteration and P346 evidence, M1 closure packet and historical foundation execution record. Known records inspected individually; no exhaustive directory or experiment history audit. No holdout access.
+
+Added [source audit](../literature/evidence/2026-12-31-p346-puffer-state-publication-source-audit.md). Inspected upstream Puffer revision 522270b5b51684a660d8cfaa297c4b618222575d: policy selection precedes queuing and send logging; buffer writes precede some unlogged partial ACK returns. TCP snapshot in the send log is sampled before selection at this revision. Exact historic deployment and policy-visible state mapping remain unverified. Fake fixture link located but archive inaccessible; no bytes or checksum. Root LICENSE not found; data/code reuse permission not established. CausalSim publisher abstract is an unregistered follow-up lead, not an additional paper or independent reproduction. Index 346 entries, unchanged; uniform verified relevant count unknown.
+
+Local git ls-remote DNS failure (exit 128); /mnt/data empty and bwrap not on PATH. No checkout/check_repository.py or new isolation probe; prior sandbox failure and unprovisioned independent evaluator/holdout remain as recorded. No code change (run_checks.py not applicable), new experiment, candidate execution, proof, independent reproduction or promotion. No paid APIs/cloud provisioning; JPY 0. No protected-path change. Commit requested with [skip ci]; output commit is the revision containing this record if guarded update succeeds.
+
+Next: examine CausalSim primary method and limitations, especially whether randomized observations and invariance assumptions are feasible for bounded PDC workloads; defer data adoption and code execution pending authorization and supported isolation. Human decisions: M1 closure, H3 protocol/comparator/license and independent evaluation environment.
