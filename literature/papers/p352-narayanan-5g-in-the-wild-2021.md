@@ -1,0 +1,5 @@
+# A Variegated Look at 5G in the Wild: Performance, Power, and QoE Implications
+
+P352 | 2021 | ACM SIGCOMM | DOI: [10.1145/3452296.3472923](https://doi.org/10.1145/3452296.3472923).
+
+Authors: Arvind Narayanan, Xumiao Zhang, Ruiyang Zhu, Ahmad Hassan, Shuowei Jin, Xiao Zhu, Xiaoxuan Zhang, Denis Rybkin, Zhengxuan Yang, Z. Morley Mao, Feng Qian, Zhi-Li Zhang. Relevant proceedings sections and institutional metadata inspected. RQ3 local energy cost and RQ1 asynchronous network activity: distinguishes post-transfer radio cost and instrumentation overhead. Two-city, two-carrier measurements of commercial 4G/5G with hardware and software power monitoring. See [methods, values, search provenance and limitations](../evidence/2027-01-01-p352-radio-state-and-observer-overhead.md). Historic configuration-specific results, not PDC validation or universal constants. No independent reproduction by PDC.

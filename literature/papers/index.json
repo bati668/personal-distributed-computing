@@ -6822,6 +6822,26 @@
       ],
       "screened_on": "2027-01-01",
       "independently_reproduced": false
+    },
+    {
+      "id": "P352",
+      "title": "A Variegated Look at 5G in the Wild: Performance, Power, and QoE Implications",
+      "year": 2021,
+      "authors_as_recorded": "Arvind Narayanan, Xumiao Zhang, Ruiyang Zhu, Ahmad Hassan, Shuowei Jin, Xiao Zhu, Xiaoxuan Zhang, Denis Rybkin, Zhengxuan Yang, Z. Morley Mao, Feng Qian, Zhi-Li Zhang",
+      "doi": "10.1145/3452296.3472923",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p352-narayanan-5g-in-the-wild-2021.md",
+      "evidence_path": "literature/evidence/2027-01-01-p352-radio-state-and-observer-overhead.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://par.nsf.gov/servlets/purl/10291906#page=1",
+        "https://experts.umn.edu/en/publications/a-variegated-look-at-5g-in-the-wild-performance-power-and-qoe-imp/",
+        "https://doi.org/10.1145/3452296.3472923",
+        "https://conferences.sigcomm.org/sigcomm/2021/program.html"
+      ],
+      "screened_on": "2027-01-01",
+      "independently_reproduced": false
     }
   ]
 }
