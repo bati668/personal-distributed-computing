@@ -6763,6 +6763,26 @@
       ],
       "screened_on": "2026-12-31",
       "independently_reproduced": false
+    },
+    {
+      "id": "P349",
+      "title": "Logical Synchronous Replication in the Tintri VMstore File System",
+      "year": 2018,
+      "authors_as_recorded": "Gideon Glass, Arjun Gopalan, Dattatraya Koujalagi, Abhinand Palicherla, Sumedh Sakdeo",
+      "doi": null,
+      "doi_verification": "not_listed_in_official_proceedings_or_targeted_search",
+      "note_path": "literature/papers/p349-glass-tintri-sync-replication-2018.md",
+      "evidence_path": "literature/evidence/2026-12-31-p349-tintri-replication-ack-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/fast18/presentation/glass",
+        "https://www.usenix.org/system/files/conference/fast18/fast18-glass.pdf",
+        "https://dblp.org/db/conf/fast/fast2018.html",
+        "https://research.google/pubs/logical-synchronous-replication-in-the-tintri-vmstore-file-system/"
+      ],
+      "screened_on": "2026-12-31",
+      "independently_reproduced": false
     }
   ]
 }
