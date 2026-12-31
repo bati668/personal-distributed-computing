@@ -1,0 +1,11 @@
+# Iteration — CausalSim model boundary audit
+
+Date/time: 2026-12-31 15:34 JST. Milestone ID: 1 (Open). Starting revision: 03dc4ec77cc3e00d1533662b70c590ea2bedfd05.
+
+Confirmed GitHub main and read pinned governing records (AGENTS, loop, constitution, vision, questions, strategy, criteria, milestones, access/promotion, roles), proposed H1–H3, implementation status, prior memory/evidence, M1 closure consolidation, literature index, historical foundation manifest and sandbox probe. Listed proposed hypotheses, research memory and experiment run directories; no exhaustive run artifact audit. No holdout access.
+
+Added [P347](../literature/papers/p347-alomar-causalsim-2023.md) and [source audit](../literature/evidence/2026-12-31-p347-causal-trace-assumptions.md). Relevant proceedings text and three page images inspected. Publisher and DBLP identity checked; DOI not located. No duplicate title/project/arXiv identity found in 346-entry index; appended one record, yielding 347 indexed works, not a uniform verified-relevant count. CausalSim demonstrates prediction improvements for a synthetic heterogeneous load-balancing environment under specific causal assumptions, not PDC performance. Potential action-dependent battery, thermal, queue and cache dynamics must not be treated as fixed exogenous observations without evidence. No new acceptance rule or adopted baseline. Upstream root listed; reuse terms and full reproducibility unverified.
+
+Local git ls-remote failed DNS (exit 128); /mnt/data contained no checkout and bwrap not found on PATH. No local repository checker, new isolation probe, or scientific experiment. No code changes (run_checks.py not applicable), proof, independent reproduction, or promotion. Historical public toy suite remains 48 workloads/96 policy runs with trace checks, not application validation. Independent evaluator and private holdout remain unprovisioned. No paid APIs/cloud start; additional JPY 0. No protected paths changed. Commit requested with [skip ci]; output commit is the revision containing this record upon guarded ref update.
+
+Next: examine Veritas primary source and known-emission-model limitations against the PDC bounded public fixture; prioritize human decisions on M1 closure, H3 protocol/comparator/license, and supported independent evaluation rather than literature counts alone.

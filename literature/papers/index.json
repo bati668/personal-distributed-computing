@@ -6719,6 +6719,27 @@
       ],
       "screened_on": "2026-12-31",
       "independently_reproduced": false
+    },
+    {
+      "id": "P347",
+      "title": "CausalSim: A Causal Framework for Unbiased Trace-Driven Simulation",
+      "year": 2023,
+      "authors_as_recorded": "Abdullah Alomar, Pouya Hamadanian, Arash Nasr-Esfahany, Anish Agarwal, Mohammad Alizadeh, Devavrat Shah",
+      "doi": null,
+      "doi_verification": "not_located_publisher_canonical_url_verified",
+      "note_path": "literature/papers/p347-alomar-causalsim-2023.md",
+      "evidence_path": "literature/evidence/2026-12-31-p347-causal-trace-assumptions.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/nsdi23/presentation/alomar",
+        "https://www.usenix.org/system/files/nsdi23-alomar.pdf",
+        "https://dblp.org/rec/conf/nsdi/AlomarHNAAS23",
+        "https://arxiv.org/abs/2201.01811",
+        "https://github.com/CausalSim/Unbiased-Trace-Driven-Simulation"
+      ],
+      "screened_on": "2026-12-31",
+      "independently_reproduced": false
     }
   ]
 }
