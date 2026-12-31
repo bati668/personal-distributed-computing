@@ -6803,6 +6803,25 @@
       ],
       "screened_on": "2026-12-31",
       "independently_reproduced": false
+    },
+    {
+      "id": "P351",
+      "title": "Energy Consumption in Mobile Phones: A Measurement Study and Implications for Network Applications",
+      "year": 2009,
+      "authors_as_recorded": "Niranjan Balasubramanian, Aruna Balasubramanian, Arun Venkataramani",
+      "doi": "10.1145/1644893.1644927",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p351-balasubramanian-tailender-2009.md",
+      "evidence_path": "literature/evidence/2027-01-01-p351-radio-tail-measurement-window.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://people.cs.umass.edu/~arun/papers/TailEnder.pdf",
+        "https://researchconnect.stonybrook.edu/en/publications/energy-consumption-in-mobile-phones-a-measurement-study-and-impli/",
+        "https://doi.org/10.1145/1644893.1644927"
+      ],
+      "screened_on": "2027-01-01",
+      "independently_reproduced": false
     }
   ]
 }
