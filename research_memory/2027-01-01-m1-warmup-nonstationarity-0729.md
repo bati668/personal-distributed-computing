@@ -1,0 +1,11 @@
+# Iteration — readiness versus performance stationarity
+
+Date: 2027-01-01 JST. Milestone ID: 1 (open). Starting revision: 5e316e15f14fa31cf6007d1ef73af88b32b56395. Additional spending JPY 0.
+
+Confirmed repository main head and push permission, read AGENTS, canonical loop, SSOT vision/questions/strategy/constitution/criteria/milestones, roles, access and promotion policies, H1–H3, implementation status, historical foundation and sandbox probe, closure packet, minimal fixed-version handoff, latest energy evidence and memory. Listed evidence (684), memory (688), proposed hypotheses and experiment run directories. No holdout access. Pinned index: 352 works, 276 populated DOI strings, 276 unique normalized DOI strings. Uniform verified-relevant count unknown.
+
+Added [auxiliary methodology review](../literature/evidence/2027-01-01-rq2-rq3-warmup-nonstationarity.md), inspecting publisher HTML of Traini et al. DOI 10.1007/s10664-022-10247-x. No new indexed paper (indirect relevance); search, source results, limitations and screening rationale recorded. New methodological concern: steady-state-only selection can change the estimand; distinguish task readiness from stability and preserve whole-session observations. Not a protocol amendment or new requirement for minimal H3 fixture.
+
+Local Git ls-remote failed DNS (exit 128), /mnt/data contained no checkout, bwrap absent on PATH. check_repository.py not executed; run_checks.py not applicable (documentation only). Historical isolation failure confirmed, no fresh candidate preflight/execution or unsafe fallback. No independent environment, separate credentials or private holdout per existing records. H1–H3 remain unvalidated; no experiments, independent reproduction, formal proof or promotions. No protected path changes. Commit message [skip ci]; actual CI behavior not verified. No paid APIs or cloud provisioning. Output revision is the commit containing this record.
+
+Next: bounded review of directly relevant PDC source evidence on session-level recovery or resource reuse, only if a new unresolved question remains; avoid enlarging fixed H3 fixture. Human decisions remain M1 closure, comparator/protocol/license and supported execution boundary.
