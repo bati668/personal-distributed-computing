@@ -6842,6 +6842,26 @@
       ],
       "screened_on": "2027-01-01",
       "independently_reproduced": false
+    },
+    {
+      "id": "P353",
+      "title": "SessionStore: A Session-Aware Datastore for the Edge",
+      "year": 2020,
+      "authors_as_recorded": "Seyed Hossein Mortazavi, Mohammad Salehe, Bharath Balasubramanian, Eyal de Lara, Shankaranarayanan Puzhavakath Narayanan",
+      "doi": "10.1109/ICFEC50348.2020.00014",
+      "doi_verification": "printed_conference_paper_confirmed",
+      "note_path": "literature/papers/p353-mortazavi-sessionstore-2020.md",
+      "evidence_path": "literature/evidence/2027-01-01-p353-sessionstore-reconciliation-vs-recovery.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.cs.toronto.edu/~mortazavi/papers/Sessionstore_Mortazavi.pdf",
+        "https://sysweb.cs.toronto.edu/publication_files/0000/0358/sessionstore.pdf",
+        "https://doi.org/10.1109/ICFEC50348.2020.00014",
+        "https://www.cs.toronto.edu/~mortazavi/"
+      ],
+      "screened_on": "2027-01-01",
+      "independently_reproduced": false
     }
   ]
 }
