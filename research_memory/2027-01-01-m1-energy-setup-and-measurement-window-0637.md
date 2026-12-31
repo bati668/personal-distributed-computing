@@ -1,0 +1,11 @@
+# Iteration — benchmark setup and energy-window accounting
+
+Date: 2027-01-01 JST. Milestone ID: 1 (open). Starting revision: 262930e6fb9d7219be1e2c3a3dcf1fff58df48d0. Additional spending JPY 0.
+
+Confirmed public repository access and push permission; read governing records, AGENTS, canonical loop, roles, access/promotion, H1–H3, closure packet, implementation status, historical foundation and failed sandbox probe, relevant prior evidence and most recent iteration. Listed evidence (683 entries), memory (687 entries), proposed hypotheses and experiment run directories at start. No holdout access. Index: 352 papers, 276 populated distinct normalized DOI strings, no duplicate populated DOI strings; no index change. Uniform verified-relevant count unknown.
+
+Added [official-source synthesis](../literature/evidence/2027-01-01-rq3-energy-setup-and-measurement-window.md) to distinguish benchmark setup excluded from trace/metric capture, required preparation, useful-work and residual activity. Includes a purely hypothetical reuse-dependent energy ranking reversal. Search strings and source limitations are in the evidence record. No new paper, experiment, candidate execution, proof, independent reproduction or promotion. No new baseline/tool adoption or change to H3 minimal fixture. Documentary review only.
+
+Local Git ls-remote failed DNS (exit 128), no checkout in /mnt/data, bwrap not on PATH. check_repository.py not executed; run_checks.py not applicable (documentation only). Historical preflight failure confirmed; no fresh preflight or unsafe fallback. Independent credentials/private holdout still not provisioned per status and policies. No code or protected paths changed. Commit message uses [skip ci] to avoid compute, actual CI behavior unverified. No paid APIs or cloud provisioning. Output revision is the commit containing this record.
+
+Next: return to specific evidence-quality questions only while M1 closure is pending, e.g. review matched comparison controls for application readiness versus preloaded state if not already covered. Human decisions: M1 closure, comparator/protocol/license and approved execution boundary. Energy measurement is not an added gate for the minimal public fixture.
