@@ -6783,6 +6783,26 @@
       ],
       "screened_on": "2026-12-31",
       "independently_reproduced": false
+    },
+    {
+      "id": "P350",
+      "title": "PSCloud: A Durable Context-Aware Personal Storage Cloud",
+      "year": 2013,
+      "authors_as_recorded": "Sobir Bazarbayev, Matti Hiltunen, Kaustubh Joshi, William H. Sanders, Richard Schlichting",
+      "doi": "10.1145/2524224.2524235",
+      "doi_verification": "institutional_publication_metadata_confirmed",
+      "note_path": "literature/papers/p350-bazarbayev-pscloud-2013.md",
+      "evidence_path": "literature/evidence/2026-12-31-p350-pscloud-vulnerability-window.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://www.perform.illinois.edu/Papers/USAN_papers/13BAZ02.pdf",
+        "https://perform.illinois.edu/papers/",
+        "https://perform.illinois.edu/people/sobir-bazarbayev/",
+        "https://doi.org/10.1145/2524224.2524235"
+      ],
+      "screened_on": "2026-12-31",
+      "independently_reproduced": false
     }
   ]
 }
