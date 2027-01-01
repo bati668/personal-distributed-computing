@@ -7031,6 +7031,25 @@
       ],
       "screened_on": "2027-01-02",
       "independently_reproduced": false
+    },
+    {
+      "id": "P363",
+      "title": "Scatter-Gather Live Migration of Virtual Machines",
+      "year": 2018,
+      "authors_as_recorded": "Umesh Deshpande, Danny Chan, Steven Chan, Kartik Gopalan, Nilton Bila",
+      "doi": "10.1109/TCC.2015.2481424",
+      "doi_verification": "publisher_publication_metadata_confirmed",
+      "note_path": "literature/papers/p363-deshpande-scatter-gather-2018.md",
+      "evidence_path": "literature/evidence/2027-01-02-p363-eviction-vs-migration-completion.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://www.computer.org/csdl/journal/cc/2018/01/07274710/13rRUxCitAB",
+        "https://kartikgopalan.github.io/publications/deshpande15scatter.pdf",
+        "https://doi.org/10.1109/TCC.2015.2481424"
+      ],
+      "screened_on": "2027-01-02",
+      "independently_reproduced": false
     }
   ]
 }
