@@ -1,0 +1,11 @@
+# Iteration — P184 fault injection and external-effect observation
+
+Date: 2027-01-01 JST. Milestone ID: 1 (open). Starting revision: `59e298a9e61d864b8896c5149cc917b95ace7f0c`. Additional spending JPY 0.
+
+Read pinned AGENTS, canonical loop, constitution/vision/questions/strategy/acceptance criteria/milestones, role/access/promotion policies, H1–H3, literature index, recent memory and evidence listings, M1 closure and fixed H3 handoff, implementation status, foundation execution and historical sandbox probe; listed proposed and public run directories. No holdout access. Index: 355 entries and distinct IDs, 277 distinct normalized nonempty DOIs; uniformly verified-relevant total unknown.
+
+Added [P184 targeted method audit](../literature/evidence/2027-01-01-p184-prehandler-failure-and-effect-oracle.md). Re-read proceedings and published PDF (printed pp. 279–280 visual inspection), then pinned upstream artifact. The inspected failure wrapper returns before the application handler. A reported pre-handler failure is not evidence for a post-commit lost response; latency aggregation is not a task-effect correctness oracle. Both prior P184 reviews checked to avoid duplicating storage-boundary work. No new work identity, index change, comparator adoption, or milestone promotion. No actual PDC experiment, proof, or independent reproduction; H1–H3 remain unvalidated. Existing public synthetic simulator and trace/statistics and bounded-state checks are historical infrastructure evidence only.
+
+Local git ls-remote failed DNS (exit 128); /mnt/data has no repository checkout; bwrap not on PATH. check_repository.py not executed; run_checks.py not applicable (documentation-only). No fresh isolation preflight or candidate execution; historical failure and independent evaluator/credential/holdout provisioning limitations remain. Workflow directory lookup at start revision returned 404; commit requests skip CI, actual CI not verified. No protected paths changed, paid API or cloud provisioning. Output revision is the commit containing this record.
+
+Next: audit a different indexed work for a specifically documented post-commit/lost-confirmation recovery test, without expanding the fixed H3 document fixture. Human decisions remain M1 closure, fixed H3 protocol/comparator/license and approved execution boundary; no direction, budget or criteria change.
