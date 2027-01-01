@@ -7110,6 +7110,26 @@
       ],
       "screened_on": "2027-01-02",
       "independently_reproduced": false
+    },
+    {
+      "id": "P367",
+      "title": "C2DN: How to Harness Erasure Codes at the Edge for Efficient Content Delivery",
+      "year": 2022,
+      "authors_as_recorded": "Juncheng Yang, Anirudh Sabnis, Daniel S. Berger, K. V. Rashmi, Ramesh K. Sitaraman",
+      "doi": null,
+      "doi_verification": "not_listed_in_usenix_publication_metadata_or_dblp",
+      "note_path": "literature/papers/p367-yang-c2dn-2022.md",
+      "evidence_path": "literature/evidence/2027-01-02-p367-coded-cache-cost-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/nsdi22/presentation/yang-juncheng",
+        "https://www.usenix.org/system/files/nsdi22-paper-yang_juncheng.pdf",
+        "https://dblp.org/rec/conf/nsdi/YangSBRS22",
+        "https://github.com/Thesys-lab/C2DN"
+      ],
+      "screened_on": "2027-01-02",
+      "independently_reproduced": false
     }
   ]
 }
