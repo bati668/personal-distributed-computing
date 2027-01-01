@@ -1,0 +1,11 @@
+# Iteration — Output latency observation during partial failures
+
+Date: 2027-01-01 JST (23:29 start). Milestone ID: 1 (open). Starting revision: d6477f1dac8e90d4392b96be4548df1ee4a24ebb. Additional spending JPY 0.
+
+Verified main head and pull/push permissions; read AGENTS, canonical loop, vision/questions/strategy, constitution, criteria, milestones, roles/access/promotion, H1–H3, implementation status, foundation record and historical sandbox probe, M1 closure and fixed H3 handoff, prior P358 evidence and memory. Inspected index and relevant directory listings, including four historical experiment run folders. No read under evaluation/holdout.
+
+Added [P359](../literature/papers/p359-van-dongen-fault-recovery-2021.md) and [method evidence](../literature/evidence/2027-01-01-p359-output-latency-observation-bias.md) on the fixed-capacity stream recovery study. 359 distinct screened works, 280 populated normalized DOI strings (280 distinct); uniformly verified relevant count unknown. Primary PDF text and six page images inspected. Table 4 distinguishes output downtime, total recovery and peak output latency. Section VI explains why halted partitions do not contribute latency samples until recovery. No independent variation of input rate and replacement capacity established. No experiment, formal proof, independent reproduction, candidate execution, baseline/license adoption, status change or promotion. H1–H3 unchanged.
+
+Local /mnt/data has no checkout; git ls-remote failed DNS (exit 128); bwrap absent from PATH. check_repository.py not executed; run_checks.py not applicable to documentation-only changes. Historical preflight failure and absent independent environment/credentials/private holdout remain, not re-tested. Workflow directory returned 404; commit requests [skip ci], actual CI behavior not established. No paid APIs, cloud provisioning, protected-file change or major publication. Output revision is the commit containing this record.
+
+Next: targeted inspection of OSPBench's cited peak-throughput workload and whether capacity and external arrival rates are separately controlled, preserving distinction from fault trials. Human decisions remain M1 closure, fixed H3 protocol, comparator/license, safe execution boundary. M0–M2 unchanged.
