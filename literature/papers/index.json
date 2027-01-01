@@ -6994,6 +6994,25 @@
       ],
       "screened_on": "2027-01-02",
       "independently_reproduced": false
+    },
+    {
+      "id": "P361",
+      "title": "Influencing Factors in the Scalability of Distributed Stream Processing Jobs",
+      "year": 2021,
+      "authors_as_recorded": "Giselle van Dongen, Dirk Van den Poel",
+      "doi": "10.1109/ACCESS.2021.3102645",
+      "doi_verification": "institutional_publication_metadata_and_version_of_record_pdf",
+      "note_path": "literature/papers/p361-van-dongen-scaling-factors-2021.md",
+      "evidence_path": "literature/evidence/2027-01-02-p361-capacity-layout-and-startup-headroom.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://biblio.ugent.be/publication/8724511",
+        "https://backoffice.biblio.ugent.be/download/8724511/8724513",
+        "https://doi.org/10.1109/ACCESS.2021.3102645"
+      ],
+      "screened_on": "2027-01-02",
+      "independently_reproduced": false
     }
   ]
 }
