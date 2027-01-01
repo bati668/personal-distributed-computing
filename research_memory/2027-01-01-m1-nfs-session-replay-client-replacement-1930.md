@@ -1,0 +1,11 @@
+# Iteration — NFS session replay and client replacement
+
+Date: 2027-01-01 JST. Milestone ID: 1 (open). Starting revision: `0230a0506878e99082860d35b2132154aeb5dfb4`. Additional spending JPY 0.
+
+Read pinned AGENTS, canonical loop, vision/questions/strategy/constitution/acceptance/milestones, role/access/promotion policies, H1–H3, literature index, recent P356 iteration and evidence, evidence/memory/proposed/public-run listings, M1 closure, fixed H3 handoff, implementation status, foundation record and historical sandbox probe. No holdout access. Index: 356 screened works and 278 distinct normalized nonempty DOI strings; no duplicate populated DOI string. Uniform verified-relevant count unknown. No new paper or index change.
+
+[New standards evidence](../literature/evidence/2027-01-01-rq2-nfs-session-replay-vs-client-replacement.md) addresses the previous iteration's durable operation identity question: NFSv4.1 distinguishes replay across connections from session loss and client replacement. Existing RIFL evidence covers related lease/identity issues, so the bounded task was shifted to RFC 8881 rather than repeating P028. Standards text, conditional reasoning and source review only; no new experimental result, independent reproduction, formal proof, comparator selection or promotion. Fixed H3 protocol unchanged.
+
+Local Git ls-remote failed DNS (exit 128); /mnt/data empty of checkout and bwrap not on PATH. check_repository.py not run; run_checks.py not applicable (documentation only). No new isolation preflight or candidate execution. Historical candidate preflight failure and unprovisioned independent evaluator/credentials/private holdout remain unresolved. Workflow directory lookup at starting revision returned 404; skip-CI requested, actual CI behavior unverified. No protected-path edits, paid API or cloud provisioning. Output revision is the commit containing this record.
+
+Next bounded task: inspect published evidence on the cost of maintaining/reconstructing client replay metadata, or a relevant implementation's persistent-session support without execution, avoiding repeated general identity/lease reviews. Human decisions remain M1 closure and H3 protocol/comparator/license and safe execution boundary.
