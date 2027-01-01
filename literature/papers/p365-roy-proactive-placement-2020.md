@@ -1,0 +1,3 @@
+# P365 — AI-enabled mobile multimedia service instance placement scheme in mobile edge computing
+
+Roy et al., Computer Networks 182 (2020), article 107573. DOI: [10.1016/j.comnet.2020.107573](https://doi.org/10.1016/j.comnet.2020.107573). Bibliography confirmed by [University of Dhaka](https://www.du.edu.bd/faculty/faculty_details/CSE/76909). Access: 2027-01-02 JST; publication-format HTML transcription and author manuscript text, not verified PDF. See [method and limitations](../evidence/2027-01-02-p365-predictive-replica-cost-proxy.md). Relevant to RQ2/H2: predicted-path replica placement under cost and capacity limits is prior art. CloudSim model, not physical migration measurements. No reproduction or adoption; no novel PDC claim.

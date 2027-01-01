@@ -7069,6 +7069,26 @@
       ],
       "screened_on": "2027-01-02",
       "independently_reproduced": false
+    },
+    {
+      "id": "P365",
+      "title": "AI-enabled mobile multimedia service instance placement scheme in mobile edge computing",
+      "year": 2020,
+      "authors_as_recorded": "Palash Roy, Sujan Sarker, Md. Abdur Razzaque, Mohammad Mehedi Hassan, Salman A. AlQahtani, Gianluca Aloi, Giancarlo Fortino",
+      "doi": "10.1016/j.comnet.2020.107573",
+      "doi_verification": "institutional_publication_metadata_and_publication_format_text",
+      "note_path": "literature/papers/p365-roy-proactive-placement-2020.md",
+      "evidence_path": "literature/evidence/2027-01-02-p365-predictive-replica-cost-proxy.md",
+      "evidence_entry": 1,
+      "evidence_depth": "publication_format_text_relevant_sections_pdf_not_verified",
+      "source_urls": [
+        "https://www.du.edu.bd/faculty/faculty_details/CSE/76909",
+        "https://www.academia.edu/88478059/AI_enabled_mobile_multimedia_service_instance_placement_scheme_in_mobile_edge_computing",
+        "https://www.researchgate.net/publication/344160712_AI-enabled_Mobile_Multimedia_Service_Instance_Placement_Scheme_in_Mobile_Edge_Computing",
+        "https://doi.org/10.1016/j.comnet.2020.107573"
+      ],
+      "screened_on": "2027-01-02",
+      "independently_reproduced": false
     }
   ]
 }
