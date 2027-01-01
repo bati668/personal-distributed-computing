@@ -7013,6 +7013,24 @@
       ],
       "screened_on": "2027-01-02",
       "independently_reproduced": false
+    },
+    {
+      "id": "P362",
+      "title": "Megaphone: Latency-conscious state migration for distributed streaming dataflows",
+      "year": 2019,
+      "authors_as_recorded": "Moritz Hoffmann, Andrea Lattuada, Frank McSherry, Vasiliki Kalavri, John Liagouris, Timothy Roscoe",
+      "doi": "10.14778/3329772.3329777",
+      "doi_verification": "version_of_record_pdf",
+      "note_path": "literature/papers/p362-hoffmann-megaphone-2019.md",
+      "evidence_path": "literature/evidence/2027-01-02-p362-migration-granularity-and-transient-capacity.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.vldb.org/pvldb/vol12/p1002-hoffmann.pdf",
+        "https://doi.org/10.14778/3329772.3329777"
+      ],
+      "screened_on": "2027-01-02",
+      "independently_reproduced": false
     }
   ]
 }
