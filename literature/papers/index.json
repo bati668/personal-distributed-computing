@@ -6975,6 +6975,25 @@
       ],
       "screened_on": "2027-01-01",
       "independently_reproduced": false
+    },
+    {
+      "id": "P360",
+      "title": "Evaluation of Stream Processing Frameworks",
+      "year": 2020,
+      "authors_as_recorded": "Giselle van Dongen, Dirk Van den Poel",
+      "doi": "10.1109/TPDS.2020.2978480",
+      "doi_verification": "institutional_and_publisher_publication_metadata_confirmed",
+      "note_path": "literature/papers/p360-van-dongen-stream-processing-evaluation-2020.md",
+      "evidence_path": "literature/evidence/2027-01-02-p360-ospbench-startup-backlog.md",
+      "evidence_entry": 1,
+      "evidence_depth": "preprint_full_text_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://biblio.ugent.be/publication/8661077",
+        "https://doi.org/10.1109/TPDS.2020.2978480",
+        "https://www.researchgate.net/profile/Giselle-Van-Dongen/publication/339731660_Evaluation_of_Stream_Processing_Frameworks/links/5fd27e7ea6fdcc697bf6f8d4/Evaluation-of-Stream-Processing-Frameworks.pdf"
+      ],
+      "screened_on": "2027-01-02",
+      "independently_reproduced": false
     }
   ]
 }
