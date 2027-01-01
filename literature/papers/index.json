@@ -6862,6 +6862,25 @@
       ],
       "screened_on": "2027-01-01",
       "independently_reproduced": false
+    },
+    {
+      "id": "P354",
+      "title": "Rethinking Process Snapshots for Near-Warm Serverless Cold Starts",
+      "year": 2026,
+      "authors_as_recorded": "Ben Holmes, Baltasar Dinis, Lana Honcharuk, Adam Belay, Joshua Fried",
+      "doi": null,
+      "doi_verification": "not_found_in_proceedings_or_bibliographic_search",
+      "note_path": "literature/papers/p354-holmes-spice-2026.md",
+      "evidence_path": "literature/evidence/2027-01-01-p354-spice-snapshot-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/osdi26/presentation/holmes",
+        "https://www.usenix.org/system/files/osdi26-holmes.pdf",
+        "https://dblp.org/rec/conf/osdi/HolmesDHBF26"
+      ],
+      "screened_on": "2027-01-01",
+      "independently_reproduced": false
     }
   ]
 }
