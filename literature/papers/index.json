@@ -6918,6 +6918,25 @@
       ],
       "screened_on": "2027-01-01",
       "independently_reproduced": false
+    },
+    {
+      "id": "P357",
+      "title": "Reliable State Machines: A Framework for Programming Reliable Cloud Services",
+      "year": 2019,
+      "authors_as_recorded": "Suvam Mukherjee, Nitin John Raj, Krishnan Govindraj, Pantazis Deligiannis, Chandramouleswaran Ravichandran, Akash Lal, Aseem Rastogi, Raja Krishnaswamy",
+      "doi": "10.4230/LIPIcs.ECOOP.2019.18",
+      "doi_verification": "publisher_metadata_and_proceedings_pdf",
+      "note_path": "literature/papers/p357-mukherjee-reliable-state-machines-2019.md",
+      "evidence_path": "literature/evidence/2027-01-01-p357-rsm-persistence-cost-and-reconstruction.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ECOOP.2019.18",
+        "https://drops.dagstuhl.de/storage/00lipics/lipics-vol134-ecoop2019/LIPIcs.ECOOP.2019.18/LIPIcs.ECOOP.2019.18.pdf",
+        "https://doi.org/10.4230/LIPIcs.ECOOP.2019.18"
+      ],
+      "screened_on": "2027-01-01",
+      "independently_reproduced": false
     }
   ]
 }

@@ -1,0 +1,11 @@
+# Iteration — RSM persistence cost and reconstruction
+
+Date: 2027-01-01 JST (20:38). Milestone ID: 1 (open). Starting revision: `1bded70ba19e9932330e839375a49c469028f3d8`. Additional spending JPY 0.
+
+Read pinned AGENTS, canonical loop, constitution/vision/questions/strategy/acceptance/milestones, roles/access/promotion, H1–H3, literature index, recent NFS evidence and memory, evidence/memory/proposed/run directory listings, M1 closure and fixed H3 handoff, implementation status, foundation execution and historical sandbox probe. No holdout access. Directory fetch_file attempts were unsupported; listings succeeded using contents endpoints. No workflow directory found (404); [skip ci] requested, actual CI behavior not verified.
+
+Added one distinct peer-reviewed work P357, [paper record](../literature/papers/p357-mukherjee-reliable-state-machines-2019.md) and [method review](../literature/evidence/2027-01-01-p357-rsm-persistence-cost-and-reconstruction.md). Index 356 -> 357 screened works, 278 -> 279 distinct populated DOI strings, no duplicate populated DOI strings. Uniform verified-relevant count remains unknown. The bounded task follows the preceding NFS study by inspecting measured ongoing persistence cost and the unmeasured reconstruction boundary rather than repeating RIFL. New paper is included for direct relevance, not to inflate counts. Literature only, no scientific experiment, independent reproduction, formal proof, candidate execution, promotion or adopted comparator. H1–H3 unchanged.
+
+Local git ls-remote DNS failure (exit 128); /mnt/data had no checkout and bwrap not on PATH. check_repository.py not executed, run_checks.py not applicable (documentation only). No new isolation probe; historical failure and lack of independent credentials/private holdout remain. No paid API, cloud provisioning or protected-path edits. Output revision is the commit containing this record.
+
+Next bounded task: examine a prior work measuring the reconstruction cost itself as the number of persisted operations grows, without conflating fault-free messaging latency and recovery; prefer existing indexed evidence and avoid new counting for its own sake. Human decisions remain M1 closure, fixed H3 protocol, comparator/licensing and safe execution boundary.
