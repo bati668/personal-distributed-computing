@@ -6937,6 +6937,25 @@
       ],
       "screened_on": "2027-01-01",
       "independently_reproduced": false
+    },
+    {
+      "id": "P358",
+      "title": "StreamScope: Continuous Reliable Distributed Processing of Big Data Streams",
+      "year": 2016,
+      "authors_as_recorded": "Wei Lin, Haochuan Fan, Zhengping Qian, Junwei Xu, Sen Yang, Jingren Zhou, Lidong Zhou",
+      "doi": null,
+      "doi_verification": "not_listed_in_usenix_metadata_or_dblp",
+      "note_path": "literature/papers/p358-lin-streamscope-2016.md",
+      "evidence_path": "literature/evidence/2027-01-01-p358-streamscope-recovery-vs-catch-up.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.usenix.org/conference/nsdi16/technical-sessions/presentation/lin",
+        "https://www.cs.ubc.ca/~andy/538w-2016/papers/nsdi16-paper-lin-wei.pdf",
+        "https://dblp.org/rec/conf/nsdi/LinFQXYZZ16.html"
+      ],
+      "screened_on": "2027-01-01",
+      "independently_reproduced": false
     }
   ]
 }
