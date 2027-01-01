@@ -1,0 +1,11 @@
+# Iteration — WAN evacuation with prepositioned storage
+
+Date: 2027-01-02 JST (04:35 start). Milestone ID: 1 (open). Starting revision: 7aafd3462195e76d7257dd62304c088b3013a5f1. Additional spending: JPY 0.
+
+Read main, AGENTS, loop, vision, questions, strategy, constitution, milestones, acceptance criteria, roles, access and promotion policies, H1–H3, implementation status, foundation record and actual historical sandbox probe, run directory listing, M1 closure record, previous P363 evidence/memory, and the complete starting index. No holdout access. Selected a bounded counterexample follow-up to the previous iteration, not corpus expansion for its own sake.
+
+Added [P364](../literature/papers/p364-hirofuchi-wan-storage-migration-2013.md), [evidence](../literature/evidence/2027-01-02-p364-wan-prepositioning-cost.md), and [provisional gap](../literature/research_gaps/2027-01-02-rq2-prepositioning-amortization.md). Index now 364 screened distinct works, 285 distinct populated normalized DOI strings; uniformly verified relevant count unknown. Primary publisher metadata and indexed PDF text retrieved; direct PDF/author copy and two screenshot attempts failed. Prepositioned VM storage provides strong counterevidence to novelty based on short triggered migration; lifecycle and abrupt-loss costs remain open. No experiment, proof, independent reproduction, adoption or promotion; H1–H3 remain unvalidated.
+
+Local /mnt/data had no checkout; git ls-remote failed DNS (exit 128); bwrap absent from PATH. check_repository.py not executed, run_checks.py not applicable (records only). No fresh isolation preflight or candidate execution; historical failure and absent independent evaluator/holdout unchanged. Workflow directory fetch returned 404; skip CI requested, actual CI behavior unverified. No paid API, cloud provisioning, protected-path change or major claim. Output revision is the commit containing this record.
+
+Next: investigate amortized cost of prepositioning to multiple possible destinations, including unused replicas and prediction errors, as a targeted H2 counterexample. Human decisions: M1 closure, H3 protocol, comparator/license and supported independent execution boundary remain pending.

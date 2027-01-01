@@ -7050,6 +7050,25 @@
       ],
       "screened_on": "2027-01-02",
       "independently_reproduced": false
+    },
+    {
+      "id": "P364",
+      "title": "A WAN-Optimized Live Storage Migration Mechanism toward Virtual Machine Evacuation upon Severe Disasters",
+      "year": 2013,
+      "authors_as_recorded": "Takahiro Hirofuchi, Mauricio Tsugawa, Hidemoto Nakada, Tomohiro Kudoh, Satoshi Itoh",
+      "doi": "10.1587/transinf.E96.D.2663",
+      "doi_verification": "publisher_publication_metadata_confirmed",
+      "note_path": "literature/papers/p364-hirofuchi-wan-storage-migration-2013.md",
+      "evidence_path": "literature/evidence/2027-01-02-p364-wan-prepositioning-cost.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.jstage.jst.go.jp/article/transinf/E96.D/12/E96.D_2663/_article",
+        "https://www.jstage.jst.go.jp/article/transinf/E96.D/12/E96.D_2663/_pdf#page=7",
+        "https://doi.org/10.1587/transinf.E96.D.2663"
+      ],
+      "screened_on": "2027-01-02",
+      "independently_reproduced": false
     }
   ]
 }
