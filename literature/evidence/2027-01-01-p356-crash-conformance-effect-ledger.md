@@ -1,0 +1,23 @@
+# P356 — Consumer acknowledgment loss and application-level effect evidence
+
+Date: 2027-01-01 JST. Milestone ID: 1. Starting revision: `8e601bf4d1b795cd7ae575caf22db379fd987101`. JPY 0. Literature inspection, not a PDC experiment.
+
+## 1. Source selection and access
+
+Search queries: RIFL exactly once RPC evaluation; exactly once crash after commit before response fault injection evaluation paper workflows Olive Beldi; distributed systems paper "lost response" fault injection exactly once evaluation; "Delivery Guarantees as a System Property" Har DOI. RIFL is already P028; its Figure 2 is an illustrative history, not by itself an experiment. Multiple existing RIFL and Beldi evidence records were visible, so the targeted question was pursued using this newly located journal article instead of another review of their design. Compared title and DOI against the 355-work starting index; no match. Search was targeted, not exhaustive.
+
+Har, Amouri and Bütün, Delivery Guarantees as a System Property: A Crash-Conformance Study of Transactional Outbox and Inbox Libraries for Microservices, Future Internet 2027, 19(1), 13, published 25 December 2026. [Publisher HTML](https://www.mdpi.com/1999-5903/19/1/13) and [DOI](https://doi.org/10.3390/fi0004756124) agree. Access: relevant published HTML sections and tables, not an artifact audit. The artifact reported in the data availability section (https://doi.org/10.5281/zenodo.24441360) and direct Zenodo record were inaccessible through the available web retrieval; no claims about its contents, license or executability. The article is provisionally included for the external-effect observation method. No exhaustive semantic deduplication of the corpus.
+
+## Method and observations reported by authors
+
+Sections 4.4–4.8, 5.7, 6.3, 7 and Tables 4–5: application termination/restart is triggered by a protocol-aware proxy, including consumer acknowledgment or offset-commit requests. The default variant withholds the matching frame before terminating the process; a separate variant forwards it first. This directly addresses loss of downstream confirmation at a broker boundary, not arbitrary HTTP tool success or proof that every matched acknowledgment follows a durable application commit.
+
+Protocol 1 schedules five runs per cell with seeds 1–5. The ordinary crash-point schedule specifies 1,000 orders and ten triggers per run, with exceptions. Hardware varies by arm (arm64 shared CPU VM versus x86-64 for SQL Server). The source reports repeated effects in every acknowledgment-point run of MassTransit with inbox disabled; with inbox enabled, MassTransit, Wolverine and NServiceBus have no observed duplicate at this point, while expired retention-window conditions produce duplicates in all five runs for each. These are configuration-specific source reports, not independently audited counts or population rates.
+
+The authors assess business outcomes using committed source orders and consumer effect rows. Missing effects require drainage of automatic work; repeated and unexpected effects are separately observable. This is a stronger observation than queue length or successful RPC count alone. An error queue may include an order that has already taken effect, so replaying the entire queue without reconciliation is not automatically correct. See sections 4.7–4.8, 5.7 and 6.3.
+
+## Relevance, limits and competing explanation
+
+For future external-effect workloads, compare durable logical-operation identities and authoritative outcomes independently of an execution host's status. Distinguish not-yet-observed, failed automatic delivery, manual recovery, and duplicate application effects; do not classify an unresolved timeout as definitive loss. A useful follow-up question is whether existing inbox/outbox and sufficiently durable operation identity already cover the intended PDC handoff, making a new mechanism unnecessary.
+
+The paper tests selected message-processing configurations, not arbitrary third-party services, wearable/phone mobility, malicious hosts, complete destruction of independent authoritative storage or the approved PDC fixture. TLS is disabled for PostgreSQL proxy inspection; repeated kills within a run are dependent; the authors caution about sparse run-level samples and censored drains. No inference that zero observed failures implies safety. No independent data analysis or code execution. No novel claim, change to H2/H3, new numerical gate, comparator adoption, or expansion of fixed H3 M0–M2 document workload. See [previous P184 audit](2027-01-01-p184-prehandler-failure-and-effect-oracle.md) for the different pre-handler failure boundary.

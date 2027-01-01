@@ -6900,6 +6900,24 @@
       ],
       "screened_on": "2027-01-01",
       "independently_reproduced": false
+    },
+    {
+      "id": "P356",
+      "title": "Delivery Guarantees as a System Property: A Crash-Conformance Study of Transactional Outbox and Inbox Libraries for Microservices",
+      "year": 2027,
+      "authors_as_recorded": "Serhat Har, Amar Amouri, İsmail Bütün",
+      "doi": "10.3390/fi0004756124",
+      "doi_verification": "publisher_metadata_and_doi_redirect",
+      "note_path": "literature/papers/p356-har-crash-conformance-2027.md",
+      "evidence_path": "literature/evidence/2027-01-01-p356-crash-conformance-effect-ledger.md",
+      "evidence_entry": 1,
+      "evidence_depth": "full_text_relevant_sections",
+      "source_urls": [
+        "https://www.mdpi.com/1999-5903/19/1/13",
+        "https://doi.org/10.3390/fi0004756124"
+      ],
+      "screened_on": "2027-01-01",
+      "independently_reproduced": false
     }
   ]
 }
