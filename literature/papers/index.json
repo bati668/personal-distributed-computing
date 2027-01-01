@@ -7089,6 +7089,27 @@
       ],
       "screened_on": "2027-01-02",
       "independently_reproduced": false
+    },
+    {
+      "id": "P366",
+      "title": "EdgStr: Automating Client-Cloud to Client-Edge-Cloud Transformation",
+      "year": 2024,
+      "authors_as_recorded": "Kijin An, Eli Tilevich",
+      "doi": "10.1109/ICDCS60910.2024.00061",
+      "doi_verification": "bibliographic_secondary_metadata_reported_resolver_unavailable",
+      "note_path": "literature/papers/p366-an-edgstr-2024.md",
+      "evidence_path": "literature/evidence/2027-01-02-p366-edge-replica-maintenance.md",
+      "evidence_entry": 1,
+      "evidence_depth": "author_manuscript_relevant_sections_conference_metadata",
+      "source_urls": [
+        "https://people.cs.vt.edu/tilevich/papers/ICDCS2024_EdgStr.pdf",
+        "https://icdcs2024.icdcs.org/accepted-papers/",
+        "https://dblp.org/db/conf/icdcs/icdcs2024.html",
+        "https://www.researchgate.net/publication/383322585_EdgStr_Automating_Client-Cloud_to_Client-Edge-Cloud_Transformation",
+        "https://doi.org/10.1109/ICDCS60910.2024.00061"
+      ],
+      "screened_on": "2027-01-02",
+      "independently_reproduced": false
     }
   ]
 }

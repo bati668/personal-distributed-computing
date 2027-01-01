@@ -1,0 +1,17 @@
+# P366 — Measured replica maintenance and network trade-offs
+
+Date: 2027-01-02 JST. Milestone ID: 1. Starting revision: a76fee700d754bfe6e9164d2f8790689e163b141. Additional spending: JPY 0.
+
+## Search and selection
+
+Queries: "edge proactive replica migration measurements"; "Frangoudis Ksentini service migration replication 2018 pdf cost"; "edge state migration replica synchronization testbed measured bytes pre replication edge cloud"; "EdgStr Automating Client Cloud Edge ICDCS 2024 DOI"; "10.1109/ICDCS60910.2024.00061 IEEE EdgStr"; "dblp EdgStr An Tilevich ICDCS 2024". Targeted search, not exhaustive systematic retrieval. Frangoudis/Ksentini is an analytical lead, not counted. Selected EdgStr for measured traffic and energy rather than another placement proxy. No normalized title or DOI match in the pinned 365-work index. No distinct version counted.
+
+Sources: [author manuscript](https://people.cs.vt.edu/tilevich/papers/ICDCS2024_EdgStr.pdf), [accepted papers](https://icdcs2024.icdcs.org/accepted-papers/), [DBLP proceedings](https://dblp.org/db/conf/icdcs/icdcs2024.html), [secondary DOI metadata](https://www.researchgate.net/publication/383322585_EdgStr_Automating_Client-Cloud_to_Client-Edge-Cloud_Transformation). Direct DOI and DBLP individual record access failed; publisher version and code license unverified. PDF images 7, 9, 10 inspected.
+
+## Extraction (author results, not PDC measurements)
+
+Section IV-B–E, Table II and Figures 6, 9–10: Node.js services, desktop i7-7700 cloud stand-in, Raspberry Pi 3/4 edge, Android Snapdragon 616 client. Emulated WAN 100–1000 Kbps and 100–1000 ms latency; cluster uses two Pi 3 and two Pi 4, 10–300 requests/s. Independent repetition count unclear. Regression tests report 42/42 matching responses after reset between calls. The authors report up to 12.96% energy reduction when lowering active replicas from four toward one, with a slight latency penalty, using a digital power meter and low-power mode (not physical shutdown). For f-objdet, Table II reports 2280 KB/request original WAN and zero reported edge synchronization WAN, while favorable-network latency rises from 393 to 4830 ms. The zero excludes deployment and LAN traffic; it is not a whole-lifecycle saving. Section IV-F assumes cloud-side failure handling after redirection. Eventual consistency is a prerequisite, not a general correctness guarantee.
+
+## PDC implications and unresolved gap
+
+A comparison should distinguish initial preparation, ongoing synchronization traffic, standby energy/storage time, triggered migration and failure recovery, including unused copies. The observed per-invocation traffic and aggregate cluster energy are different denominators; neither establishes the complete cost of geographically dispersed unused state replicas. This study does not establish loss of a borrowed host during a disconnected task, durable external effects, arbitrary runtime migration, or equivalent knowledge-work semantics. The existing H2 could be challenged if the total costs or slower execution offset savings from selective state replication. H3 also needs a separate cloud-unavailable failure condition. Existing CRDT replication and elastic activation are competitors, not novelty. No change to approved metrics, hypothesis text, comparison baselines or criteria. No new experiment, proof, validation or reproduction. Raw data, software license and execution feasibility not verified.
