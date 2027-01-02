@@ -1,0 +1,11 @@
+# Iteration — Activity progress checkpoints versus operation receipts
+
+Date: 2027-01-02 JST (23:33 start). Milestone ID: 1 (open). Starting revision: 22401d416e6414b746595e635473b7df4814d459. Additional spending: JPY 0.
+
+Read pinned AGENTS, canonical loop, constitution, vision/questions/strategy, acceptance criteria, milestones, roles, access/promotion policy, implementation status, full literature index, H1–H3, latest memory and evidence, M1 closure packet, relevant prior work, foundation execution record and sandbox probe. Directory listings for proposed hypotheses, research_memory and experiments/runs failed; known individual records retrieved instead. No holdout read.
+
+Added [targeted evidence](../literature/evidence/2027-01-02-rq2-activity-heartbeat-progress-vs-receipt.md) in commit 0489bfda8aa8b3d5231321ea8843523404a97941. Current official Temporal HTML, RFC 8881 and existing P184 original PDF (page index 3 visually checked) clarify latest progress vs authoritative receipt and heartbeat throttling; the illustrative failure history and arithmetic are reasoning, not experiments. Overlap checked against related prior records but full history deduplication not established. 374 indexed works, 293 distinct populated DOI strings; zero added, no index change. Uniform verified-relevant count unknown. H1–H3 unvalidated; no independent reproduction, formal proof, code change or promotion.
+
+Local git ls-remote failed DNS (exit 128); /mnt/data had no checkout and bubblewrap was not on PATH. check_repository.py not executed, run_checks.py not applicable, isolation probe not rerun; no candidate execution. Historical recorded sandbox failure and unprovisioned evaluator/holdout remain unchanged. No paid API, cloud provisioning, code installation or artifact adoption. Documentation commits request CI skip. Output revision is the commit containing this entry.
+
+Next: subject to M1 remaining open, examine whether an application can recover a partially applied batch with noncontiguous completion and bounded per-item receipt retention; check prior records first. No changes to fixed H3 fixture. Human decisions remain M1 closure, H3 protocol/comparator/license and independent evaluation isolation. No approval inferred.
