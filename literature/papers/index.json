@@ -7130,6 +7130,26 @@
       ],
       "screened_on": "2027-01-02",
       "independently_reproduced": false
+    },
+    {
+      "id": "P368",
+      "title": "Scalable and Accurate Causality Tracking for Eventually Consistent Stores",
+      "year": 2014,
+      "authors_as_recorded": "Paulo Sérgio Almeida, Carlos Baquero, Ricardo Gonçalves, Nuno Preguiça, Victor Fonte",
+      "doi": "10.1007/978-3-662-43352-2_6",
+      "doi_verification": "publisher_metadata_confirmed",
+      "note_path": "literature/papers/p368-almeida-dvv-sets-2014.md",
+      "evidence_path": "literature/evidence/2027-01-02-p368-client-server-causality-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "author_manuscript_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-662-43352-2_6",
+        "https://members.loria.fr/CIgnat/files/replication/CausalityTracking.pdf",
+        "https://cbaquero.github.io/web/papers/dotted-version-vectors/",
+        "https://arxiv.org/abs/1011.5808"
+      ],
+      "screened_on": "2027-01-02",
+      "independently_reproduced": false
     }
   ]
 }

@@ -1,0 +1,9 @@
+# Iteration — client/server identity and causal metadata
+
+Date: 2027-01-02 JST (10:30 start). Milestone ID: 1 (open). Starting revision: 78f9610b68710b9a2e9d94cc003fd9d08daff3bd. Additional spending JPY 0.
+
+Verified main and read AGENTS, canonical loop, constitution, vision/questions/strategy, criteria, milestones, roles, access/promotion policies, H1–H3, implementation status, historical foundation and sandbox execution records, previous memory, closure record, full index, P157/P280 notes and related evidence. Directory requests for research_memory, hypotheses/proposed and experiments/runs failed; known individual records were retrieved. No holdout contents accessed. [Evidence](../literature/evidence/2027-01-02-p368-client-server-causality-boundary.md) and [P368](../literature/papers/p368-almeida-dvv-sets-2014.md) record the selected DAIS 2014 work, manuscript pages and limits. Index grows from 367 to 368 screened works (287 to 288 distinct populated normalized DOI strings); verified-relevant count remains unknown. Client-ID avoidance does not imply replica retirement or durable custody; no new scientific experiment, reproduction, proof, promotion or candidate execution.
+
+Local checkout unavailable; git ls-remote failed DNS (128); bwrap not in PATH. Repository checker unexecuted; run_checks not applicable (literature only); no fresh sandbox probe. Historical evaluator credentials/holdout not provisioned. Workflow directory lookup 404; commit requests CI skip, actual CI not known at authoring. No paid APIs or compute. Output revision is the commit containing this record if main update succeeds.
+
+Next: avoid duplicating prior churn reviews; examine handoff counters only for durable retirement assumptions or prioritize M1 closure and fixed-version H3 protocol decisions. Human decisions unchanged: M1 closure, comparator/license, fixed-version protocol, safe independent evaluation. No protected paths modified or major claim.
