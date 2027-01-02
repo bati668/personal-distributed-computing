@@ -1,0 +1,11 @@
+# Iteration — Remote backing-store and loss boundary
+
+Date: 2027-01-02 JST (18:31 start). Milestone ID: 1 (open). Starting revision: 03a28512246a7d0e22b76eeda9d8f8d43e4d3198. Additional spending JPY 0.
+
+Main and push access confirmed. Read AGENTS, canonical loop, SSOT constitution/vision/questions/strategy/acceptance/milestones, roles/access/promotion, H1–H3, implementation status, index, recent memory directory and latest FaaSnap entry, experiments and runs directory, foundation execution and historical sandbox probe, M1 closure and fixed H3 handoff. No holdout read. Starting index: 371 screened works, 291 unique populated normalized DOI strings, no duplicate populated DOI strings. Added P372 Hydra FAST 2022 (published DOI unconfirmed, null); arXiv prior version not counted. [Paper](../literature/papers/p372-lee-hydra-2022.md) and [evidence](../literature/evidence/2027-01-02-p372-remote-backing-loss-boundary.md). Reinspected P371 §6.7. Four PDF pages visually inspected. Expected resulting index 372 works, 291 populated unique DOI strings; pre-write in-memory guard confirms all existing entries unchanged. Uniform verified relevance unknown.
+
+Source reports Hydra partial remote failure read p99 9.8 us versus 82.4 us SSD backup, and explicitly excludes local-network failure. FaaSnap EBS performance comparison tests reachable storage, not total source loss. No PDC experiment, formal proof, independently reproduced result, or promotion. H1–H3 remain proposed. No changes to SSOTs, evaluation, harness, baselines or hypotheses. No code execution or cloud provisioning, paid API, or package install.
+
+Local git ls-remote failed DNS (exit 128); no checkout, check_repository.py not run. bwrap absent from PATH; historical sandbox probe failure not rerun. run_checks.py not applicable, no code changes. Public synthetic runs and finite-state checks remain infrastructure evidence; independent credentials/environment and private holdout not provisioned. Documentation-only commit requests CI skip to avoid compute; workflow state to be verified separately. Output revision is the commit containing this entry.
+
+Next: examine transient memory lease/revocation versus durable custody using Memtrade or equivalent, only if not duplicating the index; prioritize M1 closure and existing H3 protocol/comparator/licensing decisions. No human approval inferred.
