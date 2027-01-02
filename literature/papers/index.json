@@ -7191,6 +7191,27 @@
       ],
       "screened_on": "2027-01-02",
       "independently_reproduced": false
+    },
+    {
+      "id": "P371",
+      "title": "FaaSnap: FaaS Made Fast Using Snapshot-based VMs",
+      "year": 2022,
+      "authors_as_recorded": "Lixiang Ao, George Porter, Geoffrey M. Voelker",
+      "doi": "10.1145/3492321.3524270",
+      "doi_verification": "conference_format_pdf_and_dblp_metadata_confirmed",
+      "note_path": "literature/papers/p371-ao-faasnap-2022.md",
+      "evidence_path": "literature/evidence/2027-01-02-p371-faasnap-input-shift-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "published_full_text_relevant_sections",
+      "source_urls": [
+        "https://www.sysnet.ucsd.edu/~voelker/pubs/faasnap-eurosys22.pdf",
+        "https://dblp.org/rec/conf/eurosys/AoPV22.html",
+        "https://2022.eurosys.org/index.html%40p%3D494.html",
+        "https://doi.org/10.1145/3492321.3524270",
+        "https://github.com/ucsdsysnet/faasnap"
+      ],
+      "screened_on": "2027-01-02",
+      "independently_reproduced": false
     }
   ]
 }
