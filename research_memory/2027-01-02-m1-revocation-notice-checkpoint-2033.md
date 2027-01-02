@@ -1,0 +1,11 @@
+# Iteration — Revocation notice checkpoint boundary
+
+Date: 2027-01-02 JST (20:33 start). Milestone ID: 1 (open). Starting revision: 522853fd96ca229c13a4e543866a6b2474e9b9be. Additional spending: JPY 0.
+
+Read pinned AGENTS, canonical loop, constitution, vision, questions, strategy, acceptance, milestones, roles, access and promotion, H1–H3, implementation status, index, recent memory listing and P373 iteration, experiment/run listing, historical foundation and sandbox probe, and M1 closure consolidation. No holdout access.
+
+Added [P374](../literature/papers/p374-wang-online-checkpointing-2017.md) and [evidence](../literature/evidence/2027-01-02-p374-revocation-notice-checkpoint-boundary.md); DOI 10.1109/GLOCOM.2017.8254985. Starting index 373 works and 292 distinct populated DOI strings; expected 374 and 293 after commit. Existing index entries preserved via JSON equality guard; provider documentation not counted. Three PDF pages visually checked. Current AWS and Google notice documentation establishes a distinction between advance notification and abrupt loss. P374's half-competitive bound is conditional, not a PDC proof or a guarantee of nonzero work. Illustrative 4 GB/1 GB bounds use historical assumed checkpoint rate, not measured throughput. Uniform verified-relevant count unknown. H1–H3 remain proposed, no new scientific experiment, independent reproduction, proof or promotion. No changes to protected paths or hypotheses.
+
+Local git ls-remote failed DNS (exit 128); no local checkout or repository checker execution. bwrap absent on PATH; historical sandbox failure not rerun, no candidate execution. run_checks.py not applicable (no code change). Independent credentials/environment and private holdout remain unprovisioned per pinned records. No paid API, package installs, cloud provisioning or workflow trigger requested; documentation commit requests CI skip. Output revision is the commit containing this entry.
+
+Next: examine durable acknowledgment ordering and interrupted checkpoint publication/atomicity using existing literature; avoid expanding counts alone. Human decisions remain M1 closure, fixed H3 comparator/protocol/license and independent isolation. No approval inferred.

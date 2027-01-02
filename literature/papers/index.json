@@ -7252,6 +7252,25 @@
       ],
       "screened_on": "2027-01-02",
       "independently_reproduced": false
+    },
+    {
+      "id": "P374",
+      "title": "Towards Online Checkpointing Mechanism for Cloud Transient Servers",
+      "year": 2017,
+      "authors_as_recorded": "Luping Wang, Wei Wang, Bo Li",
+      "doi": "10.1109/GLOCOM.2017.8254985",
+      "doi_verification": "institutional_peer_reviewed_publication_metadata_confirmed",
+      "note_path": "literature/papers/p374-wang-online-checkpointing-2017.md",
+      "evidence_path": "literature/evidence/2027-01-02-p374-revocation-notice-checkpoint-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "published_full_text_relevant_sections",
+      "source_urls": [
+        "https://cse.hkust.edu.hk/~weiwa/papers/luping-globecom17.pdf",
+        "https://researchportal.hkust.edu.hk/en/publications/towards-online-checkpointing-mechanism-for-cloud-transient-server/",
+        "https://doi.org/10.1109/GLOCOM.2017.8254985"
+      ],
+      "screened_on": "2027-01-02",
+      "independently_reproduced": false
     }
   ]
 }
