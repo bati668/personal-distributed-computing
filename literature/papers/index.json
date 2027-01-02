@@ -7150,6 +7150,26 @@
       ],
       "screened_on": "2027-01-02",
       "independently_reproduced": false
+    },
+    {
+      "id": "P369",
+      "title": "Scalable Eventually Consistent Counters over Unreliable Networks",
+      "year": 2019,
+      "authors_as_recorded": "Paulo Sérgio Almeida, Carlos Baquero",
+      "doi": "10.1007/s00446-017-0322-2",
+      "doi_verification": "author_accepted_manuscript_and_author_publication_metadata_confirmed",
+      "note_path": "literature/papers/p369-almeida-handoff-counters-2019.md",
+      "evidence_path": "literature/evidence/2027-01-02-p369-graceful-retirement-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "author_manuscript_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://cbaquero.github.io/web/papers/scalable-eventually-consistent-counters/",
+        "https://cbaquero.github.io/web/pdf/almeida2019-handoff-counters-dc-accepted.pdf",
+        "https://doi.org/10.1007/s00446-017-0322-2",
+        "https://arxiv.org/abs/1307.3207"
+      ],
+      "screened_on": "2027-01-02",
+      "independently_reproduced": false
     }
   ]
 }

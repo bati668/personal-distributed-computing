@@ -1,0 +1,5 @@
+# P369 — Scalable Eventually Consistent Counters over Unreliable Networks
+
+Almeida and Baquero, Distributed Computing 32(1), 69–89 (2019; online December 2017). DOI: 10.1007/s00446-017-0322-2. [Author metadata](https://cbaquero.github.io/web/papers/scalable-eventually-consistent-counters/); [accepted manuscript](https://cbaquero.github.io/web/pdf/almeida2019-handoff-counters-dc-accepted.pdf). The 2013 technical report is an earlier version, not another work. DOI resolver unavailable in this session.
+
+Screened 2027-01-02 for RQ2/RQ3: handoff of aggregate counter state with transient client identities. Section 3.1 assumes eventual recovery of stable storage and eventual communication; section 7.4 distinguishes graceful retirement from abrupt permanent loss. Section 8.3 compares exchange policies in a discrete-event simulator; section 8.4 tests orphan-slot growth under retirement. See [method extraction and limitations](../evidence/2027-01-02-p369-graceful-retirement-boundary.md). Not reproduced; no baseline adopted.

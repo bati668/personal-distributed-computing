@@ -1,0 +1,9 @@
+# Iteration — handoff counters and graceful retirement boundary
+
+Date: 2027-01-02 JST (11:30 start). Milestone ID: 1 (open). Starting revision: 0a403e1170482793170ef328090486ea6cfe504f. Additional spending JPY 0.
+
+Read AGENTS, canonical loop, constitution, vision, questions, strategy, criteria, milestones, roles, access/promotion policies, implementation status, H1–H3, historical foundation and sandbox records, latest memory and P368 evidence, closure record, and full index. Directory fetch_file calls failed; REST contents listing succeeded for research_memory, proposed hypotheses and experiment runs. Workflow directory not found (404). No holdout contents accessed. [P369](../literature/papers/p369-almeida-handoff-counters-2019.md) and [evidence](../literature/evidence/2027-01-02-p369-graceful-retirement-boundary.md) document the selected work and its retirement and cleanup limitations. Index increases from 368 to 369 screened works and 288 to 289 distinct populated normalized DOI strings; verified-relevant count unknown. No new scientific experiment, reproduction, proof, candidate execution, or promotion.
+
+Local git ls-remote failed DNS (128); no checkout and bwrap not on PATH. Repository checker not executed; run_checks not applicable (literature only); no fresh isolation preflight. Historical independent evaluator/holdout not provisioned. Commit requests CI skip to avoid paid execution; actual CI unknown at authoring. No paid API or compute provisioning. Output revision is the commit containing this record if main update succeeds.
+
+Next: consolidate the retirement/custody distinctions into existing H2/H3 comparator review and prioritize milestone closure; do not repeat screening already recorded. Human decisions unchanged: milestone closure, scientific comparator/licensing, H3 fixed-version protocol and safe independent evaluation. No protected paths modified or major claim.
