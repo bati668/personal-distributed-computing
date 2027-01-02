@@ -1,0 +1,5 @@
+# P370 — Collaborative Text Editing with Eg-walker: Better, Faster, Smaller
+
+Joseph Gentle and Martin Kleppmann. EuroSys 2025. DOI [10.1145/3689031.3696076](https://doi.org/10.1145/3689031.3696076). Peer-reviewed accepted manuscript and publication metadata: [Cambridge repository](https://www.repository.cam.ac.uk/items/3559c9e8-ce16-421c-b0a5-f6616279c4dd), [author page](https://martin.kleppmann.com/2025/03/30/eg-walker-collaborative-text.html). Screened 2027-01-02 JST. Related RQ2/RQ3.
+
+Eg-walker separates materialized plain text from the event DAG and transient merge metadata. In section 4, the authors evaluate seven real-derived editing traces on a single host, including sequential and divergent histories. Cached loading and steady-state memory are distinct from full-history merging and peak memory. Reliable delivery and non-Byzantine replicas are assumed; irreversible loss of the only unsent edit and device-to-device application handoff are not tested. Relevant sections inspected; see [method and fixture boundary](../evidence/2027-01-02-p370-editing-workload-replay-boundary.md). No independent reproduction, comparator adoption or license clearance.

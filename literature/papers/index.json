@@ -7170,6 +7170,27 @@
       ],
       "screened_on": "2027-01-02",
       "independently_reproduced": false
+    },
+    {
+      "id": "P370",
+      "title": "Collaborative Text Editing with Eg-walker: Better, Faster, Smaller",
+      "year": 2025,
+      "authors_as_recorded": "Joseph Gentle, Martin Kleppmann",
+      "doi": "10.1145/3689031.3696076",
+      "doi_verification": "author_publication_and_institutional_manuscript_confirmed",
+      "note_path": "literature/papers/p370-gentle-eg-walker-2025.md",
+      "evidence_path": "literature/evidence/2027-01-02-p370-editing-workload-replay-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "author_manuscript_relevant_sections_published_metadata",
+      "source_urls": [
+        "https://martin.kleppmann.com/2025/03/30/eg-walker-collaborative-text.html",
+        "https://www.repository.cam.ac.uk/items/3559c9e8-ce16-421c-b0a5-f6616279c4dd",
+        "https://api.repository.cam.ac.uk/server/api/core/bitstreams/5b788146-546f-46f7-a40c-fe8bb94034f2/content#page=12",
+        "https://doi.org/10.1145/3689031.3696076",
+        "https://github.com/josephg/egwalker-paper"
+      ],
+      "screened_on": "2027-01-02",
+      "independently_reproduced": false
     }
   ]
 }
