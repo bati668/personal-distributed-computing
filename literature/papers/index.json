@@ -7232,6 +7232,26 @@
       ],
       "screened_on": "2027-01-02",
       "independently_reproduced": false
+    },
+    {
+      "id": "P373",
+      "title": "Memtrade: Marketplace for Disaggregated Memory Clouds",
+      "year": 2023,
+      "authors_as_recorded": "Hasan Al Maruf, Yuhong Zhong, Hongyi Wang, Mosharaf Chowdhury, Asaf Cidon, Carl Waldspurger",
+      "doi": "10.1145/3589985",
+      "doi_verification": "published_full_text_acm_reference_format",
+      "note_path": "literature/papers/p373-maruf-memtrade-2023.md",
+      "evidence_path": "literature/evidence/2027-01-02-p373-transient-memory-lease-boundary.md",
+      "evidence_entry": 1,
+      "evidence_depth": "published_full_text_relevant_sections",
+      "source_urls": [
+        "https://doi.org/10.1145/3589985",
+        "https://waldspurger.org/carl/papers/memtrade-sigmetrics23.pdf",
+        "https://symbioticlab.org/publications/",
+        "https://arxiv.org/abs/2108.06893"
+      ],
+      "screened_on": "2027-01-02",
+      "independently_reproduced": false
     }
   ]
 }
